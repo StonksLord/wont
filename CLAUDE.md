@@ -1,1 +1,223 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
 @AGENTS.md
+
+## Session Start — Read This First
+
+Do these at the start of every session, before writing any code:
+
+1. Re-read this file top to bottom. It is short on purpose.
+2. Refresh the folder structure with a glob of `src/**/*`. Do not trust memory of where files live; the layout below is a snapshot and the app is growing.
+3. Re-read the Design System, Colour Palette, Typography, Spacing, and Layout sections below before touching any UI.
+4. Skim `src/theme/` (`colors.ts`, `typography.ts`, `spacing.ts`). The tokens in code are canonical and win over any doc, including `docs/design-brief.md`.
+5. Building a new screen or changing a screen's structure? Read `docs/design-brief.md` first. It has screen-by-screen layouts and exact copy.
+6. Check `package.json` before using any Expo or library API. Installed SDK is Expo 54 even though AGENTS.md links v57 docs.
+7. Reuse components from `src/components/` before creating new ones.
+8. Writing any user-facing text? Re-read Voice and Copy below. It is strict.
+
+## What this app is
+
+Wont is a gentle iOS habit tracker built with Expo / React Native, centered on Pengy, a soft penguin mascot. The emotional goal is "small habits without guilt." It must never feel like a gym tracker, corporate dashboard, or generic AI-generated startup UI. Full product spec (screen-by-screen layouts and copy) is in `docs/design-brief.md`.
+
+## Tech stack
+
+Update this section whenever a dependency is added, removed, or upgraded.
+
+| Layer | Choice | Notes |
+| --- | --- | --- |
+| Framework | Expo SDK 54, React Native 0.81, React 19 | AGENTS.md points at v57 docs; installed SDK is 54. Verify APIs against the installed version. |
+| Language | TypeScript ~5.9 | Strict-ish; keep everything typed. |
+| Navigation | React Navigation 7 | `native-stack` for auth flow, `bottom-tabs` for the main app. |
+| Fonts | `@expo-google-fonts/nunito` + `expo-font` | Loaded in `App.tsx` before render. |
+| Icons | `@expo/vector-icons` (Ionicons, MaterialCommunityIcons) | Habit icons resolve through `src/data/habitIcons.tsx`, not ad-hoc. |
+| Graphics | `react-native-svg` | Used by `WontLogo`. Pengy poses are PNGs in `assets/pengy/`. |
+| State | React contexts in `src/context/` | In-memory only. `AuthContext.signIn()` just flips a boolean. |
+| Backend | None yet | Planned. No persistence, no real auth, no network calls today. When the backend lands, document it here (API client location, auth flow, storage) as we go. |
+| Testing / linting | None configured | Don't assume a test runner exists. |
+
+Commands: `npm start` (Expo dev server), `npm run ios`, `npm run android`, `npm run web`.
+
+## Folder structure
+
+```
+wont/
+├── App.tsx                      # Loads Nunito, wraps RootNavigator in AuthProvider + HabitsProvider
+├── index.ts                     # Expo entry point
+├── app.json                     # Expo config
+├── docs/
+│   └── design-brief.md          # Full product spec: every screen's layout and copy
+├── assets/
+│   ├── icon.png, splash-icon.png, favicon.png, android-icon-*.png
+│   └── pengy/                   # Mascot art: pengy-wave, pengy-face, pengy-heart, pengy-star (.png)
+├── pengy images/                # Reference mockups (design source, not bundled in the app)
+└── src/
+    ├── theme/                   # Design tokens. The only source of colors, fonts, spacing, radii.
+    │   ├── index.ts             # Re-exports everything; import from '../theme'
+    │   ├── colors.ts
+    │   ├── typography.ts        # fonts + typography presets
+    │   ├── spacing.ts           # spacing + radii
+    │   └── color-utils.ts       # hexToRgba(hex, alpha)
+    ├── components/              # Shared UI. Reuse before building new.
+    │   ├── Screen.tsx           # SafeAreaView wrapper: cream background, horizontal padding, optional scroll
+    │   ├── Card.tsx             # White or pale-blue card, thin border, soft tinted shadow
+    │   ├── PrimaryButton.tsx    # Full-width pill, buttonBlue, pressed/disabled states
+    │   ├── SecondaryButton.tsx  # White with light border
+    │   ├── TextLink.tsx
+    │   ├── TextField.tsx        # Rounded input, light border
+    │   ├── BackButton.tsx
+    │   ├── HabitRow.tsx         # Icon + name + detail + circular check button
+    │   ├── FormInputRow.tsx     # Labeled input row for the Add form
+    │   ├── FormPickerRow.tsx    # Tappable row that opens an OptionSheet
+    │   ├── OptionSheet.tsx      # Bottom-sheet style option picker
+    │   ├── WontLogo.tsx         # Lowercase "wont" wordmark (SVG)
+    │   └── Pengy.tsx            # <Pengy pose="wave|face|heart|star" size={n} />
+    ├── context/
+    │   ├── AuthContext.tsx      # Fake auth: signIn/signOut flip a boolean
+    │   └── HabitsContext.tsx    # Habit + NewHabitInput types, seed habits, toggleHabit, addHabit
+    ├── data/
+    │   ├── habitIcons.tsx       # HabitIconKey registry mapping to Ionicons/MCI glyphs
+    │   └── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals
+    ├── navigation/
+    │   ├── RootNavigator.tsx    # Auth state → AuthNavigator or MainTabNavigator
+    │   ├── AuthNavigator.tsx    # Stack: Welcome, Login, Register
+    │   ├── MainTabNavigator.tsx # Tabs: Home, Today, Add (raised circle), Insights, Profile
+    │   └── types.ts             # Param list types for both navigators
+    └── screens/
+        ├── WelcomeScreen.tsx
+        ├── LoginScreen.tsx
+        ├── RegisterScreen.tsx
+        ├── HomeScreen.tsx       # Greeting, progress card with Pengy, habit list
+        ├── TodayScreen.tsx      # Date, filter chips, habit list with check circles
+        ├── AddScreen.tsx        # New habit form
+        ├── InsightsScreen.tsx
+        ├── ProfileScreen.tsx
+        └── PlaceholderScreen.tsx
+```
+
+## Colour palette
+
+Canonical values live in `src/theme/colors.ts`. Never type a hex in a component; import `colors`.
+
+| Token | Hex | Use |
+| --- | --- | --- |
+| `background` | `#FAF8F3` | Default screen background (warm cream) |
+| `backgroundAlt` | `#FFFDF8` | Alternate warm off-white |
+| `textPrimary` | `#4F5F7C` | Headings and body text (soft blue-grey, never black) |
+| `textSecondary` | `#7C8AA5` | Subtitles, captions, inactive tabs |
+| `softBlue` | `#B7C6E6` | Soft blue accents |
+| `paleBlue` | `#E8EEF8` | Pale card surfaces (`Card tone="pale"`), chips |
+| `buttonBlue` | `#5F8DDB` | Primary buttons, links, active tab, progress accents |
+| `buttonText` | `#FFFFFF` | Text on blue buttons |
+| `yellow` | `#F7C948` | Warm accent, small doses only (never a background) |
+| `peach` | `#F7CFC4` | Soft secondary accent |
+| `card` | `#FFFFFF` | White card surfaces |
+| `border` | `#E8EAF0` | Thin borders and dividers |
+
+Habit accent colors (user-pickable, in `src/data/habitOptions.ts`): `#5F8DDB` blue, `#7BC9A6` green, `#F7C948` yellow, `#F0876A` coral, `#B7A6E0` lavender, `#6FC7C9` teal. These are the only hex values allowed outside the theme, and only for habit accents.
+
+Need transparency? Use `hexToRgba(colors.x, alpha)` from the theme. Do not hand-write rgba values.
+
+## Typography
+
+Nunito everywhere, loaded via `@expo-google-fonts/nunito`. Tokens live in `src/theme/typography.ts`.
+
+Fonts: `regular` (400), `medium` (600 SemiBold), `bold` (700), `extraBold` (800).
+
+| Preset | Font | Size / line height | Use |
+| --- | --- | --- | --- |
+| `h1` | extraBold | 28 / 36 | Screen hero titles |
+| `h2` | bold | 22 / 30 | Screen titles, big numbers |
+| `h3` | bold | 18 / 26 | Section titles |
+| `body` | regular | 16 / 24 | Body text |
+| `bodyMedium` | medium | 16 / 24 | Emphasised body, hints |
+| `caption` | regular | 14 / 20 | Labels, small detail. This is the smallest text in the app. |
+| `button` | bold | 17 / 22 | Button labels |
+
+Usage: spread a preset and add a theme color, e.g. `{ ...typography.h2, color: colors.textPrimary }`. Never set `fontSize`, `fontFamily`, or `lineHeight` directly, and never go below 14pt.
+
+## Spacing and radii
+
+From `src/theme/spacing.ts`.
+
+- Spacing scale: `xs` 4, `sm` 8, `md` 16, `lg` 24, `xl` 32, `xxl` 48. All margins, paddings, and gaps come from this scale.
+- Radii scale: `sm` 16, `md` 20, `lg` 24, `xl` 28, `pill` 999. Nothing in the app has a corner radius below 16 except perfect circles (icon buttons, check circles), which use half their size.
+- Defaults that are already baked in: `Screen` pads horizontally with `spacing.lg`; `Card` uses `radii.lg` and pads with `spacing.lg`; primary buttons are `radii.pill`.
+
+## Layouts
+
+- Every screen starts with `<Screen>` (add `scroll` for scrollable content). It provides the safe area, cream background, and horizontal padding. Do not build screens from raw `View` + `SafeAreaView`.
+- Standard anatomy, top to bottom: header (title plus optional subtitle or icon button), then stacked `Card`s separated by `spacing.lg`, then at most one `PrimaryButton`. Calm vertical flow; no dense grids, no two-column dashboards.
+- One primary action per screen. Everything else is a `SecondaryButton` or `TextLink`.
+- Cards are the main surface: white (`Card`) for lists and content, pale blue (`Card tone="pale"`) for the highlighted card on a screen (like Home's progress card). One pale card per screen at most.
+- Lists live inside a single card (see `HomeScreen`), one `HabitRow` per item, not one card per item.
+- Bottom tabs: Home, Today, Add, Insights, Profile. Add is a raised 52pt circular blue button; keep it tasteful, not loud.
+- Pengy appears via `<Pengy pose size>` only where the moment earns it: welcome, empty states, celebrations, encouragement, the Home progress card. Not on every screen.
+- Touch targets are at least 40pt (the 40pt bordered icon-circle from `HomeScreen` is the pattern for small icon buttons).
+
+## Anti-Generic Guardrails
+
+**Colours**
+
+- Never hardcode a hex or rgba in a component. Every color imports from `src/theme` (the one exception: habit accent hexes in `src/data/habitOptions.ts`).
+- Never pure black or pure grey text. Text is always `textPrimary` or `textSecondary` blue-grey.
+- No purple, indigo, or neon anywhere in the UI. (`#B7A6E0` lavender exists only as a user-pickable habit accent, never as UI chrome.)
+- Yellow and peach are seasoning, not structure: small icons, tiny highlights. Never a button, background, or large surface.
+- Derive tints with `hexToRgba(colors.x, alpha)`; do not invent new colors mid-build.
+
+**Typography**
+
+- Every `Text` gets a `typography` preset plus a theme color. No raw font sizes, no system font fallbacks, no fonts other than Nunito.
+- Headings are bold or extraBold; body stays regular. Don't bold everything: contrast between weights is what makes it feel calm.
+
+**Shadows**
+
+- Shadow color is always `#4F5F7C` (the blue-grey ink), never black.
+- Two sanctioned shadows only. Resting card: offset (0, 4), opacity 0.06, radius 12, elevation 2. Floating element (the raised Add button): offset (0, 4), opacity 0.2, radius 8, elevation 4. Do not invent a third.
+- Borders do half the work: cards always pair the soft shadow with a 1pt `colors.border` border.
+
+**Corners**
+
+- Radii come from the `radii` scale only. No sharp corners, no timid 4pt or 8pt rounding. Buttons are pills; cards are `radii.lg`.
+
+**Animations**
+
+- Animate `transform` and `opacity` only. No layout-thrashing animated width/height/color.
+- Gentle and quick: under 300ms, soft ease-out. Nothing bouncy, looping, or attention-seeking. Pengy never vibrates, spins, or bounces for attention.
+
+**Interactive states**
+
+- Use `Pressable` with a pressed style on every touchable. House style: pressed drops opacity to 0.85, disabled to 0.5 (see `PrimaryButton`). No bare `TouchableOpacity` with defaults, no touchables with zero feedback.
+
+**Pengy and imagery**
+
+- Pengy renders only through `<Pengy pose>`. Never stretch, tint, recolor, flip, or filter the art, and never source Pengy images directly in a screen.
+- New poses go through `assets/pengy/` plus the `Pengy` component; check `pengy images/` mockups for how a pose should feel.
+
+**Empty and loading states**
+
+- No screen state is ever blank. Empty states get gentle copy from the design brief (and sometimes Pengy), plus one soft action.
+- No spinners for content areas. If loading states become real when the backend lands, use calm placeholder cards shaped like the content.
+
+## Hard Rules — Non-Negotiable
+
+- **Never** hardcode a color, font, spacing, or radius value that exists as a token. Import from `src/theme`.
+- **Never** install a UI kit or styling library (NativeBase, React Native Paper, Tamagui, gluestack, styled-components). Build from `src/components`.
+- **Never** use gradients, glassmorphism, heavy blur, dark/cyber styling, or neon. Purple is banned as UI chrome.
+- **Never** ship black text, black shadows, or black borders.
+- **Never** put more than one primary button on a screen.
+- **Never** create a new component before checking `src/components/` for an existing one.
+- **Never** build or restructure a screen without reading `docs/design-brief.md` first.
+- **Never** use an Expo/library API without confirming it exists in the installed versions (`package.json`, Expo SDK 54).
+- **Never** use em dashes, emojis, or guilt language in user-facing copy. See Voice and Copy.
+
+## Voice and copy (strict)
+
+All user-facing text sounds like a kind friend, not a productivity coach:
+
+- No em dashes. No emojis. Short, warm, simple sentences.
+- Never guilt the user. No "You failed" or "You broke your streak." Use soft recovery language: "It's okay to miss a day." "Small steps still count."
+- Banned copy style: "Unlock your full potential", "Crush your goals", "Transform your life", "Supercharge", "Embark on your journey", "Seamlessly", "Achieve greatness".
+- Good copy style: "Gentle habits. Real progress.", "Ready for a gentle day?", "No pressure. Just try again tomorrow.", "Rest is part of progress."
+- The wordmark is lowercase "wont".

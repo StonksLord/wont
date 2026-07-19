@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "expo-scaffold-tmp",
-    "slug": "expo-scaffold-tmp",
+    "name": "wont",
+    "slug": "wont",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-font",
+      "@react-native-community/datetimepicker"
+    ]
   }
 }

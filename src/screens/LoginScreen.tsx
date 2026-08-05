@@ -3,6 +3,7 @@ import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { BackButton } from '../components/BackButton';
+import { FadeInView } from '../components/FadeInView';
 import { Pengy } from '../components/Pengy';
 import { PrimaryButton } from '../components/PrimaryButton';
 import { Screen } from '../components/Screen';
@@ -44,14 +45,16 @@ export function LoginScreen({ navigation }: Props) {
         <BackButton onPress={() => navigation.goBack()} />
       </View>
 
-      <View style={styles.avatarWrap}>
-        <Pengy pose="face" size={72} />
-      </View>
+      <FadeInView>
+        <View style={styles.avatarWrap}>
+          <Pengy pose="face" size={72} />
+        </View>
 
-      <Text style={styles.title}>Welcome back</Text>
-      <Text style={styles.subtitle}>Pengy missed you.</Text>
+        <Text style={styles.title}>Welcome back</Text>
+        <Text style={styles.subtitle}>Pengy missed you.</Text>
+      </FadeInView>
 
-      <View style={styles.socialGroup}>
+      <FadeInView delay={80} style={styles.socialGroup}>
         <SecondaryButton
           label="Continue with Apple"
           icon={<Ionicons name="logo-apple" size={18} color={colors.textPrimary} />}
@@ -62,7 +65,7 @@ export function LoginScreen({ navigation }: Props) {
           icon={<Ionicons name="logo-google" size={18} color={colors.textPrimary} />}
           onPress={() => {}}
         />
-      </View>
+      </FadeInView>
 
       <View style={styles.dividerRow}>
         <View style={styles.divider} />

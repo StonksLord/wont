@@ -2,6 +2,7 @@ import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { BackButton } from '../components/BackButton';
+import { FadeInView } from '../components/FadeInView';
 import { Pengy } from '../components/Pengy';
 import { PrimaryButton } from '../components/PrimaryButton';
 import { Screen } from '../components/Screen';
@@ -43,14 +44,16 @@ export function RegisterScreen({ navigation }: Props) {
         <BackButton onPress={() => navigation.goBack()} />
       </View>
 
-      <View style={styles.illustrationWrap}>
-        <Pengy pose="heart" size={140} />
-      </View>
+      <FadeInView>
+        <View style={styles.illustrationWrap}>
+          <Pengy pose="heart" size={140} />
+        </View>
 
-      <Text style={styles.title}>Let's get you started</Text>
-      <Text style={styles.subtitle}>Create your account to begin your habit journey.</Text>
+        <Text style={styles.title}>Let's get you started</Text>
+        <Text style={styles.subtitle}>Create your account to begin your habit journey.</Text>
+      </FadeInView>
 
-      <View style={styles.fields}>
+      <FadeInView delay={80} style={styles.fields}>
         <TextField placeholder="Name, optional" value={name} onChangeText={setName} />
         <TextField
           placeholder="Email address"
@@ -66,7 +69,7 @@ export function RegisterScreen({ navigation }: Props) {
           onChangeText={setPassword}
         />
         {error ? <Text style={styles.error}>{error}</Text> : null}
-      </View>
+      </FadeInView>
 
       <PrimaryButton
         label="Create account"

@@ -1,5 +1,6 @@
-import { Pressable, StyleSheet, Text, ViewStyle } from 'react-native';
-import { colors, radii, spacing, typography } from '../theme';
+import { useRef } from 'react';
+import { Animated, Pressable, StyleSheet, Text, ViewStyle } from 'react-native';
+import { colors, motion, radii, spacing, typography } from '../theme';
 
 type Props = {
   label: string;
@@ -9,14 +10,35 @@ type Props = {
 };
 
 export function SecondaryButton({ label, onPress, style, icon }: Props) {
+  const scale = useRef(new Animated.Value(1)).current;
+
+  const pressIn = () =>
+    Animated.timing(scale, {
+      toValue: 0.97,
+      duration: motion.durationPress,
+      easing: motion.easeOut,
+      useNativeDriver: true,
+    }).start();
+
+  const pressOut = () =>
+    Animated.spring(scale, {
+      toValue: 1,
+      ...motion.gentleSpring,
+      useNativeDriver: true,
+    }).start();
+
   return (
-    <Pressable
-      onPress={onPress}
-      style={({ pressed }) => [styles.button, pressed && styles.pressed, style]}
-    >
-      {icon}
-      <Text style={styles.label}>{label}</Text>
-    </Pressable>
+    <Animated.View style={[style, { transform: [{ scale }] }]}>
+      <Pressable
+        onPress={onPress}
+        onPressIn={pressIn}
+        onPressOut={pressOut}
+        style={({ pressed }) => [styles.button, pressed && styles.pressed]}
+      >
+        {icon}
+        <Text style={styles.label}>{label}</Text>
+      </Pressable>
+    </Animated.View>
   );
 }
 

@@ -1,106 +1,140 @@
 import { Ionicons } from '@expo/vector-icons';
-import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { GestureResponderEvent, Pressable, StyleSheet, View } from 'react-native';
-import { AddScreen } from '../screens/AddScreen';
+import {
+  createMaterialTopTabNavigator,
+  MaterialTopTabBarProps,
+} from '@react-navigation/material-top-tabs';
+import { useRef } from 'react';
+import { Animated, Pressable, StyleSheet, Text, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { HomeScreen } from '../screens/HomeScreen';
 import { InsightsScreen } from '../screens/InsightsScreen';
 import { ProfileScreen } from '../screens/ProfileScreen';
 import { TodayScreen } from '../screens/TodayScreen';
-import { colors } from '../theme';
+import { colors, motion } from '../theme';
 import { MainTabParamList } from './types';
 
-const Tab = createBottomTabNavigator<MainTabParamList>();
+const Tab = createMaterialTopTabNavigator<MainTabParamList>();
 
-function AddTabButton({ onPress }: { onPress?: (e: GestureResponderEvent) => void }) {
+const tabIcons: Record<keyof MainTabParamList, keyof typeof Ionicons.glyphMap> = {
+  Home: 'home-outline',
+  Today: 'checkmark-circle-outline',
+  Insights: 'bar-chart-outline',
+  Profile: 'person-outline',
+};
+
+function TabItem({
+  routeName,
+  routeKey,
+  isFocused,
+  navigation,
+}: {
+  routeName: keyof MainTabParamList;
+  routeKey: string;
+  isFocused: boolean;
+  navigation: MaterialTopTabBarProps['navigation'];
+}) {
+  const scale = useRef(new Animated.Value(1)).current;
+
+  const pressIn = () =>
+    Animated.timing(scale, {
+      toValue: 0.9,
+      duration: motion.durationPress,
+      easing: motion.easeOut,
+      useNativeDriver: true,
+    }).start();
+
+  const pressOut = () =>
+    Animated.spring(scale, {
+      toValue: 1,
+      ...motion.gentleSpring,
+      useNativeDriver: true,
+    }).start();
+
+  const onPress = () => {
+    const event = navigation.emit({
+      type: 'tabPress',
+      target: routeKey,
+      canPreventDefault: true,
+    });
+    if (!isFocused && !event.defaultPrevented) {
+      navigation.navigate(routeName);
+    }
+  };
+
+  const tint = isFocused ? colors.buttonBlue : colors.textSecondary;
+
   return (
-    <Pressable onPress={onPress} style={styles.addButtonWrap}>
-      <View style={styles.addButton}>
-        <Ionicons name="add" size={28} color="#FFFFFF" />
-      </View>
+    <Pressable
+      onPress={onPress}
+      onPressIn={pressIn}
+      onPressOut={pressOut}
+      style={styles.tabItem}
+    >
+      <Animated.View style={[styles.tabItemInner, { transform: [{ scale }] }]}>
+        <Ionicons name={tabIcons[routeName]} size={24} color={tint} />
+        <Text style={[styles.tabLabel, { color: tint }]}>{routeName}</Text>
+      </Animated.View>
     </Pressable>
+  );
+}
+
+// Custom bottom bar: four evenly spaced tabs. Tapping a tab still works; swiping
+// horizontally is handled by the pager underneath. Adding a habit lives on the
+// Home/Today headers, not here.
+function BottomTabBar({ state, navigation }: MaterialTopTabBarProps) {
+  const insets = useSafeAreaInsets();
+
+  return (
+    <View style={[styles.bar, { paddingBottom: Math.max(insets.bottom, 8) }]}>
+      {state.routes.map((route, index) => (
+        <TabItem
+          key={route.key}
+          routeName={route.name as keyof MainTabParamList}
+          routeKey={route.key}
+          isFocused={state.index === index}
+          navigation={navigation}
+        />
+      ))}
+    </View>
   );
 }
 
 export function MainTabNavigator() {
   return (
     <Tab.Navigator
-      screenOptions={{
-        headerShown: false,
-        tabBarActiveTintColor: colors.buttonBlue,
-        tabBarInactiveTintColor: colors.textSecondary,
-        tabBarStyle: styles.tabBar,
-        tabBarLabelStyle: styles.tabLabel,
-      }}
+      tabBarPosition="bottom"
+      tabBar={(props) => <BottomTabBar {...props} />}
+      screenOptions={{ sceneStyle: styles.scene }}
     >
-      <Tab.Screen
-        name="Home"
-        component={HomeScreen}
-        options={{
-          tabBarIcon: ({ color, size }) => <Ionicons name="home-outline" size={size} color={color} />,
-        }}
-      />
-      <Tab.Screen
-        name="Today"
-        component={TodayScreen}
-        options={{
-          tabBarIcon: ({ color, size }) => (
-            <Ionicons name="checkmark-circle-outline" size={size} color={color} />
-          ),
-        }}
-      />
-      <Tab.Screen
-        name="Add"
-        component={AddScreen}
-        options={{
-          tabBarLabel: () => null,
-          tabBarButton: (props) => <AddTabButton onPress={props.onPress} />,
-        }}
-      />
-      <Tab.Screen
-        name="Insights"
-        component={InsightsScreen}
-        options={{
-          tabBarIcon: ({ color, size }) => <Ionicons name="bar-chart-outline" size={size} color={color} />,
-        }}
-      />
-      <Tab.Screen
-        name="Profile"
-        component={ProfileScreen}
-        options={{
-          tabBarIcon: ({ color, size }) => <Ionicons name="person-outline" size={size} color={color} />,
-        }}
-      />
+      <Tab.Screen name="Home" component={HomeScreen} />
+      <Tab.Screen name="Today" component={TodayScreen} />
+      <Tab.Screen name="Insights" component={InsightsScreen} />
+      <Tab.Screen name="Profile" component={ProfileScreen} />
     </Tab.Navigator>
   );
 }
 
 const styles = StyleSheet.create({
-  tabBar: {
-    backgroundColor: '#FFFFFF',
+  scene: {
+    backgroundColor: colors.background,
+  },
+  bar: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    backgroundColor: colors.card,
+    borderTopWidth: StyleSheet.hairlineWidth,
     borderTopColor: colors.border,
-    height: 84,
     paddingTop: 8,
+  },
+  tabItem: {
+    flex: 1,
+    alignItems: 'center',
+  },
+  tabItemInner: {
+    alignItems: 'center',
+    gap: 2,
   },
   tabLabel: {
     fontSize: 11,
-  },
-  addButtonWrap: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'flex-start',
-  },
-  addButton: {
-    width: 52,
-    height: 52,
-    borderRadius: 26,
-    backgroundColor: colors.buttonBlue,
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginTop: -18,
-    shadowColor: '#4F5F7C',
-    shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.2,
-    shadowRadius: 8,
-    elevation: 4,
   },
 });

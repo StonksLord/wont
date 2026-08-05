@@ -4,6 +4,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 @AGENTS.md
 
+## Start
+cd server
+npm run dev
+
+npx expo start --tunnel
+
 ## Session Start — Read This First
 
 Do these at the start of every session, before writing any code:
@@ -29,12 +35,13 @@ Update this section whenever a dependency is added, removed, or upgraded.
 | --- | --- | --- |
 | Framework | Expo SDK 54, React Native 0.81, React 19 | AGENTS.md points at v57 docs; installed SDK is 54. Verify APIs against the installed version. |
 | Language | TypeScript ~5.9 | Strict-ish; keep everything typed. |
-| Navigation | React Navigation 7 | `native-stack` for auth flow, `bottom-tabs` for the main app. |
+| Navigation | React Navigation 7 | `native-stack` for the auth flow and the main stack (Add opens as a modal); `material-top-tabs` pinned to the bottom for the main tabs, so tabs are swipeable. Needs `react-native-pager-view`. |
 | Fonts | `@expo-google-fonts/nunito` + `expo-font` | Loaded in `App.tsx` before render. |
 | Icons | `@expo/vector-icons` (Ionicons, MaterialCommunityIcons) | Habit icons resolve through `src/data/habitIcons.tsx`, not ad-hoc. |
 | Graphics | `react-native-svg` | Used by `WontLogo`. Pengy poses are PNGs in `assets/pengy/`. |
+| Camera | `expo-image-picker` + `expo-image-manipulator` | Photo-check capture (camera only, no gallery in prod) and client-side resize to 1024px before upload. Config plugin in `app.json` sets the camera permission copy. |
 | State | React contexts in `src/context/` | In-memory only. `AuthContext.signIn()` just flips a boolean. |
-| Backend | None yet | Planned. No persistence, no real auth, no network calls today. When the backend lands, document it here (API client location, auth flow, storage) as we go. |
+| Backend | Local scanner server in `server/` | Dev-only Node server (`server/index.mjs`, port 8787) that calls the Claude API (`claude-opus-4-8` vision + structured outputs) to verify habit photos. Temporary fallback: set `SCANNER_PROVIDER=openai` + `OPENAI_API_KEY` in `server/.env` to use OpenAI instead (billing workaround); switch back to Anthropic once credits work. Holds `ANTHROPIC_API_KEY` in `server/.env` so the key never ships in the app. The app finds it via the Metro host using `expo-constants` (`src/services/scanner.ts`). Replace with a deployed serverless function later. No persistence or real auth yet. |
 | Testing / linting | None configured | Don't assume a test runner exists. |
 
 Commands: `npm start` (Expo dev server), `npm run ios`, `npm run android`, `npm run web`.
@@ -52,25 +59,35 @@ wont/
 │   ├── icon.png, splash-icon.png, favicon.png, android-icon-*.png
 │   └── pengy/                   # Mascot art: pengy-wave, pengy-face, pengy-heart, pengy-star (.png)
 ├── pengy images/                # Reference mockups (design source, not bundled in the app)
+├── server/                      # Dev scanner server
+│   ├── index.mjs                # Claude vision photo check, listens on 8787
+│   ├── dev.mjs                  # `npm run dev`: starts the scanner, opens a cloudflared tunnel, writes the URL into the root .env
+│   └── .env                     # Holds the API key. Gitignored, along with cloudflared.exe
 └── src/
-    ├── theme/                   # Design tokens. The only source of colors, fonts, spacing, radii.
+    ├── theme/                   # Design tokens. The only source of colors, fonts, spacing, radii, motion.
     │   ├── index.ts             # Re-exports everything; import from '../theme'
     │   ├── colors.ts
     │   ├── typography.ts        # fonts + typography presets
     │   ├── spacing.ts           # spacing + radii
+    │   ├── motion.ts            # animation durations, easing, gentle spring config
     │   └── color-utils.ts       # hexToRgba(hex, alpha)
     ├── components/              # Shared UI. Reuse before building new.
     │   ├── Screen.tsx           # SafeAreaView wrapper: cream background, horizontal padding, optional scroll
     │   ├── Card.tsx             # White or pale-blue card, thin border, soft tinted shadow
-    │   ├── PrimaryButton.tsx    # Full-width pill, buttonBlue, pressed/disabled states
-    │   ├── SecondaryButton.tsx  # White with light border
+    │   ├── PrimaryButton.tsx    # Full-width pill, buttonBlue, animated press scale
+    │   ├── SecondaryButton.tsx  # White with light border, animated press scale
     │   ├── TextLink.tsx
     │   ├── TextField.tsx        # Rounded input, light border
     │   ├── BackButton.tsx
-    │   ├── HabitRow.tsx         # Icon + name + detail + circular check button
+    │   ├── HabitRow.tsx         # Icon + name + detail + circular check button (springs on complete)
+    │   ├── FadeInView.tsx       # Mount animation: fade up 8px, use for list rows and screen entrances
+    │   ├── PopIn.tsx            # Mount animation: gentle spring scale-in, use for checkmarks and badges
+    │   ├── BottomSheet.tsx      # Animated modal sheet: backdrop fade + sheet fade-up. Use for all sheets.
+    │   ├── IconButton.tsx       # The 40pt bordered icon-circle. Use for every small icon action.
     │   ├── FormInputRow.tsx     # Labeled input row for the Add form
     │   ├── FormPickerRow.tsx    # Tappable row that opens an OptionSheet
-    │   ├── OptionSheet.tsx      # Bottom-sheet style option picker
+    │   ├── OptionSheet.tsx      # Option picker built on BottomSheet
+    │   ├── ScanSheet.tsx        # Photo-check flow: camera -> scanning -> verdict sheet. Fails open when the scanner is unreachable.
     │   ├── WontLogo.tsx         # Lowercase "wont" wordmark (SVG)
     │   └── Pengy.tsx            # <Pengy pose="wave|face|heart|star" size={n} />
     ├── context/
@@ -78,12 +95,16 @@ wont/
     │   └── HabitsContext.tsx    # Habit + NewHabitInput types, seed habits, toggleHabit, addHabit
     ├── data/
     │   ├── habitIcons.tsx       # HabitIconKey registry mapping to Ionicons/MCI glyphs
-    │   └── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals
+    │   └── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals, photo check
+    ├── services/
+    │   ├── habitPhoto.ts        # Camera capture (library fallback on simulator in dev) + resize to 1024px JPEG base64
+    │   └── scanner.ts           # POSTs habit name + photo to the scanner server, returns {completed, confidence, reason}. URL comes from EXPO_PUBLIC_SCANNER_URL in .env (tunnel workflows) or falls back to the Metro host.
     ├── navigation/
-    │   ├── RootNavigator.tsx    # Auth state → AuthNavigator or MainTabNavigator
+    │   ├── RootNavigator.tsx    # Auth state → AuthNavigator or MainNavigator
     │   ├── AuthNavigator.tsx    # Stack: Welcome, Login, Register
-    │   ├── MainTabNavigator.tsx # Tabs: Home, Today, Add (raised circle), Insights, Profile
-    │   └── types.ts             # Param list types for both navigators
+    │   ├── MainNavigator.tsx    # Stack wrapping the tabs; Add is pushed as a modal
+    │   ├── MainTabNavigator.tsx # Swipeable bottom tabs: Home, Today, Insights, Profile, with a custom tab bar
+    │   └── types.ts             # Param list types for all three navigators
     └── screens/
         ├── WelcomeScreen.tsx
         ├── LoginScreen.tsx
@@ -152,7 +173,7 @@ From `src/theme/spacing.ts`.
 - One primary action per screen. Everything else is a `SecondaryButton` or `TextLink`.
 - Cards are the main surface: white (`Card`) for lists and content, pale blue (`Card tone="pale"`) for the highlighted card on a screen (like Home's progress card). One pale card per screen at most.
 - Lists live inside a single card (see `HomeScreen`), one `HabitRow` per item, not one card per item.
-- Bottom tabs: Home, Today, Add, Insights, Profile. Add is a raised 52pt circular blue button; keep it tasteful, not loud.
+- Bottom tabs: Home, Today, Insights, Profile. Four evenly spaced icon-plus-label items on a white bar, active in `buttonBlue` and inactive in `textSecondary`. Adding a habit is not a tab: it is an `IconButton` in the Home and Today headers that opens the Add screen as a modal.
 - Pengy appears via `<Pengy pose size>` only where the moment earns it: welcome, empty states, celebrations, encouragement, the Home progress card. Not on every screen.
 - Touch targets are at least 40pt (the 40pt bordered icon-circle from `HomeScreen` is the pattern for small icon buttons).
 
@@ -183,12 +204,16 @@ From `src/theme/spacing.ts`.
 
 **Animations**
 
-- Animate `transform` and `opacity` only. No layout-thrashing animated width/height/color.
+- Animate `transform` and `opacity` only, with the built-in `Animated` API and `useNativeDriver: true`. No layout-thrashing animated width/height/color. No reanimated or other animation libraries.
+- Durations, easing, and spring config come from `motion` in `src/theme` (`durationPress` 90, `durationFast` 140, `durationBase` 220, `easeOut`, `gentleSpring`). Do not invent new timings.
 - Gentle and quick: under 300ms, soft ease-out. Nothing bouncy, looping, or attention-seeking. Pengy never vibrates, spins, or bounces for attention.
+- Reuse the motion components: `FadeInView` for entrances (rows stagger with `delay={Math.min(index * 40, 200)}`), `PopIn` for checkmarks and badges, `BottomSheet` for sheets. Tab switches are the pager's own horizontal slide; leave it alone rather than layering another transition on top.
+- Avoid `LayoutAnimation`; it is unreliable on the new architecture.
 
 **Interactive states**
 
-- Use `Pressable` with a pressed style on every touchable. House style: pressed drops opacity to 0.85, disabled to 0.5 (see `PrimaryButton`). No bare `TouchableOpacity` with defaults, no touchables with zero feedback.
+- Use `Pressable` with a pressed style on every touchable. House style: pressed drops opacity to 0.85 (primary) or 0.7 (everything else), disabled to 0.5.
+- Buttons also scale: press-in to 0.97 over `motion.durationPress`, release back with `motion.gentleSpring` (see `PrimaryButton`). No bare `TouchableOpacity` with defaults, no touchables with zero feedback.
 
 **Pengy and imagery**
 

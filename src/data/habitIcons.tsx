@@ -9,7 +9,8 @@ export type HabitIconKey =
   | 'run'
   | 'lotus'
   | 'shoe'
-  | 'dumbbell';
+  | 'dumbbell'
+  | 'bed';
 
 type IconDef =
   | { lib: 'ionicons'; name: keyof typeof Ionicons.glyphMap }
@@ -25,6 +26,7 @@ export const habitIconRegistry: Record<HabitIconKey, IconDef> = {
   lotus: { lib: 'mci', name: 'meditation' },
   shoe: { lib: 'mci', name: 'shoe-sneaker' },
   dumbbell: { lib: 'ionicons', name: 'barbell-outline' },
+  bed: { lib: 'mci', name: 'bed-outline' },
 };
 
 export const habitIconPickerOptions: HabitIconKey[] = [
@@ -34,6 +36,7 @@ export const habitIconPickerOptions: HabitIconKey[] = [
   'shoe',
   'book',
   'dumbbell',
+  'bed',
 ];
 
 type HabitIconProps = {

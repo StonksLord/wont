@@ -1,5 +1,6 @@
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { StyleSheet, Text, View } from 'react-native';
+import { FadeInView } from '../components/FadeInView';
 import { Pengy } from '../components/Pengy';
 import { PrimaryButton } from '../components/PrimaryButton';
 import { Screen } from '../components/Screen';
@@ -18,22 +19,24 @@ export function WelcomeScreen({ navigation }: Props) {
       </View>
 
       <View style={styles.middle}>
-        <Pengy pose="wave" size={200} />
+        <FadeInView>
+          <Pengy pose="wave" size={200} />
+        </FadeInView>
       </View>
 
-      <View style={styles.textBlock}>
+      <FadeInView delay={60} style={styles.textBlock}>
         <Text style={styles.title}>Gentle habits.{'\n'}Real progress.</Text>
         <Text style={styles.body}>Build routines with Pengy, one small step at a time.</Text>
-      </View>
+      </FadeInView>
 
-      <View style={styles.actions}>
+      <FadeInView delay={120} style={styles.actions}>
         <PrimaryButton label="Get Started" onPress={() => navigation.navigate('Register')} />
         <TextLink
           label="I already have an account"
           onPress={() => navigation.navigate('Login')}
           style={styles.link}
         />
-      </View>
+      </FadeInView>
 
       <View style={styles.dots}>
         <View style={[styles.dot, styles.dotActive]} />

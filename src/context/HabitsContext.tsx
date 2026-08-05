@@ -13,6 +13,7 @@ export type Habit = {
   reminderTime?: string;
   goal?: string;
   notes?: string;
+  photoCheck?: boolean;
 };
 
 export type NewHabitInput = {
@@ -24,6 +25,7 @@ export type NewHabitInput = {
   reminderTime?: string;
   goal?: string;
   notes?: string;
+  photoCheck?: boolean;
 };
 
 const initialHabits: Habit[] = [
@@ -66,6 +68,15 @@ const initialHabits: Habit[] = [
     icon: 'heart',
     color: '#5F8DDB',
     done: true,
+  },
+  {
+    id: '6',
+    name: 'Make my bed',
+    detail: 'Every morning',
+    icon: 'bed',
+    color: '#5F8DDB',
+    done: false,
+    photoCheck: true,
   },
 ];
 

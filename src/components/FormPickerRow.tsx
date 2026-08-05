@@ -11,7 +11,10 @@ type Props = {
 
 export function FormPickerRow({ icon, label, value, onPress }: Props) {
   return (
-    <Pressable style={styles.row} onPress={onPress}>
+    <Pressable
+      style={({ pressed }) => [styles.row, pressed && styles.pressed]}
+      onPress={onPress}
+    >
       <View style={styles.iconWrap}>
         <Ionicons name={icon} size={18} color={colors.buttonBlue} />
       </View>
@@ -33,6 +36,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.md,
     marginBottom: spacing.sm,
+  },
+  pressed: {
+    opacity: 0.7,
   },
   iconWrap: {
     width: 36,

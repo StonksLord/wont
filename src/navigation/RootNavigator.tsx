@@ -1,8 +1,8 @@
 import { useAuth } from '../context/AuthContext';
 import { AuthNavigator } from './AuthNavigator';
-import { MainTabNavigator } from './MainTabNavigator';
+import { MainNavigator } from './MainNavigator';
 
 export function RootNavigator() {
   const { isSignedIn } = useAuth();
-  return isSignedIn ? <MainTabNavigator /> : <AuthNavigator />;
+  return isSignedIn ? <MainNavigator /> : <AuthNavigator />;
 }

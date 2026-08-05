@@ -1,13 +1,16 @@
 import { Ionicons } from '@expo/vector-icons';
 import DateTimePicker from '@react-native-community/datetimepicker';
 import { useNavigation } from '@react-navigation/native';
-import { BottomTabNavigationProp } from '@react-navigation/bottom-tabs';
+import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useState } from 'react';
-import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { BackButton } from '../components/BackButton';
+import { BottomSheet } from '../components/BottomSheet';
+import { FadeInView } from '../components/FadeInView';
 import { FormInputRow } from '../components/FormInputRow';
 import { FormPickerRow } from '../components/FormPickerRow';
 import { OptionSheet } from '../components/OptionSheet';
+import { PopIn } from '../components/PopIn';
 import { Pengy } from '../components/Pengy';
 import { PrimaryButton } from '../components/PrimaryButton';
 import { Screen } from '../components/Screen';
@@ -20,8 +23,9 @@ import {
   habitColorOptions,
   habitFrequencyOptions,
   habitGoalOptions,
+  habitPhotoCheckOptions,
 } from '../data/habitOptions';
-import { MainTabParamList } from '../navigation/types';
+import { MainStackParamList } from '../navigation/types';
 import { colors, radii, spacing, typography } from '../theme';
 
 function formatTime(date: Date) {
@@ -29,7 +33,7 @@ function formatTime(date: Date) {
 }
 
 export function AddScreen() {
-  const navigation = useNavigation<BottomTabNavigationProp<MainTabParamList, 'Add'>>();
+  const navigation = useNavigation<NativeStackNavigationProp<MainStackParamList, 'Add'>>();
   const { addHabit } = useHabits();
 
   const [name, setName] = useState('');
@@ -37,6 +41,7 @@ export function AddScreen() {
   const [category, setCategory] = useState(habitCategoryOptions[0]);
   const [frequency, setFrequency] = useState(habitFrequencyOptions[0]);
   const [goal, setGoal] = useState(habitGoalOptions[0]);
+  const [photoCheck, setPhotoCheck] = useState(habitPhotoCheckOptions[0]);
   const [reminderTime, setReminderTime] = useState(new Date(new Date().setHours(8, 0, 0, 0)));
   const [selectedIcon, setSelectedIcon] = useState<HabitIconKey>(habitIconPickerOptions[0]);
   const [selectedColor, setSelectedColor] = useState(habitColorOptions[0]);
@@ -44,6 +49,7 @@ export function AddScreen() {
   const [categorySheetOpen, setCategorySheetOpen] = useState(false);
   const [frequencySheetOpen, setFrequencySheetOpen] = useState(false);
   const [goalSheetOpen, setGoalSheetOpen] = useState(false);
+  const [photoCheckSheetOpen, setPhotoCheckSheetOpen] = useState(false);
   const [timePickerOpen, setTimePickerOpen] = useState(false);
 
   const canSave = name.trim().length > 0;
@@ -59,25 +65,26 @@ export function AddScreen() {
       reminderTime: formatTime(reminderTime),
       goal,
       notes: notes.trim() || undefined,
+      photoCheck: photoCheck !== habitPhotoCheckOptions[0],
     });
-    navigation.navigate('Home');
+    navigation.goBack();
   };
 
   return (
     <Screen scroll>
-      <View style={styles.header}>
-        <BackButton onPress={() => navigation.navigate('Home')} />
+      <FadeInView style={styles.header}>
+        <BackButton onPress={() => navigation.goBack()} />
         <WontLogo size={22} />
         <TextLink label="Save" onPress={handleSave} />
-      </View>
+      </FadeInView>
 
-      <View style={styles.titleRow}>
+      <FadeInView delay={60} style={styles.titleRow}>
         <View style={styles.titleText}>
           <Text style={styles.title}>Add habit</Text>
           <Text style={styles.subtitle}>Start with one small step.</Text>
         </View>
         <Pengy pose="wave" size={64} />
-      </View>
+      </FadeInView>
 
       <FormInputRow
         icon="pencil-outline"
@@ -115,6 +122,13 @@ export function AddScreen() {
         onPress={() => setGoalSheetOpen(true)}
       />
 
+      <FormPickerRow
+        icon="camera-outline"
+        label="Photo check"
+        value={photoCheck}
+        onPress={() => setPhotoCheckSheetOpen(true)}
+      />
+
       <FormInputRow
         icon="document-text-outline"
         label="Notes"
@@ -132,7 +146,11 @@ export function AddScreen() {
             <Pressable
               key={iconKey}
               onPress={() => setSelectedIcon(iconKey)}
-              style={[styles.iconSwatch, isSelected && styles.iconSwatchSelected]}
+              style={({ pressed }) => [
+                styles.iconSwatch,
+                isSelected && styles.iconSwatchSelected,
+                pressed && styles.swatchPressed,
+              ]}
             >
               <HabitIcon
                 iconKey={iconKey}
@@ -140,9 +158,9 @@ export function AddScreen() {
                 color={isSelected ? colors.buttonBlue : colors.textSecondary}
               />
               {isSelected ? (
-                <View style={styles.badge}>
-                  <Ionicons name="checkmark" size={10} color="#FFFFFF" />
-                </View>
+                <PopIn style={styles.badge}>
+                  <Ionicons name="checkmark" size={10} color={colors.buttonText} />
+                </PopIn>
               ) : null}
             </Pressable>
           );
@@ -157,16 +175,17 @@ export function AddScreen() {
             <Pressable
               key={color}
               onPress={() => setSelectedColor(color)}
-              style={[
+              style={({ pressed }) => [
                 styles.colorSwatch,
                 { backgroundColor: color },
                 isSelected && styles.colorSwatchSelected,
+                pressed && styles.swatchPressed,
               ]}
             >
               {isSelected ? (
-                <View style={styles.badge}>
-                  <Ionicons name="checkmark" size={10} color="#FFFFFF" />
-                </View>
+                <PopIn style={styles.badge}>
+                  <Ionicons name="checkmark" size={10} color={colors.buttonText} />
+                </PopIn>
               ) : null}
             </Pressable>
           );
@@ -204,19 +223,28 @@ export function AddScreen() {
         onSelect={setGoal}
         onClose={() => setGoalSheetOpen(false)}
       />
+      <OptionSheet
+        visible={photoCheckSheetOpen}
+        title="Photo check"
+        options={habitPhotoCheckOptions}
+        selected={photoCheck}
+        onSelect={setPhotoCheck}
+        onClose={() => setPhotoCheckSheetOpen(false)}
+      />
 
-      <Modal visible={timePickerOpen} transparent animationType="slide">
-        <Pressable style={styles.backdrop} onPress={() => setTimePickerOpen(false)} />
-        <View style={styles.timeSheet}>
-          <DateTimePicker
-            value={reminderTime}
-            mode="time"
-            display="spinner"
-            onChange={(_, date) => date && setReminderTime(date)}
-          />
-          <PrimaryButton label="Done" onPress={() => setTimePickerOpen(false)} />
-        </View>
-      </Modal>
+      <BottomSheet
+        visible={timePickerOpen}
+        onClose={() => setTimePickerOpen(false)}
+        style={styles.timeSheet}
+      >
+        <DateTimePicker
+          value={reminderTime}
+          mode="time"
+          display="spinner"
+          onChange={(_, date) => date && setReminderTime(date)}
+        />
+        <PrimaryButton label="Done" onPress={() => setTimePickerOpen(false)} />
+      </BottomSheet>
     </Screen>
   );
 }
@@ -289,6 +317,9 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: colors.textPrimary,
   },
+  swatchPressed: {
+    opacity: 0.7,
+  },
   badge: {
     position: 'absolute',
     top: -4,
@@ -303,17 +334,7 @@ const styles = StyleSheet.create({
   createButton: {
     marginBottom: spacing.xl,
   },
-  backdrop: {
-    flex: 1,
-    backgroundColor: 'rgba(79, 95, 124, 0.35)',
-  },
   timeSheet: {
-    backgroundColor: colors.card,
-    borderTopLeftRadius: radii.xl,
-    borderTopRightRadius: radii.xl,
-    paddingHorizontal: spacing.lg,
-    paddingTop: spacing.md,
-    paddingBottom: spacing.xl,
     gap: spacing.md,
   },
 });

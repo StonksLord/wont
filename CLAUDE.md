@@ -40,7 +40,7 @@ Update this section whenever a dependency is added, removed, or upgraded.
 | Icons | `@expo/vector-icons` (Ionicons, MaterialCommunityIcons) | Habit icons resolve through `src/data/habitIcons.tsx`, not ad-hoc. |
 | Graphics | `react-native-svg` | Used by `WontLogo`. Pengy poses are PNGs in `assets/pengy/`. |
 | Camera | `expo-image-picker` + `expo-image-manipulator` | Photo-check capture (camera only, no gallery in prod) and client-side resize to 1024px before upload. Config plugin in `app.json` sets the camera permission copy. |
-| State | React contexts in `src/context/` | In-memory only. `AuthContext.signIn()` just flips a boolean. |
+| State | React contexts in `src/context/`, derived values in `src/hooks/` | In-memory only. `AuthContext` holds an `AppUser` seeded from `src/data/placeholders.ts`; `signIn()` sets it, `signOut()` clears it, and `user !== null` is the signed-in check. |
 | Backend | Local scanner server in `server/` | Dev-only Node server (`server/index.mjs`, port 8787) that calls the Claude API (`claude-opus-4-8` vision + structured outputs) to verify habit photos. Temporary fallback: set `SCANNER_PROVIDER=openai` + `OPENAI_API_KEY` in `server/.env` to use OpenAI instead (billing workaround); switch back to Anthropic once credits work. Holds `ANTHROPIC_API_KEY` in `server/.env` so the key never ships in the app. The app finds it via the Metro host using `expo-constants` (`src/services/scanner.ts`). Replace with a deployed serverless function later. No persistence or real auth yet. |
 | Testing / linting | None configured | Don't assume a test runner exists. |
 
@@ -85,17 +85,22 @@ wont/
     │   ├── BottomSheet.tsx      # Animated modal sheet: backdrop fade + sheet fade-up. Use for all sheets.
     │   ├── IconButton.tsx       # The 40pt bordered icon-circle. Use for every small icon action.
     │   ├── FormInputRow.tsx     # Labeled input row for the Add form
-    │   ├── FormPickerRow.tsx    # Tappable row that opens an OptionSheet
+    │   ├── FormPickerRow.tsx    # Standalone tappable row that opens an OptionSheet (own border, for the Add form)
+    │   ├── SettingsRow.tsx      # Flat icon + label + optional value/chevron row. For lists inside a shared Card.
     │   ├── OptionSheet.tsx      # Option picker built on BottomSheet
     │   ├── ScanSheet.tsx        # Photo-check flow: camera -> scanning -> verdict sheet. Fails open when the scanner is unreachable.
     │   ├── WontLogo.tsx         # Lowercase "wont" wordmark (SVG)
     │   └── Pengy.tsx            # <Pengy pose="wave|face|heart|star" size={n} />
     ├── context/
-    │   ├── AuthContext.tsx      # Fake auth: signIn/signOut flip a boolean
+    │   ├── AuthContext.tsx      # Fake auth. Holds AppUser | null; useCurrentUser() reads it inside the signed-in tree
     │   └── HabitsContext.tsx    # Habit + NewHabitInput types, seed habits, toggleHabit, addHabit
+    ├── hooks/
+    │   └── useProfileStats.ts   # Derives Profile's figures from habits + user. Screens render, hooks compute.
     ├── data/
     │   ├── habitIcons.tsx       # HabitIconKey registry mapping to Ionicons/MCI glyphs
-    │   └── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals, photo check
+    │   ├── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals, photo check
+    │   ├── profileMenu.ts       # The Profile settings list as data. Add or reorder rows here, not in the screen.
+    │   └── placeholders.ts      # Every value the app cannot compute yet, in one file. Delete entries as real sources land.
     ├── services/
     │   ├── habitPhoto.ts        # Camera capture (library fallback on simulator in dev) + resize to 1024px JPEG base64
     │   └── scanner.ts           # POSTs habit name + photo to the scanner server, returns {completed, confidence, reason}. URL comes from EXPO_PUBLIC_SCANNER_URL in .env (tunnel workflows) or falls back to the Metro host.
@@ -113,7 +118,7 @@ wont/
         ├── TodayScreen.tsx      # Date, filter chips, habit list with check circles
         ├── AddScreen.tsx        # New habit form
         ├── InsightsScreen.tsx
-        ├── ProfileScreen.tsx
+        ├── ProfileScreen.tsx    # Identity, streak card, stat rows, settings list, log out
         └── PlaceholderScreen.tsx
 ```
 
@@ -233,6 +238,8 @@ From `src/theme/spacing.ts`.
 - **Never** ship black text, black shadows, or black borders.
 - **Never** put more than one primary button on a screen.
 - **Never** create a new component before checking `src/components/` for an existing one.
+- **Never** hardcode a not-yet-real value (a name, email, streak, join date) inside a screen. It goes in `src/data/placeholders.ts` so there is one list of what still needs wiring.
+- **Never** compute a screen's figures inline in the screen. Derive them in a `src/hooks/` hook and let the screen render the result.
 - **Never** build or restructure a screen without reading `docs/design-brief.md` first.
 - **Never** use an Expo/library API without confirming it exists in the installed versions (`package.json`, Expo SDK 54).
 - **Never** use em dashes, emojis, or guilt language in user-facing copy. See Voice and Copy.

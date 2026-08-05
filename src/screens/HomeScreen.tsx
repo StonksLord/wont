@@ -10,6 +10,7 @@ import { IconButton } from '../components/IconButton';
 import { Pengy } from '../components/Pengy';
 import { ScanSheet } from '../components/ScanSheet';
 import { Screen } from '../components/Screen';
+import { useCurrentUser } from '../context/AuthContext';
 import { Habit, useHabits } from '../context/HabitsContext';
 import { MainStackParamList } from '../navigation/types';
 import { colors, spacing, typography } from '../theme';
@@ -17,6 +18,7 @@ import { colors, spacing, typography } from '../theme';
 export function HomeScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<MainStackParamList>>();
   const { habits, toggleHabit } = useHabits();
+  const user = useCurrentUser();
   const [scanHabit, setScanHabit] = useState<Habit | null>(null);
   const doneCount = habits.filter((h) => h.done).length;
 
@@ -33,7 +35,7 @@ export function HomeScreen() {
     <Screen scroll>
       <FadeInView style={styles.header}>
         <View>
-          <Text style={styles.greeting}>Good morning, Sarah</Text>
+          <Text style={styles.greeting}>Good morning, {user.name}</Text>
           <Text style={styles.subtitle}>Ready for a gentle day?</Text>
         </View>
         <View style={styles.headerActions}>

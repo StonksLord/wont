@@ -10,8 +10,11 @@ import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 
-const envPath = fileURLToPath(new URL('.env', import.meta.url));
-if (fs.existsSync(envPath)) {
+// server/.env holds the provider keys; the root .env.local holds the public
+// Supabase URL and publishable key the app also uses.
+function loadEnvFile(relativePath) {
+  const envPath = fileURLToPath(new URL(relativePath, import.meta.url));
+  if (!fs.existsSync(envPath)) return;
   for (const line of fs.readFileSync(envPath, 'utf8').split(/\r?\n/)) {
     const match = line.match(/^\s*([A-Za-z0-9_]+)\s*=\s*(.*?)\s*$/);
     if (match && !(match[1] in process.env)) {
@@ -19,6 +22,12 @@ if (fs.existsSync(envPath)) {
     }
   }
 }
+loadEnvFile('.env');
+loadEnvFile('../.env.local');
+
+const SUPABASE_URL = process.env.SUPABASE_URL ?? process.env.EXPO_PUBLIC_SUPABASE_URL;
+const SUPABASE_KEY =
+  process.env.SUPABASE_PUBLISHABLE_KEY ?? process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
 const PORT = Number(process.env.PORT ?? 8787);
 const MAX_BODY_BYTES = 20 * 1024 * 1024;
@@ -148,9 +157,48 @@ const scan = PROVIDER === 'openai' ? scanWithOpenAI : scanWithAnthropic;
 
 const CORS_HEADERS = {
   'access-control-allow-origin': '*',
-  'access-control-allow-headers': 'content-type',
+  'access-control-allow-headers': 'content-type, authorization, bypass-tunnel-reminder',
   'access-control-allow-methods': 'POST, GET, OPTIONS',
 };
+
+// Only signed-in wont users may spend scanner credits. Supabase Auth checks
+// the access token for us; no service key needed.
+async function verifyUser(req) {
+  const header = req.headers.authorization ?? '';
+  const token = header.startsWith('Bearer ') ? header.slice(7) : null;
+  if (!token || !SUPABASE_URL || !SUPABASE_KEY) return null;
+  const response = await fetch(`${SUPABASE_URL}/auth/v1/user`, {
+    headers: { apikey: SUPABASE_KEY, authorization: `Bearer ${token}` },
+  });
+  if (!response.ok) return null;
+  const user = await response.json();
+  return user?.id ? { id: user.id, token } : null;
+}
+
+// Keeps the verdict (never the photo), written as the user so RLS applies.
+// Best effort: a failed log never fails the scan.
+async function recordScan(user, habitId, verdict) {
+  try {
+    const response = await fetch(`${SUPABASE_URL}/rest/v1/scan_results`, {
+      method: 'POST',
+      headers: {
+        apikey: SUPABASE_KEY,
+        authorization: `Bearer ${user.token}`,
+        'content-type': 'application/json',
+        prefer: 'return=minimal',
+      },
+      body: JSON.stringify({
+        habit_id: habitId ?? null,
+        completed: Boolean(verdict.completed),
+        confidence: verdict.confidence,
+        reason: verdict.reason ?? null,
+      }),
+    });
+    if (!response.ok) console.warn('[scan] could not record result:', response.status);
+  } catch (error) {
+    console.warn('[scan] could not record result:', error?.message ?? error);
+  }
+}
 
 function json(res, status, body) {
   res.writeHead(status, { 'content-type': 'application/json', ...CORS_HEADERS });
@@ -167,6 +215,15 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method !== 'POST' || req.url !== '/scan') return json(res, 404, { error: 'Not found' });
 
+  let user;
+  try {
+    user = await verifyUser(req);
+  } catch (error) {
+    console.error('[scan] auth check failed:', error?.message ?? error);
+    return json(res, 503, { error: 'Auth check unavailable' });
+  }
+  if (!user) return json(res, 401, { error: 'Sign in required' });
+
   let size = 0;
   const chunks = [];
   for await (const chunk of req) {
@@ -176,12 +233,15 @@ const server = http.createServer(async (req, res) => {
   }
 
   try {
-    const { habitName, imageBase64, mediaType } = JSON.parse(Buffer.concat(chunks).toString('utf8'));
+    const { habitId, habitName, imageBase64, mediaType } = JSON.parse(
+      Buffer.concat(chunks).toString('utf8')
+    );
     if (!habitName || !imageBase64) {
       return json(res, 400, { error: 'habitName and imageBase64 are required' });
     }
     const verdict = await scan({ habitName, imageBase64, mediaType });
     console.log(`[scan] "${habitName}" -> ${verdict.completed ? 'pass' : 'fail'} (${verdict.confidence}) ${verdict.reason}`);
+    await recordScan(user, habitId, verdict);
     return json(res, 200, verdict);
   } catch (error) {
     console.error('[scan] failed:', error?.message ?? error);
@@ -191,6 +251,11 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`Scanner provider: ${PROVIDER}`);
+  if (!SUPABASE_URL || !SUPABASE_KEY) {
+    console.warn(
+      'Warning: Supabase URL or publishable key not found (root .env.local). Every scan will be refused with 401.'
+    );
+  }
   if (PROVIDER === 'openai' && !process.env.OPENAI_API_KEY) {
     console.warn('Warning: OPENAI_API_KEY is not set in server/.env.');
   }

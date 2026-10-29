@@ -1,4 +1,5 @@
 import Constants from 'expo-constants';
+import { supabase } from './supabase';
 
 export type ScanVerdict = {
   completed: boolean;
@@ -21,7 +22,17 @@ function resolveScannerUrl(): string {
   return `http://${host}:${SCANNER_PORT}`;
 }
 
-export async function scanHabitPhoto(habitName: string, imageBase64: string): Promise<ScanVerdict> {
+export async function scanHabitPhoto(
+  habitId: string,
+  habitName: string,
+  imageBase64: string
+): Promise<ScanVerdict> {
+  // The scanner only answers signed-in people, so it can't be used to spend
+  // API credits by anyone who finds the URL.
+  const { data } = await supabase.auth.getSession();
+  const accessToken = data.session?.access_token;
+  if (!accessToken) throw new Error('Not signed in');
+
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), SCAN_TIMEOUT_MS);
   try {
@@ -29,8 +40,12 @@ export async function scanHabitPhoto(habitName: string, imageBase64: string): Pr
       method: 'POST',
       // The extra header skips localtunnel's browser interstitial; other
       // hosts ignore it.
-      headers: { 'content-type': 'application/json', 'bypass-tunnel-reminder': '1' },
-      body: JSON.stringify({ habitName, imageBase64, mediaType: 'image/jpeg' }),
+      headers: {
+        'content-type': 'application/json',
+        'bypass-tunnel-reminder': '1',
+        authorization: `Bearer ${accessToken}`,
+      },
+      body: JSON.stringify({ habitId, habitName, imageBase64, mediaType: 'image/jpeg' }),
       signal: controller.signal,
     });
     if (!response.ok) throw new Error(`Scanner responded with ${response.status}`);

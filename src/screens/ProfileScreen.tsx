@@ -1,6 +1,7 @@
+import { Ionicons } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { Card } from '../components/Card';
 import { FadeInView } from '../components/FadeInView';
 import { Pengy } from '../components/Pengy';
@@ -9,6 +10,7 @@ import { SecondaryButton } from '../components/SecondaryButton';
 import { SettingsRow } from '../components/SettingsRow';
 import { useAuth, useCurrentUser } from '../context/AuthContext';
 import { ProfileMenuItem, profileMenu } from '../data/profileMenu';
+import { useNest } from '../hooks/useNest';
 import { useProfileStats } from '../hooks/useProfileStats';
 import { colors, spacing, typography } from '../theme';
 import { MainStackParamList } from '../navigation/types';
@@ -21,9 +23,11 @@ export function ProfileScreen() {
   const { signOut } = useAuth();
   const user = useCurrentUser();
   const { streakDays, stats } = useProfileStats();
+  const { pebbles } = useNest();
 
-  const openMenuItem = (item: ProfileMenuItem) => {
-    if (item.route) navigation.navigate(item.route);
+  const openMenuItem = ({ target }: ProfileMenuItem) => {
+    if ('screen' in target) navigation.navigate(target.screen);
+    else navigation.navigate('ComingSoon', { section: target.comingSoon });
   };
 
   return (
@@ -41,13 +45,21 @@ export function ProfileScreen() {
       </FadeInView>
 
       <FadeInView delay={sectionDelay(2)}>
-        <Card tone="pale" style={styles.streakCard}>
-          <Pengy pose="star" size={48} />
-          <View style={styles.streakText}>
-            <Text style={styles.streakValue}>{streakDays} day streak</Text>
-            <Text style={styles.streakNote}>Keep going, you're doing great.</Text>
-          </View>
-        </Card>
+        <Pressable
+          onPress={() => navigation.navigate('Progress')}
+          accessibilityRole="button"
+          accessibilityLabel={`${streakDays} day streak. Open Pengy's nest.`}
+          style={({ pressed }) => pressed && styles.pressed}
+        >
+          <Card tone="pale" style={styles.streakCard}>
+            <Pengy pose="star" size={48} />
+            <View style={styles.streakText}>
+              <Text style={styles.streakValue}>{streakDays} day streak</Text>
+              <Text style={styles.streakNote}>{pebbles} pebbles in Pengy's nest</Text>
+            </View>
+            <Ionicons name="chevron-forward" size={16} color={colors.textSecondary} />
+          </Card>
+        </Pressable>
       </FadeInView>
 
       <FadeInView delay={sectionDelay(3)}>
@@ -112,6 +124,9 @@ const styles = StyleSheet.create({
   email: {
     ...typography.caption,
     color: colors.textSecondary,
+  },
+  pressed: {
+    opacity: 0.7,
   },
   streakCard: {
     flexDirection: 'row',

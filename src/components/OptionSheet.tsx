@@ -62,7 +62,7 @@ const styles = StyleSheet.create({
     color: colors.textPrimary,
   },
   optionLabelSelected: {
-    fontFamily: typography.bodyMedium.fontFamily,
+    ...typography.bodyMedium,
     color: colors.buttonBlue,
   },
 });

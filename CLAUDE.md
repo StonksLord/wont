@@ -26,9 +26,9 @@ Do these at the start of every session, before writing any code:
 
 Wont is a gentle iOS habit tracker built with Expo / React Native, centered on Pengy, a soft penguin mascot. The emotional goal is "small habits without guilt." It must never feel like a gym tracker, corporate dashboard, or generic AI-generated startup UI. Full product spec (screen-by-screen layouts and copy) is in `docs/design-brief.md`.
 
-## Gamification: Pengy's nest
+## Gamification: on hold
 
-Every finished habit is a pebble for Pengy's nest; a photo Pengy verifies earns one extra, shiny pebble. Pebbles grow the nest through named levels and unlock keepsakes (`src/data/nest.ts`). Pebbles only ever add up: nothing is lost for a missed day, and rest days never cost anything. Keep any new reward mechanic in that spirit: no penalties, no countdowns, no loss aversion.
+There is no gamification in the app right now: no streaks, points, levels, or rewards. It was taken out until the design is settled, so don't add any back without being asked. Completions are still stored by date in `habit_completions` (with `verified` for photo checks), so a future system can be built from real history. Whatever comes back must keep the spirit of the app: no penalties, no countdowns, no loss aversion. The pebbles on Home are just progress dots, one per habit today.
 
 ## Tech stack
 
@@ -62,7 +62,7 @@ wont/
 ├── assets/
 │   ├── icon.png, splash-icon.png, favicon.png, android-icon-*.png
 │   └── pengy/                   # Mascot art: pengy-wave, pengy-face, pengy-heart, pengy-star (.png)
-├── pengy images/                # Reference mockups (design source, not bundled in the app)
+├── pengy images/                # Reference mockups (design source, not bundled). Gitignored: local only, not in the repo
 ├── supabase/
 │   ├── migrations/              # SQL schema + RLS policies. The source of truth for the database
 │   └── functions/
@@ -84,10 +84,9 @@ wont/
     │   ├── TextLink.tsx
     │   ├── TextField.tsx        # Rounded input, light border
     │   ├── BackButton.tsx       # IconButton with a back chevron
-    │   ├── HabitRow.tsx         # Row opens the habit; check circle toggles (camera glyph for photo habits), floats the earned pebble
-    │   ├── Pebble.tsx           # One oval pebble: plain / shiny / empty / open. The unit of the nest
-    │   ├── PebbleRow.tsx        # A gathered, slightly tilted row of pebbles (progress path, level meter)
-    │   ├── NestCard.tsx         # Home's doorway to Pengy's nest: pebble pile, count, next level
+    │   ├── HabitRow.tsx         # Row opens the habit; check circle toggles (camera glyph for photo habits)
+    │   ├── Pebble.tsx           # One oval progress dot: plain (done) / empty (not yet)
+    │   ├── PebbleRow.tsx        # A gathered, slightly tilted row of pebbles (Home's progress path)
     │   ├── EmptyState.tsx       # In-card empty state: optional Pengy, title, message, optional primary action
     │   ├── HabitListPlaceholder.tsx # Still placeholder rows shaped like HabitRow, shown in a Card while habits load
     │   ├── FormError.tsx        # Soft peach note for form errors. Never red text
@@ -100,26 +99,23 @@ wont/
     │   ├── FormPickerRow.tsx    # Standalone tappable row that opens an OptionSheet (own border, for the Add form)
     │   ├── SettingsRow.tsx      # Flat icon + label + optional value/chevron row. For lists inside a shared Card.
     │   ├── OptionSheet.tsx      # Option picker built on BottomSheet
-    │   ├── ScanSheet.tsx        # Photo-check flow: camera -> photo with sweep while scanning -> verdict + pebble reward. Retry offers "Count it without a photo". Fails open when the scanner is unreachable.
+    │   ├── ScanSheet.tsx        # Photo-check flow: camera -> photo with sweep while scanning -> verdict. Retry offers "Count it without a photo". Fails open when the scanner is unreachable.
     │   ├── WontLogo.tsx         # Lowercase "wont" wordmark (SVG)
     │   └── Pengy.tsx            # <Pengy pose="wave|face|heart|star" size={n} />
     ├── context/
     │   ├── AuthContext.tsx      # Supabase session + profile as AppUser | null; useCurrentUser() reads it inside the signed-in tree
     │   └── HabitsContext.tsx    # Habit + NewHabitInput types, loads from Supabase; toggleHabit, setHabitDone(id, done, verified), addHabit (async), loading, syncError
     ├── hooks/
-    │   ├── useProfileStats.ts   # Derives Profile's figures from habits + user. Screens render, hooks compute.
+    │   ├── useProfileStats.ts   # Derives Profile's figures (today card, stat rows) from habits + user. Screens render, hooks compute.
     │   ├── useTodayProgress.ts  # Greeting, date, done count, hint copy, per-habit pebble path
-    │   ├── useNest.ts           # Pebbles, nest level, next step, streak week, keepsakes
     │   ├── useHabitCheck.ts     # What tapping a check does: photo habits open ScanSheet, others toggle
     │   ├── useHabitFilter.ts    # Today's All / To do / Done filter; rows stay put until the filter is re-picked
     │   └── useHabitDetail.ts    # A habit plus the fact rows for its detail page
     ├── data/
     │   ├── habitIcons.tsx       # HabitIconKey registry mapping to Ionicons/MCI glyphs
     │   ├── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals
-    │   ├── nest.ts              # Nest levels and keepsakes (the gamification rules, as data)
     │   ├── comingSoon.ts        # Every reachable-but-unbuilt section and its copy. Delete an entry when it gets a real screen.
-    │   ├── profileMenu.ts       # The Profile settings list as data. Add or reorder rows here, not in the screen.
-    │   └── placeholders.ts      # Every value the app cannot compute yet, in one file. Delete entries as real sources land.
+    │   └── profileMenu.ts       # The Profile settings list as data. Add or reorder rows here, not in the screen.
     ├── types/
     │   └── database.ts          # Supabase table types, mirrors supabase/migrations
     ├── services/
@@ -131,7 +127,7 @@ wont/
     ├── navigation/
     │   ├── RootNavigator.tsx    # Auth state → AuthNavigator or MainNavigator
     │   ├── AuthNavigator.tsx    # Stack: Welcome, Login, Register, ComingSoon
-    │   ├── MainNavigator.tsx    # Stack wrapping the tabs; Add is a modal; HabitDetail, Progress, ComingSoon are pushed
+    │   ├── MainNavigator.tsx    # Stack wrapping the tabs; Add is a modal; HabitDetail, ComingSoon are pushed
     │   ├── MainTabNavigator.tsx # Swipeable bottom tabs: Home, Today, Insights, Profile, with a custom tab bar
     │   └── types.ts             # Param list types for all three navigators
     └── screens/
@@ -142,10 +138,9 @@ wont/
         ├── TodayScreen.tsx      # Date, filter chips, habit list with check circles
         ├── AddScreen.tsx        # New habit form
         ├── HabitDetailScreen.tsx # One habit: hero card, about, facts, Mark as done / Take a photo
-        ├── ProgressScreen.tsx   # Pengy's nest: pebbles, level meter, streak week, keepsakes
         ├── ComingSoonScreen.tsx # Shared page for unbuilt sections, driven by data/comingSoon.ts
         ├── InsightsScreen.tsx
-        ├── ProfileScreen.tsx    # Identity, streak card, stat rows, settings list, log out
+        ├── ProfileScreen.tsx    # Identity, today card, stat rows, settings list, log out
         └── PlaceholderScreen.tsx
 ```
 
@@ -265,7 +260,7 @@ From `src/theme/spacing.ts`.
 - **Never** ship black text, black shadows, or black borders.
 - **Never** put more than one primary button on a screen.
 - **Never** create a new component before checking `src/components/` for an existing one.
-- **Never** hardcode a not-yet-real value (a name, email, streak, join date) inside a screen. It goes in `src/data/placeholders.ts` so there is one list of what still needs wiring.
+- **Never** hardcode a not-yet-real value (a name, email, streak, join date) inside a screen. It goes in `src/data/placeholders.ts` (create it if it doesn't exist) so there is one list of what still needs wiring.
 - **Never** compute a screen's figures inline in the screen. Derive them in a `src/hooks/` hook and let the screen render the result.
 - **Never** build or restructure a screen without reading `docs/design-brief.md` first.
 - **Never** use an Expo/library API without confirming it exists in the installed versions (`package.json`, Expo SDK 58).

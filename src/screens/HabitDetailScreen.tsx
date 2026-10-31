@@ -27,7 +27,7 @@ export function HabitDetailScreen({ navigation, route }: Props) {
     return (
       <PlaceholderScreen
         title="This habit isn't here anymore"
-        message="Your pebbles are still safe in Pengy's nest."
+        message="Everything you did with it still counts."
         pose="face"
         onBack={() => navigation.goBack()}
       />
@@ -88,7 +88,7 @@ export function HabitDetailScreen({ navigation, route }: Props) {
           <>
             {habit.photoCheck ? (
               <Text style={styles.photoHint}>
-                Pengy will check a quick photo. A pass earns a shiny pebble.
+                Pengy will check a quick photo.
               </Text>
             ) : null}
             <PrimaryButton

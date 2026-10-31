@@ -8,7 +8,6 @@ import { FormError } from '../components/FormError';
 import { HabitListPlaceholder } from '../components/HabitListPlaceholder';
 import { HabitRow } from '../components/HabitRow';
 import { IconButton } from '../components/IconButton';
-import { NestCard } from '../components/NestCard';
 import { PebbleRow } from '../components/PebbleRow';
 import { Pengy } from '../components/Pengy';
 import { ScanSheet } from '../components/ScanSheet';
@@ -101,10 +100,6 @@ export function HomeScreen() {
             </Card>
           </FadeInView>
 
-          <FadeInView delay={90} style={styles.nest}>
-            <NestCard onPress={() => navigation.navigate('Progress')} />
-          </FadeInView>
-
           <FadeInView delay={110}>
             <Text style={styles.sectionTitle}>Your habits</Text>
           </FadeInView>
@@ -179,9 +174,6 @@ const styles = StyleSheet.create({
   progressHint: {
     ...typography.bodyMedium,
     color: colors.buttonBlue,
-    marginTop: spacing.md,
-  },
-  nest: {
     marginTop: spacing.md,
   },
   sectionTitle: {

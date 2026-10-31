@@ -18,8 +18,6 @@ export type MainStackParamList = {
   Tabs: undefined;
   Add: undefined;
   HabitDetail: { habitId: string };
-  // Pengy's nest: pebbles, nest level, streak week, keepsakes.
-  Progress: undefined;
   // One shared page for every section that isn't built yet.
   ComingSoon: { section: ComingSoonKey };
 };

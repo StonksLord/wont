@@ -43,3 +43,6 @@ yarn-error.*
 
 # supabase cli link state
 supabase/.temp/
+
+# design reference mockups (kept locally, not in the repo)
+/pengy images/

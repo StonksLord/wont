@@ -1,9 +1,8 @@
 import { StyleSheet, View, ViewStyle } from 'react-native';
 import { colors, hexToRgba } from '../theme';
 
-// plain: a finished habit. shiny: the bonus for a photo Pengy checked.
-// empty: not yet. open: today, still waiting (a soft outline, never a gap).
-export type PebbleTone = 'plain' | 'shiny' | 'empty' | 'open';
+// plain: a finished habit. empty: not yet.
+export type PebbleTone = 'plain' | 'empty';
 
 type Props = {
   size?: number;
@@ -15,7 +14,7 @@ type Props = {
   style?: ViewStyle;
 };
 
-// One unit of progress in Pengy's nest: a small, slightly wide oval.
+// One dot of progress: a small, slightly wide oval.
 export function Pebble({ size = 12, tone = 'plain', color = colors.softBlue, tilt = 0, style }: Props) {
   return (
     <View
@@ -27,9 +26,7 @@ export function Pebble({ size = 12, tone = 'plain', color = colors.softBlue, til
           transform: [{ rotate: `${tilt}deg` }],
         },
         tone === 'plain' && { backgroundColor: color },
-        tone === 'shiny' && styles.shiny,
         tone === 'empty' && styles.empty,
-        tone === 'open' && styles.open,
         style,
       ]}
     />
@@ -37,15 +34,7 @@ export function Pebble({ size = 12, tone = 'plain', color = colors.softBlue, til
 }
 
 const styles = StyleSheet.create({
-  shiny: {
-    backgroundColor: colors.yellow,
-  },
   empty: {
     backgroundColor: hexToRgba(colors.textSecondary, 0.16),
-  },
-  open: {
-    backgroundColor: colors.card,
-    borderWidth: 1.5,
-    borderColor: colors.buttonBlue,
   },
 });

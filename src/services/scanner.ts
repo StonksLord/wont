@@ -1,4 +1,3 @@
-import Constants from 'expo-constants';
 import { supabase } from './supabase';
 
 export type ScanVerdict = {
@@ -7,20 +6,11 @@ export type ScanVerdict = {
   reason: string;
 };
 
-const SCANNER_PORT = 8787;
 const SCAN_TIMEOUT_MS = 45000;
 
-// On networks where the phone cannot reach this machine directly (eduroam
-// and other isolated Wi-Fi), tunnel port 8787 and put the public URL in a
-// root .env as EXPO_PUBLIC_SCANNER_URL, then restart `expo start`.
-// Otherwise the scanner is assumed to run on the same machine as Metro.
-function resolveScannerUrl(): string {
-  const override = process.env.EXPO_PUBLIC_SCANNER_URL;
-  if (override) return override.replace(/\/+$/, '');
-  const hostUri = Constants.expoConfig?.hostUri;
-  const host = hostUri?.split(':')[0] ?? 'localhost';
-  return `http://${host}:${SCANNER_PORT}`;
-}
+// The scanner is the `scan` Supabase Edge Function (supabase/functions/scan).
+const SCAN_URL = `${process.env.EXPO_PUBLIC_SUPABASE_URL}/functions/v1/scan`;
+const SUPABASE_KEY = process.env.EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY ?? '';
 
 export async function scanHabitPhoto(
   habitId: string,
@@ -36,13 +26,11 @@ export async function scanHabitPhoto(
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), SCAN_TIMEOUT_MS);
   try {
-    const response = await fetch(`${resolveScannerUrl()}/scan`, {
+    const response = await fetch(SCAN_URL, {
       method: 'POST',
-      // The extra header skips localtunnel's browser interstitial; other
-      // hosts ignore it.
       headers: {
         'content-type': 'application/json',
-        'bypass-tunnel-reminder': '1',
+        apikey: SUPABASE_KEY,
         authorization: `Bearer ${accessToken}`,
       },
       body: JSON.stringify({ habitId, habitName, imageBase64, mediaType: 'image/jpeg' }),

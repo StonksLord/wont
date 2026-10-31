@@ -5,10 +5,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 @AGENTS.md
 
 ## Start
-cd server
-npm run dev
-
 npx expo start --tunnel
+
+Deploy the scanner after changing it: `npx supabase@2 functions deploy scan --use-api`
 
 ## Session Start — Read This First
 
@@ -46,7 +45,7 @@ Update this section whenever a dependency is added, removed, or upgraded.
 | Camera | `expo-image-picker` + `expo-image-manipulator` | Photo-check capture (camera only, no gallery in prod) and client-side resize to 1024px before upload. Config plugin in `app.json` sets the camera permission copy. |
 | State | React contexts in `src/context/`, derived values in `src/hooks/` | `AuthContext` wraps the Supabase session plus the `profiles` row as an `AppUser`; `signIn(email, password)` / `signUp(name, email, password)` are async and resolve to a gentle message, `loading` covers the launch session check, `user !== null` is the signed-in check. `HabitsContext` loads habits plus today's completions on sign-in and writes optimistically, rolling back with `syncError` on failure. |
 | Database + auth | Supabase (`@supabase/supabase-js` + `expo-sqlite` localStorage for the session) | Client in `src/services/supabase.ts`; all row mapping in `src/services/habitsApi.ts` (screens never see column names). Schema lives in `supabase/migrations/` with RLS on every table; types in `src/types/database.ts` (regenerate with `npx supabase gen types typescript --linked`). Completions are one row per habit per **local** day (`local_date`, from `src/services/dates.ts`), never a `done` flag. Photos are never stored, only the verdict (`scan_results`). Env: `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in root `.env.local`. Never ship a secret/service-role key in the app. |
-| Backend | Local scanner server in `server/` | Dev-only Node server (`server/index.mjs`, port 8787) that calls the Claude API (`claude-opus-4-8` vision + structured outputs) to verify habit photos. Temporary fallback: set `SCANNER_PROVIDER=openai` + `OPENAI_API_KEY` in `server/.env` to use OpenAI instead (billing workaround); switch back to Anthropic once credits work. Holds `ANTHROPIC_API_KEY` in `server/.env` so the key never ships in the app. The app finds it via the Metro host using `expo-constants` (`src/services/scanner.ts`). Replace with a deployed serverless function later. `/scan` requires the user's Supabase access token (checked against `/auth/v1/user`) and logs the verdict to `scan_results`; it reads the Supabase URL/key from the root `.env.local`. |
+| Backend | Supabase Edge Function `scan` (`supabase/functions/scan/index.ts`) | Deno function that verifies habit photos with the Claude API (`claude-opus-4-8` vision + structured outputs). Temporary fallback: OpenAI is used while no `ANTHROPIC_API_KEY` secret is set (billing workaround); set `ANTHROPIC_API_KEY` + `SCANNER_PROVIDER=anthropic` once credits work. Provider keys are Supabase secrets (`npx supabase@2 secrets set --env-file supabase/functions/.env`), never in the app. Rejects requests without a real user's access token (checked with `auth.getUser`) and logs the verdict to `scan_results` as that user. The app calls `<EXPO_PUBLIC_SUPABASE_URL>/functions/v1/scan` from `src/services/scanner.ts`. Excluded from the app's `tsconfig.json`. Logs: Supabase dashboard > Edge Functions > scan. |
 | Testing / linting | None configured | Don't assume a test runner exists. |
 
 Commands: `npm start` (Expo dev server), `npm run ios`, `npm run android`, `npm run web`.
@@ -64,12 +63,11 @@ wont/
 │   ├── icon.png, splash-icon.png, favicon.png, android-icon-*.png
 │   └── pengy/                   # Mascot art: pengy-wave, pengy-face, pengy-heart, pengy-star (.png)
 ├── pengy images/                # Reference mockups (design source, not bundled in the app)
-├── server/                      # Dev scanner server
-│   ├── index.mjs                # Claude vision photo check, listens on 8787
-│   ├── dev.mjs                  # `npm run dev`: starts the scanner, opens a cloudflared tunnel, writes the URL into the root .env
-│   └── .env                     # Holds the API key. Gitignored, along with cloudflared.exe
 ├── supabase/
-│   └── migrations/              # SQL schema + RLS policies. The source of truth for the database
+│   ├── migrations/              # SQL schema + RLS policies. The source of truth for the database
+│   └── functions/
+│       ├── scan/index.ts        # Edge Function: photo check (Claude vision, OpenAI fallback), logs the verdict
+│       └── .env                 # Local copy of the provider keys for `supabase secrets set --env-file`. Gitignored
 └── src/
     ├── theme/                   # Design tokens. The only source of colors, fonts, spacing, radii, motion.
     │   ├── index.ts             # Re-exports everything; import from '../theme'
@@ -129,7 +127,7 @@ wont/
     │   ├── habitsApi.ts         # Habits + completions queries; maps rows <-> the app's Habit type
     │   ├── dates.ts             # localToday(), device timezone, time/date conversions
     │   ├── habitPhoto.ts        # Camera capture (library fallback on simulator in dev) + resize to 1024px JPEG base64
-    │   └── scanner.ts           # POSTs habit name + photo to the scanner server, returns {completed, confidence, reason}. URL comes from EXPO_PUBLIC_SCANNER_URL in .env (tunnel workflows) or falls back to the Metro host.
+    │   └── scanner.ts           # POSTs habit name + photo to the `scan` Edge Function with the user's token, returns {completed, confidence, reason}
     ├── navigation/
     │   ├── RootNavigator.tsx    # Auth state → AuthNavigator or MainNavigator
     │   ├── AuthNavigator.tsx    # Stack: Welcome, Login, Register, ComingSoon

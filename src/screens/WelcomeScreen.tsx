@@ -38,11 +38,6 @@ export function WelcomeScreen({ navigation }: Props) {
         />
       </FadeInView>
 
-      <View style={styles.dots}>
-        <View style={[styles.dot, styles.dotActive]} />
-        <View style={styles.dot} />
-        <View style={styles.dot} />
-      </View>
     </Screen>
   );
 }
@@ -75,25 +70,9 @@ const styles = StyleSheet.create({
   },
   actions: {
     gap: spacing.md,
-    marginBottom: spacing.lg,
+    marginBottom: spacing.xl,
   },
   link: {
     marginTop: spacing.xs,
-  },
-  dots: {
-    flexDirection: 'row',
-    alignSelf: 'center',
-    gap: spacing.xs,
-    marginBottom: spacing.lg,
-  },
-  dot: {
-    width: 6,
-    height: 6,
-    borderRadius: 3,
-    backgroundColor: colors.border,
-  },
-  dotActive: {
-    backgroundColor: colors.buttonBlue,
-    width: 18,
   },
 });

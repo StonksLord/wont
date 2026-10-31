@@ -7,8 +7,10 @@ const poses = {
   star: require('../../assets/pengy/pengy-star.png'),
 };
 
+export type PengyPose = keyof typeof poses;
+
 type Props = {
-  pose: keyof typeof poses;
+  pose: PengyPose;
   size?: number;
   style?: ImageStyle;
 };

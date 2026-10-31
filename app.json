@@ -7,7 +7,11 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wont.wont",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -16,7 +20,10 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -29,7 +36,15 @@
         {
           "cameraPermission": "Wont uses the camera so Pengy can see the habit you finished."
         }
-      ]
-    ]
+      ],
+      "expo-status-bar",
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b75993bc-6a59-4204-b5c4-96cd0a8b0530"
+      }
+    },
+    "owner": "wont"
   }
 }

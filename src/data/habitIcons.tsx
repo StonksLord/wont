@@ -1,4 +1,5 @@
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
+import { colors } from '../theme';
 
 export type HabitIconKey =
   | 'sun'
@@ -37,6 +38,9 @@ export const habitIconPickerOptions: HabitIconKey[] = [
   'book',
   'dumbbell',
   'bed',
+  'sun',
+  'heart',
+  'noSugar',
 ];
 
 type HabitIconProps = {
@@ -45,7 +49,7 @@ type HabitIconProps = {
   color?: string;
 };
 
-export function HabitIcon({ iconKey, size = 20, color = '#4F5F7C' }: HabitIconProps) {
+export function HabitIcon({ iconKey, size = 20, color = colors.textPrimary }: HabitIconProps) {
   const def = habitIconRegistry[iconKey];
   if (def.lib === 'mci') {
     return <MaterialCommunityIcons name={def.name} size={size} color={color} />;

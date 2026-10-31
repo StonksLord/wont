@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { BackButton } from '../components/BackButton';
 import { FadeInView } from '../components/FadeInView';
+import { FormError } from '../components/FormError';
 import { Pengy } from '../components/Pengy';
 import { PrimaryButton } from '../components/PrimaryButton';
 import { Screen } from '../components/Screen';
@@ -25,9 +26,11 @@ export function LoginScreen({ navigation }: Props) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
+  const [submitting, setSubmitting] = useState(false);
 
-  const handleLogin = () => {
-    if (!isValidEmail(email)) {
+  const handleLogin = async () => {
+    const trimmedEmail = email.trim();
+    if (!isValidEmail(trimmedEmail)) {
       setError('Please enter a valid email.');
       return;
     }
@@ -36,7 +39,11 @@ export function LoginScreen({ navigation }: Props) {
       return;
     }
     setError(null);
-    signIn();
+    setSubmitting(true);
+    // On success the auth listener swaps to the signed-in tree on its own.
+    const message = await signIn(trimmedEmail, password);
+    setSubmitting(false);
+    if (message) setError(message);
   };
 
   return (
@@ -58,12 +65,12 @@ export function LoginScreen({ navigation }: Props) {
         <SecondaryButton
           label="Continue with Apple"
           icon={<Ionicons name="logo-apple" size={18} color={colors.textPrimary} />}
-          onPress={() => {}}
+          onPress={() => navigation.navigate('ComingSoon', { section: 'socialLogin' })}
         />
         <SecondaryButton
           label="Continue with Google"
           icon={<Ionicons name="logo-google" size={18} color={colors.textPrimary} />}
-          onPress={() => {}}
+          onPress={() => navigation.navigate('ComingSoon', { section: 'socialLogin' })}
         />
       </FadeInView>
 
@@ -87,11 +94,20 @@ export function LoginScreen({ navigation }: Props) {
           value={password}
           onChangeText={setPassword}
         />
-        {error ? <Text style={styles.error}>{error}</Text> : null}
-        <TextLink label="Forgot password?" onPress={() => {}} style={styles.forgot} />
+        {error ? <FormError message={error} /> : null}
+        <TextLink
+          label="Forgot password?"
+          onPress={() => navigation.navigate('ComingSoon', { section: 'resetPassword' })}
+          style={styles.forgot}
+        />
       </View>
 
-      <PrimaryButton label="Log in" onPress={handleLogin} style={styles.loginButton} />
+      <PrimaryButton
+        label={submitting ? 'Logging in' : 'Log in'}
+        onPress={handleLogin}
+        disabled={submitting}
+        style={styles.loginButton}
+      />
 
       <View style={styles.footer}>
         <Text style={styles.footerText}>New to Wont? </Text>
@@ -147,10 +163,6 @@ const styles = StyleSheet.create({
   },
   forgot: {
     alignSelf: 'flex-end',
-  },
-  error: {
-    ...typography.caption,
-    color: '#C96A5A',
   },
   loginButton: {
     marginBottom: spacing.lg,

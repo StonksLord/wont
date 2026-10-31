@@ -10,7 +10,7 @@ import { HomeScreen } from '../screens/HomeScreen';
 import { InsightsScreen } from '../screens/InsightsScreen';
 import { ProfileScreen } from '../screens/ProfileScreen';
 import { TodayScreen } from '../screens/TodayScreen';
-import { colors, motion } from '../theme';
+import { colors, motion, spacing, typography } from '../theme';
 import { MainTabParamList } from './types';
 
 const Tab = createMaterialTopTabNavigator<MainTabParamList>();
@@ -71,7 +71,7 @@ function TabItem({
       style={styles.tabItem}
     >
       <Animated.View style={[styles.tabItemInner, { transform: [{ scale }] }]}>
-        <Ionicons name={tabIcons[routeName]} size={24} color={tint} />
+        <Ionicons name={tabIcons[routeName]} size={22} color={tint} />
         <Text style={[styles.tabLabel, { color: tint }]}>{routeName}</Text>
       </Animated.View>
     </Pressable>
@@ -85,7 +85,7 @@ function BottomTabBar({ state, navigation }: MaterialTopTabBarProps) {
   const insets = useSafeAreaInsets();
 
   return (
-    <View style={[styles.bar, { paddingBottom: Math.max(insets.bottom, 8) }]}>
+    <View style={[styles.bar, { paddingBottom: Math.max(insets.bottom, spacing.sm) }]}>
       {state.routes.map((route, index) => (
         <TabItem
           key={route.key}
@@ -124,7 +124,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.card,
     borderTopWidth: StyleSheet.hairlineWidth,
     borderTopColor: colors.border,
-    paddingTop: 8,
+    paddingTop: spacing.sm,
   },
   tabItem: {
     flex: 1,
@@ -132,9 +132,8 @@ const styles = StyleSheet.create({
   },
   tabItemInner: {
     alignItems: 'center',
-    gap: 2,
   },
   tabLabel: {
-    fontSize: 11,
+    ...typography.caption,
   },
 });

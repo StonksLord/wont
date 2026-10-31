@@ -9,7 +9,12 @@ type Props = {
 
 export function TextLink({ label, onPress, style }: Props) {
   return (
-    <Pressable onPress={onPress} hitSlop={8}>
+    <Pressable
+      onPress={onPress}
+      hitSlop={8}
+      accessibilityRole="button"
+      style={({ pressed }) => pressed && styles.pressed}
+    >
       <Text style={[styles.label, style]}>{label}</Text>
     </Pressable>
   );
@@ -20,5 +25,8 @@ const styles = StyleSheet.create({
     ...typography.bodyMedium,
     color: colors.buttonBlue,
     textAlign: 'center',
+  },
+  pressed: {
+    opacity: 0.7,
   },
 });

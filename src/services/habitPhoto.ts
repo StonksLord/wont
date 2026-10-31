@@ -2,7 +2,7 @@ import { ImageManipulator, SaveFormat } from 'expo-image-manipulator';
 import * as ImagePicker from 'expo-image-picker';
 
 export type PhotoCaptureResult =
-  | { status: 'captured'; base64: string }
+  | { status: 'captured'; base64: string; uri: string }
   | { status: 'canceled' }
   | { status: 'denied' };
 
@@ -39,5 +39,6 @@ export async function captureHabitPhoto(): Promise<PhotoCaptureResult> {
   const image = await context.renderAsync();
   const saved = await image.saveAsync({ format: SaveFormat.JPEG, compress: 0.6, base64: true });
   if (!saved.base64) throw new Error('Could not read the photo');
-  return { status: 'captured', base64: saved.base64 };
+  // The resized file's uri lets the scan sheet show the photo Pengy is looking at.
+  return { status: 'captured', base64: saved.base64, uri: saved.uri };
 }

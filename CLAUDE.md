@@ -5,10 +5,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 @AGENTS.md
 
 ## Start
-cd server
-npm run dev
-
 npx expo start --tunnel
+
+Deploy the scanner after changing it: `npx supabase@2 functions deploy scan --use-api`
 
 ## Session Start — Read This First
 
@@ -19,7 +18,7 @@ Do these at the start of every session, before writing any code:
 3. Re-read the Design System, Colour Palette, Typography, Spacing, and Layout sections below before touching any UI.
 4. Skim `src/theme/` (`colors.ts`, `typography.ts`, `spacing.ts`). The tokens in code are canonical and win over any doc, including `docs/design-brief.md`.
 5. Building a new screen or changing a screen's structure? Read `docs/design-brief.md` first. It has screen-by-screen layouts and exact copy.
-6. Check `package.json` before using any Expo or library API. Installed SDK is Expo 54 even though AGENTS.md links v57 docs.
+6. Check `package.json` before using any Expo or library API. Installed SDK is Expo 58 (upgraded from 54 because Expo Go only runs the latest SDK); AGENTS.md links v57 docs, so verify against v58.
 7. Reuse components from `src/components/` before creating new ones.
 8. Writing any user-facing text? Re-read Voice and Copy below. It is strict.
 
@@ -27,21 +26,26 @@ Do these at the start of every session, before writing any code:
 
 Wont is a gentle iOS habit tracker built with Expo / React Native, centered on Pengy, a soft penguin mascot. The emotional goal is "small habits without guilt." It must never feel like a gym tracker, corporate dashboard, or generic AI-generated startup UI. Full product spec (screen-by-screen layouts and copy) is in `docs/design-brief.md`.
 
+## Gamification: Pengy's nest
+
+Every finished habit is a pebble for Pengy's nest; a photo Pengy verifies earns one extra, shiny pebble. Pebbles grow the nest through named levels and unlock keepsakes (`src/data/nest.ts`). Pebbles only ever add up: nothing is lost for a missed day, and rest days never cost anything. Keep any new reward mechanic in that spirit: no penalties, no countdowns, no loss aversion.
+
 ## Tech stack
 
 Update this section whenever a dependency is added, removed, or upgraded.
 
 | Layer | Choice | Notes |
 | --- | --- | --- |
-| Framework | Expo SDK 54, React Native 0.81, React 19 | AGENTS.md points at v57 docs; installed SDK is 54. Verify APIs against the installed version. |
-| Language | TypeScript ~5.9 | Strict-ish; keep everything typed. |
+| Framework | Expo SDK 58, React Native 0.88, React 19.3 | AGENTS.md points at v57 docs; installed SDK is 58. Verify APIs against the installed version. RN 0.88 removed `StyleSheet.absoluteFillObject`; spread `StyleSheet.absoluteFill` instead. Expo Go on the App Store only supports the newest SDK, so upgrade with `npx expo install expo@^NN --fix` when it moves on. |
+| Language | TypeScript ~6.0 | Strict-ish; keep everything typed. |
 | Navigation | React Navigation 7 | `native-stack` for the auth flow and the main stack (Add opens as a modal); `material-top-tabs` pinned to the bottom for the main tabs, so tabs are swipeable. Needs `react-native-pager-view`. |
 | Fonts | `@expo-google-fonts/nunito` + `expo-font` | Loaded in `App.tsx` before render. |
 | Icons | `@expo/vector-icons` (Ionicons, MaterialCommunityIcons) | Habit icons resolve through `src/data/habitIcons.tsx`, not ad-hoc. |
 | Graphics | `react-native-svg` | Used by `WontLogo`. Pengy poses are PNGs in `assets/pengy/`. |
 | Camera | `expo-image-picker` + `expo-image-manipulator` | Photo-check capture (camera only, no gallery in prod) and client-side resize to 1024px before upload. Config plugin in `app.json` sets the camera permission copy. |
-| State | React contexts in `src/context/`, derived values in `src/hooks/` | In-memory only. `AuthContext` holds an `AppUser` seeded from `src/data/placeholders.ts`; `signIn()` sets it, `signOut()` clears it, and `user !== null` is the signed-in check. |
-| Backend | Local scanner server in `server/` | Dev-only Node server (`server/index.mjs`, port 8787) that calls the Claude API (`claude-opus-4-8` vision + structured outputs) to verify habit photos. Temporary fallback: set `SCANNER_PROVIDER=openai` + `OPENAI_API_KEY` in `server/.env` to use OpenAI instead (billing workaround); switch back to Anthropic once credits work. Holds `ANTHROPIC_API_KEY` in `server/.env` so the key never ships in the app. The app finds it via the Metro host using `expo-constants` (`src/services/scanner.ts`). Replace with a deployed serverless function later. No persistence or real auth yet. |
+| State | React contexts in `src/context/`, derived values in `src/hooks/` | `AuthContext` wraps the Supabase session plus the `profiles` row as an `AppUser`; `signIn(email, password)` / `signUp(name, email, password)` are async and resolve to a gentle message, `loading` covers the launch session check, `user !== null` is the signed-in check. `HabitsContext` loads habits plus today's completions on sign-in and writes optimistically, rolling back with `syncError` on failure. |
+| Database + auth | Supabase (`@supabase/supabase-js` + `expo-sqlite` localStorage for the session) | Client in `src/services/supabase.ts`; all row mapping in `src/services/habitsApi.ts` (screens never see column names). Schema lives in `supabase/migrations/` with RLS on every table; types in `src/types/database.ts` (regenerate with `npx supabase gen types typescript --linked`). Completions are one row per habit per **local** day (`local_date`, from `src/services/dates.ts`), never a `done` flag. Photos are never stored, only the verdict (`scan_results`). Env: `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in root `.env.local`. Never ship a secret/service-role key in the app. |
+| Backend | Supabase Edge Function `scan` (`supabase/functions/scan/index.ts`) | Deno function that verifies habit photos with the Claude API (`claude-opus-4-8` vision + structured outputs). Temporary fallback: OpenAI is used while no `ANTHROPIC_API_KEY` secret is set (billing workaround); set `ANTHROPIC_API_KEY` + `SCANNER_PROVIDER=anthropic` once credits work. Provider keys are Supabase secrets (`npx supabase@2 secrets set --env-file supabase/functions/.env`), never in the app. Rejects requests without a real user's access token (checked with `auth.getUser`) and logs the verdict to `scan_results` as that user. The app calls `<EXPO_PUBLIC_SUPABASE_URL>/functions/v1/scan` from `src/services/scanner.ts`. Excluded from the app's `tsconfig.json`. Logs: Supabase dashboard > Edge Functions > scan. |
 | Testing / linting | None configured | Don't assume a test runner exists. |
 
 Commands: `npm start` (Expo dev server), `npm run ios`, `npm run android`, `npm run web`.
@@ -59,17 +63,18 @@ wont/
 │   ├── icon.png, splash-icon.png, favicon.png, android-icon-*.png
 │   └── pengy/                   # Mascot art: pengy-wave, pengy-face, pengy-heart, pengy-star (.png)
 ├── pengy images/                # Reference mockups (design source, not bundled in the app)
-├── server/                      # Dev scanner server
-│   ├── index.mjs                # Claude vision photo check, listens on 8787
-│   ├── dev.mjs                  # `npm run dev`: starts the scanner, opens a cloudflared tunnel, writes the URL into the root .env
-│   └── .env                     # Holds the API key. Gitignored, along with cloudflared.exe
+├── supabase/
+│   ├── migrations/              # SQL schema + RLS policies. The source of truth for the database
+│   └── functions/
+│       ├── scan/index.ts        # Edge Function: photo check (Claude vision, OpenAI fallback), logs the verdict
+│       └── .env                 # Local copy of the provider keys for `supabase secrets set --env-file`. Gitignored
 └── src/
     ├── theme/                   # Design tokens. The only source of colors, fonts, spacing, radii, motion.
     │   ├── index.ts             # Re-exports everything; import from '../theme'
     │   ├── colors.ts
     │   ├── typography.ts        # fonts + typography presets
     │   ├── spacing.ts           # spacing + radii
-    │   ├── motion.ts            # animation durations, easing, gentle spring config
+    │   ├── motion.ts            # animation durations, easing, gentle spring config, scanner sweep
     │   └── color-utils.ts       # hexToRgba(hex, alpha)
     ├── components/              # Shared UI. Reuse before building new.
     │   ├── Screen.tsx           # SafeAreaView wrapper: cream background, horizontal padding, optional scroll
@@ -78,8 +83,15 @@ wont/
     │   ├── SecondaryButton.tsx  # White with light border, animated press scale
     │   ├── TextLink.tsx
     │   ├── TextField.tsx        # Rounded input, light border
-    │   ├── BackButton.tsx
-    │   ├── HabitRow.tsx         # Icon + name + detail + circular check button (springs on complete)
+    │   ├── BackButton.tsx       # IconButton with a back chevron
+    │   ├── HabitRow.tsx         # Row opens the habit; check circle toggles (camera glyph for photo habits), floats the earned pebble
+    │   ├── Pebble.tsx           # One oval pebble: plain / shiny / empty / open. The unit of the nest
+    │   ├── PebbleRow.tsx        # A gathered, slightly tilted row of pebbles (progress path, level meter)
+    │   ├── NestCard.tsx         # Home's doorway to Pengy's nest: pebble pile, count, next level
+    │   ├── EmptyState.tsx       # In-card empty state: optional Pengy, title, message, optional primary action
+    │   ├── HabitListPlaceholder.tsx # Still placeholder rows shaped like HabitRow, shown in a Card while habits load
+    │   ├── FormError.tsx        # Soft peach note for form errors. Never red text
+    │   ├── FormSwitchRow.tsx    # On/off sibling of FormPickerRow for the Add form
     │   ├── FadeInView.tsx       # Mount animation: fade up 8px, use for list rows and screen entrances
     │   ├── PopIn.tsx            # Mount animation: gentle spring scale-in, use for checkmarks and badges
     │   ├── BottomSheet.tsx      # Animated modal sheet: backdrop fade + sheet fade-up. Use for all sheets.
@@ -88,26 +100,38 @@ wont/
     │   ├── FormPickerRow.tsx    # Standalone tappable row that opens an OptionSheet (own border, for the Add form)
     │   ├── SettingsRow.tsx      # Flat icon + label + optional value/chevron row. For lists inside a shared Card.
     │   ├── OptionSheet.tsx      # Option picker built on BottomSheet
-    │   ├── ScanSheet.tsx        # Photo-check flow: camera -> scanning -> verdict sheet. Fails open when the scanner is unreachable.
+    │   ├── ScanSheet.tsx        # Photo-check flow: camera -> photo with sweep while scanning -> verdict + pebble reward. Retry offers "Count it without a photo". Fails open when the scanner is unreachable.
     │   ├── WontLogo.tsx         # Lowercase "wont" wordmark (SVG)
     │   └── Pengy.tsx            # <Pengy pose="wave|face|heart|star" size={n} />
     ├── context/
-    │   ├── AuthContext.tsx      # Fake auth. Holds AppUser | null; useCurrentUser() reads it inside the signed-in tree
-    │   └── HabitsContext.tsx    # Habit + NewHabitInput types, seed habits, toggleHabit, addHabit
+    │   ├── AuthContext.tsx      # Supabase session + profile as AppUser | null; useCurrentUser() reads it inside the signed-in tree
+    │   └── HabitsContext.tsx    # Habit + NewHabitInput types, loads from Supabase; toggleHabit, setHabitDone(id, done, verified), addHabit (async), loading, syncError
     ├── hooks/
-    │   └── useProfileStats.ts   # Derives Profile's figures from habits + user. Screens render, hooks compute.
+    │   ├── useProfileStats.ts   # Derives Profile's figures from habits + user. Screens render, hooks compute.
+    │   ├── useTodayProgress.ts  # Greeting, date, done count, hint copy, per-habit pebble path
+    │   ├── useNest.ts           # Pebbles, nest level, next step, streak week, keepsakes
+    │   ├── useHabitCheck.ts     # What tapping a check does: photo habits open ScanSheet, others toggle
+    │   ├── useHabitFilter.ts    # Today's All / To do / Done filter; rows stay put until the filter is re-picked
+    │   └── useHabitDetail.ts    # A habit plus the fact rows for its detail page
     ├── data/
     │   ├── habitIcons.tsx       # HabitIconKey registry mapping to Ionicons/MCI glyphs
-    │   ├── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals, photo check
+    │   ├── habitOptions.ts      # Picker options: habit colors, categories, frequencies, goals
+    │   ├── nest.ts              # Nest levels and keepsakes (the gamification rules, as data)
+    │   ├── comingSoon.ts        # Every reachable-but-unbuilt section and its copy. Delete an entry when it gets a real screen.
     │   ├── profileMenu.ts       # The Profile settings list as data. Add or reorder rows here, not in the screen.
     │   └── placeholders.ts      # Every value the app cannot compute yet, in one file. Delete entries as real sources land.
+    ├── types/
+    │   └── database.ts          # Supabase table types, mirrors supabase/migrations
     ├── services/
+    │   ├── supabase.ts          # The one Supabase client (session persisted via expo-sqlite localStorage)
+    │   ├── habitsApi.ts         # Habits + completions queries; maps rows <-> the app's Habit type
+    │   ├── dates.ts             # localToday(), device timezone, time/date conversions
     │   ├── habitPhoto.ts        # Camera capture (library fallback on simulator in dev) + resize to 1024px JPEG base64
-    │   └── scanner.ts           # POSTs habit name + photo to the scanner server, returns {completed, confidence, reason}. URL comes from EXPO_PUBLIC_SCANNER_URL in .env (tunnel workflows) or falls back to the Metro host.
+    │   └── scanner.ts           # POSTs habit name + photo to the `scan` Edge Function with the user's token, returns {completed, confidence, reason}
     ├── navigation/
     │   ├── RootNavigator.tsx    # Auth state → AuthNavigator or MainNavigator
-    │   ├── AuthNavigator.tsx    # Stack: Welcome, Login, Register
-    │   ├── MainNavigator.tsx    # Stack wrapping the tabs; Add is pushed as a modal
+    │   ├── AuthNavigator.tsx    # Stack: Welcome, Login, Register, ComingSoon
+    │   ├── MainNavigator.tsx    # Stack wrapping the tabs; Add is a modal; HabitDetail, Progress, ComingSoon are pushed
     │   ├── MainTabNavigator.tsx # Swipeable bottom tabs: Home, Today, Insights, Profile, with a custom tab bar
     │   └── types.ts             # Param list types for all three navigators
     └── screens/
@@ -117,6 +141,9 @@ wont/
         ├── HomeScreen.tsx       # Greeting, progress card with Pengy, habit list
         ├── TodayScreen.tsx      # Date, filter chips, habit list with check circles
         ├── AddScreen.tsx        # New habit form
+        ├── HabitDetailScreen.tsx # One habit: hero card, about, facts, Mark as done / Take a photo
+        ├── ProgressScreen.tsx   # Pengy's nest: pebbles, level meter, streak week, keepsakes
+        ├── ComingSoonScreen.tsx # Shared page for unbuilt sections, driven by data/comingSoon.ts
         ├── InsightsScreen.tsx
         ├── ProfileScreen.tsx    # Identity, streak card, stat rows, settings list, log out
         └── PlaceholderScreen.tsx
@@ -210,7 +237,7 @@ From `src/theme/spacing.ts`.
 **Animations**
 
 - Animate `transform` and `opacity` only, with the built-in `Animated` API and `useNativeDriver: true`. No layout-thrashing animated width/height/color. No reanimated or other animation libraries.
-- Durations, easing, and spring config come from `motion` in `src/theme` (`durationPress` 90, `durationFast` 140, `durationBase` 220, `easeOut`, `gentleSpring`). Do not invent new timings.
+- Durations, easing, and spring config come from `motion` in `src/theme` (`durationPress` 90, `durationFast` 140, `durationBase` 220, `easeOut`, `gentleSpring`). Do not invent new timings. The single exception is `durationSweep` (1600), the scanner's sweep across the photo, which is the only loop in the app and runs only while a scan is in flight.
 - Gentle and quick: under 300ms, soft ease-out. Nothing bouncy, looping, or attention-seeking. Pengy never vibrates, spins, or bounces for attention.
 - Reuse the motion components: `FadeInView` for entrances (rows stagger with `delay={Math.min(index * 40, 200)}`), `PopIn` for checkmarks and badges, `BottomSheet` for sheets. Tab switches are the pager's own horizontal slide; leave it alone rather than layering another transition on top.
 - Avoid `LayoutAnimation`; it is unreliable on the new architecture.
@@ -241,7 +268,7 @@ From `src/theme/spacing.ts`.
 - **Never** hardcode a not-yet-real value (a name, email, streak, join date) inside a screen. It goes in `src/data/placeholders.ts` so there is one list of what still needs wiring.
 - **Never** compute a screen's figures inline in the screen. Derive them in a `src/hooks/` hook and let the screen render the result.
 - **Never** build or restructure a screen without reading `docs/design-brief.md` first.
-- **Never** use an Expo/library API without confirming it exists in the installed versions (`package.json`, Expo SDK 54).
+- **Never** use an Expo/library API without confirming it exists in the installed versions (`package.json`, Expo SDK 58).
 - **Never** use em dashes, emojis, or guilt language in user-facing copy. See Voice and Copy.
 
 ## Voice and copy (strict)

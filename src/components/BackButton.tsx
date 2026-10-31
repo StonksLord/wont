@@ -1,28 +1,11 @@
-import { Ionicons } from '@expo/vector-icons';
-import { Pressable, StyleSheet } from 'react-native';
-import { colors } from '../theme';
+import { IconButton } from './IconButton';
 
 type Props = {
   onPress: () => void;
 };
 
+// The house icon-circle with a back chevron, so back gets the same press feel
+// as every other small icon action.
 export function BackButton({ onPress }: Props) {
-  return (
-    <Pressable onPress={onPress} hitSlop={12} style={styles.button}>
-      <Ionicons name="chevron-back" size={22} color={colors.textPrimary} />
-    </Pressable>
-  );
+  return <IconButton icon="chevron-back" onPress={onPress} accessibilityLabel="Go back" />;
 }
-
-const styles = StyleSheet.create({
-  button: {
-    width: 40,
-    height: 40,
-    borderRadius: 20,
-    backgroundColor: '#FFFFFF',
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderWidth: 1,
-    borderColor: colors.border,
-  },
-});

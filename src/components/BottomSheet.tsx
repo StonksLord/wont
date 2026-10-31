@@ -53,7 +53,7 @@ export function BottomSheet({ visible, onClose, children, style }: Props) {
 
 const styles = StyleSheet.create({
   backdrop: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     backgroundColor: hexToRgba(colors.textPrimary, 0.35),
   },
   backdropPress: {

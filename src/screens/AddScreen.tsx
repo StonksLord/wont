@@ -7,14 +7,15 @@ import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { BackButton } from '../components/BackButton';
 import { BottomSheet } from '../components/BottomSheet';
 import { FadeInView } from '../components/FadeInView';
+import { FormError } from '../components/FormError';
 import { FormInputRow } from '../components/FormInputRow';
 import { FormPickerRow } from '../components/FormPickerRow';
+import { FormSwitchRow } from '../components/FormSwitchRow';
 import { OptionSheet } from '../components/OptionSheet';
 import { PopIn } from '../components/PopIn';
 import { Pengy } from '../components/Pengy';
 import { PrimaryButton } from '../components/PrimaryButton';
 import { Screen } from '../components/Screen';
-import { TextLink } from '../components/TextLink';
 import { WontLogo } from '../components/WontLogo';
 import { useHabits } from '../context/HabitsContext';
 import { HabitIcon, HabitIconKey, habitIconPickerOptions } from '../data/habitIcons';
@@ -23,7 +24,6 @@ import {
   habitColorOptions,
   habitFrequencyOptions,
   habitGoalOptions,
-  habitPhotoCheckOptions,
 } from '../data/habitOptions';
 import { MainStackParamList } from '../navigation/types';
 import { colors, radii, spacing, typography } from '../theme';
@@ -41,7 +41,7 @@ export function AddScreen() {
   const [category, setCategory] = useState(habitCategoryOptions[0]);
   const [frequency, setFrequency] = useState(habitFrequencyOptions[0]);
   const [goal, setGoal] = useState(habitGoalOptions[0]);
-  const [photoCheck, setPhotoCheck] = useState(habitPhotoCheckOptions[0]);
+  const [photoCheck, setPhotoCheck] = useState(false);
   const [reminderTime, setReminderTime] = useState(new Date(new Date().setHours(8, 0, 0, 0)));
   const [selectedIcon, setSelectedIcon] = useState<HabitIconKey>(habitIconPickerOptions[0]);
   const [selectedColor, setSelectedColor] = useState(habitColorOptions[0]);
@@ -49,25 +49,34 @@ export function AddScreen() {
   const [categorySheetOpen, setCategorySheetOpen] = useState(false);
   const [frequencySheetOpen, setFrequencySheetOpen] = useState(false);
   const [goalSheetOpen, setGoalSheetOpen] = useState(false);
-  const [photoCheckSheetOpen, setPhotoCheckSheetOpen] = useState(false);
   const [timePickerOpen, setTimePickerOpen] = useState(false);
 
-  const canSave = name.trim().length > 0;
+  const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState<string | null>(null);
 
-  const handleSave = () => {
+  const canSave = name.trim().length > 0 && !saving;
+
+  const handleSave = async () => {
     if (!canSave) return;
-    addHabit({
-      name: name.trim(),
-      icon: selectedIcon,
-      color: selectedColor,
-      category,
-      frequency,
-      reminderTime: formatTime(reminderTime),
-      goal,
-      notes: notes.trim() || undefined,
-      photoCheck: photoCheck !== habitPhotoCheckOptions[0],
-    });
-    navigation.goBack();
+    setSaving(true);
+    setSaveError(null);
+    try {
+      await addHabit({
+        name: name.trim(),
+        icon: selectedIcon,
+        color: selectedColor,
+        category,
+        frequency,
+        reminderTime: formatTime(reminderTime),
+        goal,
+        notes: notes.trim() || undefined,
+        photoCheck,
+      });
+      navigation.goBack();
+    } catch {
+      setSaving(false);
+      setSaveError("That didn't save. Check your connection and try again.");
+    }
   };
 
   return (
@@ -75,7 +84,9 @@ export function AddScreen() {
       <FadeInView style={styles.header}>
         <BackButton onPress={() => navigation.goBack()} />
         <WontLogo size={22} />
-        <TextLink label="Save" onPress={handleSave} />
+        {/* Balances the back button so the logo sits centred. Saving is the
+            one primary button at the bottom of the form. */}
+        <View style={styles.headerSpacer} />
       </FadeInView>
 
       <FadeInView delay={60} style={styles.titleRow}>
@@ -122,11 +133,12 @@ export function AddScreen() {
         onPress={() => setGoalSheetOpen(true)}
       />
 
-      <FormPickerRow
+      <FormSwitchRow
         icon="camera-outline"
         label="Photo check"
+        hint="Show Pengy a photo when it's done. A pass earns a shiny pebble."
         value={photoCheck}
-        onPress={() => setPhotoCheckSheetOpen(true)}
+        onValueChange={setPhotoCheck}
       />
 
       <FormInputRow
@@ -192,8 +204,14 @@ export function AddScreen() {
         })}
       </View>
 
+      {saveError ? (
+        <View style={styles.saveError}>
+          <FormError message={saveError} />
+        </View>
+      ) : null}
+
       <PrimaryButton
-        label="Create habit"
+        label={saving ? 'Saving' : 'Create habit'}
         onPress={handleSave}
         disabled={!canSave}
         style={styles.createButton}
@@ -223,14 +241,6 @@ export function AddScreen() {
         onSelect={setGoal}
         onClose={() => setGoalSheetOpen(false)}
       />
-      <OptionSheet
-        visible={photoCheckSheetOpen}
-        title="Photo check"
-        options={habitPhotoCheckOptions}
-        selected={photoCheck}
-        onSelect={setPhotoCheck}
-        onClose={() => setPhotoCheckSheetOpen(false)}
-      />
 
       <BottomSheet
         visible={timePickerOpen}
@@ -256,6 +266,9 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     paddingTop: spacing.sm,
     marginBottom: spacing.lg,
+  },
+  headerSpacer: {
+    width: 40,
   },
   titleRow: {
     flexDirection: 'row',
@@ -330,6 +343,9 @@ const styles = StyleSheet.create({
     backgroundColor: colors.buttonBlue,
     alignItems: 'center',
     justifyContent: 'center',
+  },
+  saveError: {
+    marginBottom: spacing.md,
   },
   createButton: {
     marginBottom: spacing.xl,

@@ -33,8 +33,6 @@ yarn-error.*
 # local env files
 .env
 .env*.local
-server/.env
-server/cloudflared.exe
 
 # typescript
 *.tsbuildinfo
@@ -42,3 +40,6 @@ server/cloudflared.exe
 # generated native folders
 /ios
 /android
+
+# supabase cli link state
+supabase/.temp/

@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { BackButton } from '../components/BackButton';
 import { FadeInView } from '../components/FadeInView';
+import { FormError } from '../components/FormError';
 import { Pengy } from '../components/Pengy';
 import { PrimaryButton } from '../components/PrimaryButton';
 import { Screen } from '../components/Screen';
@@ -19,24 +20,52 @@ function isValidEmail(value: string) {
 }
 
 export function RegisterScreen({ navigation }: Props) {
-  const { signIn } = useAuth();
+  const { signUp } = useAuth();
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
+  const [submitting, setSubmitting] = useState(false);
+  const [sentTo, setSentTo] = useState<string | null>(null);
 
-  const handleCreateAccount = () => {
-    if (!isValidEmail(email)) {
+  const handleCreateAccount = async () => {
+    const trimmedEmail = email.trim();
+    if (!isValidEmail(trimmedEmail)) {
       setError('Please enter a valid email.');
       return;
     }
-    if (!password) {
-      setError('Password is required.');
+    if (password.length < 6) {
+      setError('Please choose a password with at least 6 characters.');
       return;
     }
     setError(null);
-    signIn();
+    setSubmitting(true);
+    const result = await signUp(name, trimmedEmail, password);
+    setSubmitting(false);
+    if (result.error) setError(result.error);
+    else if (result.needsConfirmation) setSentTo(trimmedEmail);
+    // Otherwise the auth listener moves straight to the signed-in tree.
   };
+
+  if (sentTo) {
+    return (
+      <Screen>
+        <View style={styles.header}>
+          <BackButton onPress={() => setSentTo(null)} />
+        </View>
+        <FadeInView style={styles.sent}>
+          <View style={styles.illustrationWrap}>
+            <Pengy pose="star" size={140} />
+          </View>
+          <Text style={styles.title}>Check your inbox</Text>
+          <Text style={styles.subtitle}>
+            We sent a link to {sentTo}. Tap it, then come back and log in.
+          </Text>
+          <PrimaryButton label="Go to log in" onPress={() => navigation.navigate('Login')} />
+        </FadeInView>
+      </Screen>
+    );
+  }
 
   return (
     <Screen scroll>
@@ -68,12 +97,13 @@ export function RegisterScreen({ navigation }: Props) {
           value={password}
           onChangeText={setPassword}
         />
-        {error ? <Text style={styles.error}>{error}</Text> : null}
+        {error ? <FormError message={error} /> : null}
       </FadeInView>
 
       <PrimaryButton
-        label="Create account"
+        label={submitting ? 'Creating your account' : 'Create account'}
         onPress={handleCreateAccount}
+        disabled={submitting}
         style={styles.createButton}
       />
 
@@ -93,6 +123,11 @@ const styles = StyleSheet.create({
   header: {
     paddingTop: spacing.sm,
     marginBottom: spacing.md,
+  },
+  sent: {
+    flex: 1,
+    justifyContent: 'center',
+    paddingBottom: spacing.xxl,
   },
   illustrationWrap: {
     alignItems: 'center',
@@ -114,10 +149,6 @@ const styles = StyleSheet.create({
   fields: {
     gap: spacing.sm,
     marginBottom: spacing.lg,
-  },
-  error: {
-    ...typography.caption,
-    color: '#C96A5A',
   },
   createButton: {
     marginBottom: spacing.md,

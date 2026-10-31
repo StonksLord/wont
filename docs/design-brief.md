@@ -108,10 +108,11 @@ Copy: Title "Today", subtitle like "May 24, Friday", card text "Small steps, big
 Habit rows: icon left, name, small detail (time or target), circular completion button right. Examples: "Morning stretch / 5 min", "Drink water / 8 glasses", "Read for 10 minutes", "No sugar", "Gratitude note".
 
 ### 6. Habit detail
-Layout: back arrow, edit link, large habit card with Pengy, title, duration/target, about section, frequency card, reminder card, streak card, primary action.
-Copy: "Morning stretch" / "5 minutes" / About: "A short stretch to wake up your body and mind." / Frequency "Every day" / Reminder "8:00 AM" / Streak "12 days" / Button "Mark as done".
+Layout: back arrow, edit link, large habit card with Pengy, title, duration/target, about section, frequency card, reminder card, primary action. (Streak card on hold with gamification.)
+Copy: "Morning stretch" / "5 minutes" / About: "A short stretch to wake up your body and mind." / Frequency "Every day" / Reminder "8:00 AM" / Button "Mark as done".
 
-### 7. Streak / Progress
+### 7. Streak / Progress (on hold)
+On hold: gamification is out of the app until the design is settled. Kept here for reference only; don't build it.
 Layout: back arrow, Pengy holding a star, main streak text, weekly completion row, simple stats card.
 Copy: "You're on a roll" / "12 day streak" / "Keep going, you're doing great." Stats: "Longest streak: 12 days".
 Lost-streak fallback: "It's okay to miss a day" / "Small steps still count. You can start again today." / Button "Start again today".
@@ -134,7 +135,7 @@ Rows: Account, Preferences, Reminders, Data & Privacy, Help & Support, About Won
 
 ### 12. Profile
 Layout: Pengy or user avatar, name and email, stats cards, settings icon.
-Copy: name, email, "Current streak: 12 days", "Habits completed: 47", "Member since: May 2025".
+Copy: name, email, today card "3 of 5 done today" / "Small steps still count.", "Active habits: 5", "Member since: May 2025". (Streak stat on hold with gamification.)
 
 ## Navigation
 

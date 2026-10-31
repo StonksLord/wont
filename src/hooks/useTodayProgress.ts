@@ -6,7 +6,6 @@ export type PathStone = {
   id: string;
   color: string;
   done: boolean;
-  verified: boolean;
 };
 
 type TodayProgress = {
@@ -63,7 +62,6 @@ export function useTodayProgress(): TodayProgress {
         id: habit.id,
         color: habit.color,
         done: habit.done,
-        verified: Boolean(habit.verified),
       })),
     };
   }, [habits, user.name]);

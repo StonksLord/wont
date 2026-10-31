@@ -1,11 +1,10 @@
 import { Ionicons } from '@expo/vector-icons';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { Animated, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Habit } from '../context/HabitsContext';
 import { HabitIcon } from '../data/habitIcons';
 import { colors, hexToRgba, motion, radii, spacing, typography } from '../theme';
 import { FadeInView } from './FadeInView';
-import { Pebble } from './Pebble';
 import { PopIn } from './PopIn';
 
 type Props = {
@@ -19,8 +18,6 @@ type Props = {
 
 export function HabitRow({ habit, onToggle, onOpen, index = 0, baseDelay = 0 }: Props) {
   const checkScale = useRef(new Animated.Value(1)).current;
-  const reward = useRef(new Animated.Value(0)).current;
-  const [rewardCount, setRewardCount] = useState(0);
   const wasDone = useRef(habit.done);
 
   useEffect(() => {
@@ -33,32 +30,7 @@ export function HabitRow({ habit, onToggle, onOpen, index = 0, baseDelay = 0 }: 
       ...motion.gentleSpring,
       useNativeDriver: true,
     }).start();
-    if (!habit.done) return;
-
-    // The pebble Pengy just earned drifts up beside the check, then fades.
-    setRewardCount(habit.verified ? 2 : 1);
-    reward.setValue(0);
-    Animated.sequence([
-      Animated.timing(reward, {
-        toValue: 1,
-        duration: motion.durationBase,
-        easing: motion.easeOut,
-        useNativeDriver: true,
-      }),
-      Animated.delay(motion.durationBase * 2),
-      Animated.timing(reward, {
-        toValue: 2,
-        duration: motion.durationBase,
-        easing: motion.easeOut,
-        useNativeDriver: true,
-      }),
-    ]).start(({ finished }) => {
-      if (finished) setRewardCount(0);
-    });
-  }, [checkScale, habit.done, habit.verified, reward]);
-
-  const rewardOpacity = reward.interpolate({ inputRange: [0, 1, 2], outputRange: [0, 1, 0] });
-  const rewardY = reward.interpolate({ inputRange: [0, 1, 2], outputRange: [6, -6, -14] });
+  }, [checkScale, habit.done]);
 
   const checkLabel = habit.done
     ? `${habit.name}, done. Tap to undo.`
@@ -86,49 +58,28 @@ export function HabitRow({ habit, onToggle, onOpen, index = 0, baseDelay = 0 }: 
           {habit.detail ? <Text style={styles.detail}>{habit.detail}</Text> : null}
         </View>
 
-        <View>
-          {rewardCount > 0 ? (
-            <Animated.View
-              pointerEvents="none"
-              style={[
-                styles.reward,
-                { opacity: rewardOpacity, transform: [{ translateY: rewardY }] },
-              ]}
-            >
-              <Pebble size={10} color={habit.color} tilt={-8} />
-              {rewardCount > 1 ? <Pebble size={10} tone="shiny" tilt={6} /> : null}
-              <Text style={styles.rewardText}>+{rewardCount}</Text>
-            </Animated.View>
-          ) : null}
-
-          <Animated.View style={{ transform: [{ scale: checkScale }] }}>
-            <Pressable
-              onPress={() => onToggle(habit.id)}
-              hitSlop={8}
-              accessibilityRole="checkbox"
-              accessibilityState={{ checked: habit.done }}
-              accessibilityLabel={checkLabel}
-              style={({ pressed }) => [
-                styles.check,
-                habit.done && { backgroundColor: habit.color, borderColor: habit.color },
-                pressed && styles.checkPressed,
-              ]}
-            >
-              {habit.done ? (
-                <PopIn>
-                  <Ionicons name="checkmark" size={18} color={colors.buttonText} />
-                </PopIn>
-              ) : habit.photoCheck ? (
-                <Ionicons name="camera-outline" size={16} color={colors.textSecondary} />
-              ) : null}
-            </Pressable>
-            {habit.done && habit.verified ? (
-              <PopIn style={styles.shinyBadge}>
-                <Pebble size={10} tone="shiny" tilt={-10} />
+        <Animated.View style={{ transform: [{ scale: checkScale }] }}>
+          <Pressable
+            onPress={() => onToggle(habit.id)}
+            hitSlop={8}
+            accessibilityRole="checkbox"
+            accessibilityState={{ checked: habit.done }}
+            accessibilityLabel={checkLabel}
+            style={({ pressed }) => [
+              styles.check,
+              habit.done && { backgroundColor: habit.color, borderColor: habit.color },
+              pressed && styles.checkPressed,
+            ]}
+          >
+            {habit.done ? (
+              <PopIn>
+                <Ionicons name="checkmark" size={18} color={colors.buttonText} />
               </PopIn>
+            ) : habit.photoCheck ? (
+              <Ionicons name="camera-outline" size={16} color={colors.textSecondary} />
             ) : null}
-          </Animated.View>
-        </View>
+          </Pressable>
+        </Animated.View>
       </Pressable>
     </FadeInView>
   );
@@ -178,23 +129,5 @@ const styles = StyleSheet.create({
   },
   checkPressed: {
     opacity: 0.7,
-  },
-  shinyBadge: {
-    position: 'absolute',
-    top: -4,
-    right: -6,
-  },
-  reward: {
-    position: 'absolute',
-    right: 40,
-    top: 0,
-    bottom: 0,
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.xs,
-  },
-  rewardText: {
-    ...typography.bodyMedium,
-    color: colors.buttonBlue,
   },
 });

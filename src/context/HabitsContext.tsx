@@ -18,7 +18,7 @@ export type Habit = {
   color: string;
   // Done on the current local day: a habit_completions row exists for today.
   done: boolean;
-  // Pengy checked a photo for today's completion. Earns the shiny pebble.
+  // Pengy checked a photo for today's completion.
   verified?: boolean;
   category?: string;
   frequency?: string;

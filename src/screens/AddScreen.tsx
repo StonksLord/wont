@@ -136,7 +136,7 @@ export function AddScreen() {
       <FormSwitchRow
         icon="camera-outline"
         label="Photo check"
-        hint="Show Pengy a photo when it's done. A pass earns a shiny pebble."
+        hint="Show Pengy a quick photo when it's done."
         value={photoCheck}
         onValueChange={setPhotoCheck}
       />

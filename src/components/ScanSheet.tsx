@@ -6,7 +6,6 @@ import { captureHabitPhoto } from '../services/habitPhoto';
 import { scanHabitPhoto } from '../services/scanner';
 import { colors, hexToRgba, motion, radii, spacing, typography } from '../theme';
 import { BottomSheet } from './BottomSheet';
-import { Pebble } from './Pebble';
 import { Pengy } from './Pengy';
 import { PopIn } from './PopIn';
 import { PrimaryButton } from './PrimaryButton';
@@ -22,12 +21,11 @@ type Props = {
 
 const PHOTO_HEIGHT = 220;
 const SWEEP_HEIGHT = 72;
-// Long enough to read the result and see the pebble, short enough to feel done.
+// Long enough to read the result, short enough to feel done.
 const RESULT_HOLD_MS = 2200;
 
 // The photo-check flow: camera opens first (sheet hidden), then the sheet
-// shows the photo while Pengy takes a look, then the verdict and the pebbles it
-// earned. If the scanner can't be reached, the habit counts anyway; the app
+// shows the photo while Pengy takes a look, then the verdict. If the scanner can't be reached, the habit counts anyway; the app
 // never blocks progress on a server.
 export function ScanSheet({ habit, onClose }: Props) {
   const { setHabitDone } = useHabits();
@@ -118,7 +116,6 @@ export function ScanSheet({ habit, onClose }: Props) {
         <>
           <Text style={styles.title}>Lovely. That counts.</Text>
           <Text style={styles.body}>Pengy saved your progress.</Text>
-          <RewardChip shiny />
         </>
       ) : null}
 
@@ -137,8 +134,7 @@ export function ScanSheet({ habit, onClose }: Props) {
       {phase === 'counted' ? (
         <>
           <Text style={styles.title}>That still counts</Text>
-          <Text style={styles.body}>Pengy added a pebble to the nest.</Text>
-          <RewardChip />
+          <Text style={styles.body}>It's marked as done for today.</Text>
         </>
       ) : null}
 
@@ -146,7 +142,6 @@ export function ScanSheet({ habit, onClose }: Props) {
         <>
           <Text style={styles.title}>Pengy couldn't check this time</Text>
           <Text style={styles.body}>We'll count it anyway.</Text>
-          <RewardChip />
         </>
       ) : null}
 
@@ -208,18 +203,6 @@ function ScanPhoto({ uri, phase }: { uri: string; phase: Phase }) {
         <Pengy pose={phase === 'success' ? 'heart' : 'face'} size={64} />
       </View>
     </View>
-  );
-}
-
-function RewardChip({ shiny = false }: { shiny?: boolean }) {
-  return (
-    <PopIn style={styles.reward}>
-      <Pebble size={12} tone="plain" color={colors.buttonBlue} tilt={-8} />
-      {shiny ? <Pebble size={12} tone="shiny" tilt={6} /> : null}
-      <Text style={styles.rewardText}>
-        {shiny ? '+2 pebbles, one of them shiny' : '+1 pebble'}
-      </Text>
-    </PopIn>
   );
 }
 
@@ -293,19 +276,5 @@ const styles = StyleSheet.create({
     position: 'absolute',
     right: spacing.md,
     bottom: -spacing.lg,
-  },
-  reward: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: spacing.sm,
-    backgroundColor: colors.paleBlue,
-    borderRadius: radii.pill,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
-    marginTop: spacing.sm,
-  },
-  rewardText: {
-    ...typography.caption,
-    color: colors.textPrimary,
   },
 });

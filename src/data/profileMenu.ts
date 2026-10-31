@@ -1,10 +1,10 @@
 import { Ionicons } from '@expo/vector-icons';
 import { ComingSoonKey } from './comingSoon';
 
-// Where a row goes: a built screen, or the shared ComingSoon page while the
-// section is still on its way. Building a section means swapping its
-// comingSoon target for a screen.
-export type ProfileMenuTarget = { screen: 'Progress' } | { comingSoon: ComingSoonKey };
+// Where a row goes: for now, the shared ComingSoon page while the section is
+// still on its way. When a section is built, add a { screen } variant here
+// and swap its target.
+export type ProfileMenuTarget = { comingSoon: ComingSoonKey };
 
 export type ProfileMenuItem = {
   id: string;
@@ -17,7 +17,6 @@ export type ProfileMenuItem = {
 // adding, removing, or reordering a row happens here, not in the screen.
 export const profileMenu: ProfileMenuItem[] = [
   { id: 'account', icon: 'person-outline', label: 'Account', target: { comingSoon: 'account' } },
-  { id: 'nest', icon: 'ellipse-outline', label: "Pengy's nest", target: { screen: 'Progress' } },
   {
     id: 'reminders',
     icon: 'notifications-outline',

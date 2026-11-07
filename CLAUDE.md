@@ -7,7 +7,20 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Start
 npx expo start --tunnel
 
-Deploy the scanner after changing it: `npx supabase@2 functions deploy scan --use-api`
+## Supabase: dev and prod
+
+Two projects. Local dev and Expo Go use **dev**; EAS `preview` and `production` builds use **prod**. Try everything on dev first.
+
+| | Project | Ref | Region |
+| --- | --- | --- | --- |
+| dev | `wont` | `ckzfykkrdrfmscuntomw` | eu-west-1 |
+| prod | `wont-prod` | `yhitvstlzpkhpddongyk` | ap-southeast-2 |
+
+- The app reads `EXPO_PUBLIC_SUPABASE_URL` / `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY`: from `.env.local` locally (dev values), from EAS environment variables in builds (`eas.json` maps each profile to an EAS environment: `development` -> dev, `preview` and `production` -> prod). Check them with `npx eas-cli env:list --environment production`.
+- Schema changes only go through migrations: add a file to `supabase/migrations/`, then `npx supabase@2 db push --linked`. Never edit tables in the dashboard.
+- The CLI is linked to dev by default. To push to prod: `npx supabase@2 link --project-ref yhitvstlzpkhpddongyk`, `db push --linked`, then link back to dev (`--project-ref ckzfykkrdrfmscuntomw`). Prod's database password is in the team's password manager.
+- Deploy the scanner to both after changing it: `npx supabase@2 functions deploy scan --use-api --project-ref <ref>`.
+- Scanner secrets: `npx supabase@2 secrets set --env-file supabase/functions/.env --project-ref <ref>`.
 
 ## Session Start — Read This First
 
@@ -44,7 +57,7 @@ Update this section whenever a dependency is added, removed, or upgraded.
 | Graphics | `react-native-svg` | Used by `WontLogo`. Pengy poses are PNGs in `assets/pengy/`. |
 | Camera | `expo-image-picker` + `expo-image-manipulator` | Photo-check capture (camera only, no gallery in prod) and client-side resize to 1024px before upload. Config plugin in `app.json` sets the camera permission copy. |
 | State | React contexts in `src/context/`, derived values in `src/hooks/` | `AuthContext` wraps the Supabase session plus the `profiles` row as an `AppUser`; `signIn(email, password)` / `signUp(name, email, password)` are async and resolve to a gentle message, `loading` covers the launch session check, `user !== null` is the signed-in check. `HabitsContext` loads habits plus today's completions on sign-in and writes optimistically, rolling back with `syncError` on failure. |
-| Database + auth | Supabase (`@supabase/supabase-js` + `expo-sqlite` localStorage for the session) | Client in `src/services/supabase.ts`; all row mapping in `src/services/habitsApi.ts` (screens never see column names). Schema lives in `supabase/migrations/` with RLS on every table; types in `src/types/database.ts` (regenerate with `npx supabase gen types typescript --linked`). Completions are one row per habit per **local** day (`local_date`, from `src/services/dates.ts`), never a `done` flag. Photos are never stored, only the verdict (`scan_results`). Env: `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in root `.env.local`. Never ship a secret/service-role key in the app. |
+| Database + auth | Supabase (`@supabase/supabase-js` + `expo-sqlite` localStorage for the session) | Client in `src/services/supabase.ts`; all row mapping in `src/services/habitsApi.ts` (screens never see column names). Schema lives in `supabase/migrations/` with RLS on every table; types in `src/types/database.ts` (regenerate with `npx supabase gen types typescript --linked`). Completions are one row per habit per **local** day (`local_date`, from `src/services/dates.ts`), never a `done` flag. Photos are never stored, only the verdict (`scan_results`). Env: `EXPO_PUBLIC_SUPABASE_URL` and `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, from root `.env.local` (dev) or EAS env vars (builds, prod); see "Supabase: dev and prod". Never ship a secret/service-role key in the app. |
 | Backend | Supabase Edge Function `scan` (`supabase/functions/scan/index.ts`) | Deno function that verifies habit photos with the Claude API (`claude-opus-4-8` vision + structured outputs). Temporary fallback: OpenAI is used while no `ANTHROPIC_API_KEY` secret is set (billing workaround); set `ANTHROPIC_API_KEY` + `SCANNER_PROVIDER=anthropic` once credits work. Provider keys are Supabase secrets (`npx supabase@2 secrets set --env-file supabase/functions/.env`), never in the app. Rejects requests without a real user's access token (checked with `auth.getUser`) and logs the verdict to `scan_results` as that user. The app calls `<EXPO_PUBLIC_SUPABASE_URL>/functions/v1/scan` from `src/services/scanner.ts`. Excluded from the app's `tsconfig.json`. Logs: Supabase dashboard > Edge Functions > scan. |
 | Testing / linting | None configured | Don't assume a test runner exists. |
 

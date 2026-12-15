@@ -25,7 +25,9 @@ export type MainTabParamList = {
 
 export type MainStackParamList = {
   Tabs: NavigatorScreenParams<MainTabParamList> | undefined;
-  Add: undefined;
+  // `from: 'Home'` sends the user back to Home with a "Habit added" toast after
+  // saving. Opened from anywhere else, Add just closes and returns there.
+  Add: { from?: 'Home' } | undefined;
   HabitDetail: { habitId: string };
   // One shared page for every section that isn't built yet.
   ComingSoon: { section: ComingSoonKey };

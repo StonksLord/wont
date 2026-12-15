@@ -66,7 +66,7 @@ export function HomeScreen() {
 
   const hideToast = useCallback(() => setAddedNote(null), []);
 
-  const openAdd = () => navigation.navigate('Add');
+  const openAdd = () => navigation.navigate('Add', { from: 'Home' });
   const openHabit = (habitId: string) => navigation.navigate('HabitDetail', { habitId });
   const openReminders = () => navigation.navigate('ComingSoon', { section: 'reminders' });
   const openNest = () => navigation.navigate('ComingSoon', { section: 'nest' });

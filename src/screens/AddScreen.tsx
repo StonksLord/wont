@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import DateTimePicker from '@react-native-community/datetimepicker';
-import { useNavigation } from '@react-navigation/native';
+import { RouteProp, useNavigation, useRoute } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
@@ -34,6 +34,7 @@ function formatTime(date: Date) {
 
 export function AddScreen() {
   const navigation = useNavigation<NativeStackNavigationProp<MainStackParamList, 'Add'>>();
+  const route = useRoute<RouteProp<MainStackParamList, 'Add'>>();
   const { addHabit } = useHabits();
 
   const [name, setName] = useState('');
@@ -72,7 +73,16 @@ export function AddScreen() {
         notes: notes.trim() || undefined,
         photoCheck,
       });
-      navigation.goBack();
+      if (route.params?.from === 'Home') {
+        // Back to Home, which drops in a "Habit added" note.
+        navigation.popTo('Tabs', {
+          screen: 'Home',
+          params: { added: { name: name.trim(), icon: selectedIcon, color: selectedColor } },
+        });
+      } else {
+        // Opened from another tab: close and leave the user where they were.
+        navigation.goBack();
+      }
     } catch {
       setSaving(false);
       setSaveError("That didn't save. Check your connection and try again.");

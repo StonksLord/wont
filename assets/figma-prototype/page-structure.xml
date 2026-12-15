@@ -1,0 +1,1930 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <frame id="1:4" name="moodboard" x="-2311" y="-2212" width="1920" height="2096">
+    <rounded-rectangle id="8:6" name="image 1" x="1262" y="106" width="587" height="178" />
+    <rounded-rectangle id="8:9" name="image 2" x="1693" y="304" width="156" height="157" />
+    <rounded-rectangle id="8:12" name="image 3" x="77" y="106" width="270" height="205" />
+    <text id="8:14" name="landing page" x="77" y="43" width="231" height="45" />
+    <text id="8:15" name="logo/icon" x="1681" y="43" width="168" height="45" />
+    <text id="8:38" name="penguin/clock logo" x="1708" y="500" width="187" height="25" />
+    <rounded-rectangle id="8:18" name="image 4" x="77" y="321" width="197" height="246" />
+    <rounded-rectangle id="8:21" name="image 5" x="285" y="321" width="197" height="246" />
+    <rounded-rectangle id="8:24" name="image 6" x="77" y="585" width="239" height="179" />
+    <rounded-rectangle id="8:27" name="image 7" x="518" y="409" width="160" height="284" />
+    <rounded-rectangle id="8:30" name="image 8" x="1347" y="507" width="315" height="236" />
+    <rounded-rectangle id="8:33" name="image 9" x="77" y="782" width="355" height="266" />
+    <rounded-rectangle id="8:44" name="image 12" x="1521" y="782" width="320" height="192" />
+    <rounded-rectangle id="8:36" name="image 10" x="1722" y="545" width="159" height="159" />
+    <rounded-rectangle id="8:47" name="image 13" x="1179" y="743" width="273" height="212" />
+    <rounded-rectangle id="8:50" name="image 14" x="1301" y="304" width="317" height="166" />
+    <rounded-rectangle id="8:41" name="image 11" x="892" y="1731" width="152" height="152" />
+    <rounded-rectangle id="8:71" name="image 21" x="640" y="1711" width="214" height="300" />
+    <rounded-rectangle id="8:53" name="image 15" x="555" y="733" width="352" height="594" />
+    <rounded-rectangle id="8:56" name="image 16" x="614" y="1373" width="520" height="312" />
+    <rounded-rectangle id="8:59" name="image 17" x="1163" y="1681" width="608" height="360" />
+    <rounded-rectangle id="8:62" name="image 18" x="1068" y="1026" width="340" height="255" />
+    <rounded-rectangle id="8:65" name="image 19" x="1480" y="1067" width="401" height="226" />
+    <rounded-rectangle id="8:68" name="image 20" x="1190" y="1352" width="325" height="325" />
+    <rounded-rectangle id="22:27" name="image 26" x="102" y="1113" width="366" height="520" />
+    <rounded-rectangle id="22:30" name="image 27" x="555" y="73" width="394" height="296" />
+    <rounded-rectangle id="37:25" name="image 30" x="703" y="348" width="493" height="356" />
+  </frame>
+  <frame id="14:2" name="pengy design" x="-2311" y="-37" width="992" height="932">
+    <rounded-rectangle id="14:4" name="image 22" x="68" y="89" width="807" height="561" />
+    <text id="14:6" name="pengy variation placeholders" x="98" y="38" width="510" height="45" />
+    <rounded-rectangle id="79:3082" name="image 37" x="46" y="576" width="232" height="252" />
+    <rounded-rectangle id="79:3084" name="image 36" x="278" y="586" width="242" height="231" />
+  </frame>
+  <frame id="43:24" name="nav map" x="5248" y="-2362" width="3594" height="2073">
+    <frame id="43:37" name="Group 2" x="179" y="144" width="468" height="877">
+      <rounded-rectangle id="43:25" name="Rectangle 161123862" x="179" y="144" width="468" height="877" />
+      <rounded-rectangle id="43:28" name="Rectangle 161123863" x="179" y="956" width="468" height="65" />
+      <ellipse id="43:29" name="Ellipse 105" x="392" y="968" width="42" height="42" />
+      <ellipse id="43:30" name="Ellipse 106" x="485" y="968" width="42" height="42" />
+      <ellipse id="43:32" name="Ellipse 107" x="578" y="968" width="42" height="42" />
+      <ellipse id="43:34" name="Ellipse 108" x="206" y="968" width="42" height="42" />
+      <ellipse id="43:35" name="Ellipse 109" x="299" y="968" width="42" height="42" />
+    </frame>
+    <frame id="43:38" name="Group 3" x="868" y="144" width="468" height="877">
+      <rounded-rectangle id="43:39" name="Rectangle 161123862" x="868" y="144" width="468" height="877" />
+      <rounded-rectangle id="43:40" name="Rectangle 161123863" x="868" y="956" width="468" height="65" />
+      <ellipse id="43:41" name="Ellipse 105" x="1081" y="968" width="42" height="42" />
+      <ellipse id="43:42" name="Ellipse 106" x="1174" y="968" width="42" height="42" />
+      <ellipse id="43:43" name="Ellipse 107" x="1267" y="968" width="42" height="42" />
+      <ellipse id="43:44" name="Ellipse 108" x="895" y="968" width="42" height="42" />
+      <ellipse id="43:45" name="Ellipse 109" x="988" y="968" width="42" height="42" />
+    </frame>
+    <text id="43:48" name="home page" x="314" y="278" width="198" height="45" />
+    <text id="45:138" name="access each task of the day access camera to log access to pengy progress tracker widget prompts" x="236" y="422" width="356" height="280" />
+    <text id="45:140" name="more detailed progress tracker overview of full task weekly overview? like a calendar yk, u can see tasks scheduled for the week + see ur progress from prev days" x="924" y="422" width="356" height="400" />
+    <text id="43:50" name="today page" x="1007" y="278" width="202" height="45" />
+    <frame id="45:52" name="Group 4" x="1557" y="144" width="468" height="877">
+      <rounded-rectangle id="45:53" name="Rectangle 161123862" x="1557" y="144" width="468" height="877" />
+      <rounded-rectangle id="45:54" name="Rectangle 161123863" x="1557" y="956" width="468" height="65" />
+      <ellipse id="45:55" name="Ellipse 105" x="1770" y="968" width="42" height="42" />
+      <ellipse id="45:56" name="Ellipse 106" x="1863" y="968" width="42" height="42" />
+      <ellipse id="45:57" name="Ellipse 107" x="1956" y="968" width="42" height="42" />
+      <ellipse id="45:58" name="Ellipse 108" x="1584" y="968" width="42" height="42" />
+      <ellipse id="45:59" name="Ellipse 109" x="1677" y="968" width="42" height="42" />
+    </frame>
+    <text id="45:60" name="add new task" x="1680" y="278" width="234" height="45" />
+    <frame id="45:92" name="Group 8" x="868" y="1125" width="468" height="877">
+      <rounded-rectangle id="45:93" name="Rectangle 161123862" x="868" y="1125" width="468" height="877" />
+      <rounded-rectangle id="45:94" name="Rectangle 161123863" x="868" y="1937" width="468" height="65" />
+      <ellipse id="45:95" name="Ellipse 105" x="1081" y="1949" width="42" height="42" />
+      <ellipse id="45:96" name="Ellipse 106" x="1174" y="1949" width="42" height="42" />
+      <ellipse id="45:97" name="Ellipse 107" x="1267" y="1949" width="42" height="42" />
+      <ellipse id="45:98" name="Ellipse 108" x="895" y="1949" width="42" height="42" />
+      <ellipse id="45:99" name="Ellipse 109" x="988" y="1949" width="42" height="42" />
+    </frame>
+    <vector id="45:105" name="Arrow 2" x="756" y="1488" width="112" height="0.00000979135177203716" />
+    <vector id="45:159" name="Arrow 20" x="1336" y="1488" width="221" height="0.00001932043517172133" />
+    <vector id="45:121" name="Arrow 10" x="1102" y="1089" width="0.000002841240529960487" height="68" />
+    <text id="45:100" name="camera" x="1042" y="1259" width="133" height="45" />
+    <frame id="45:149" name="Group 9" x="1557" y="1125" width="468" height="877">
+      <rounded-rectangle id="45:150" name="Rectangle 161123862" x="1557" y="1125" width="468" height="877" />
+      <rounded-rectangle id="45:151" name="Rectangle 161123863" x="1557" y="1937" width="468" height="65" />
+      <ellipse id="45:152" name="Ellipse 105" x="1770" y="1949" width="42" height="42" />
+      <ellipse id="45:153" name="Ellipse 106" x="1863" y="1949" width="42" height="42" />
+      <ellipse id="45:154" name="Ellipse 107" x="1956" y="1949" width="42" height="42" />
+      <ellipse id="45:155" name="Ellipse 108" x="1584" y="1949" width="42" height="42" />
+      <ellipse id="45:156" name="Ellipse 109" x="1677" y="1949" width="42" height="42" />
+    </frame>
+    <text id="45:157" name="success/fail screen" x="1631" y="1259" width="333" height="45" />
+    <frame id="45:82" name="Group 7" x="179" y="1125" width="468" height="877">
+      <rounded-rectangle id="45:83" name="Rectangle 161123862" x="179" y="1125" width="468" height="877" />
+      <rounded-rectangle id="45:84" name="Rectangle 161123863" x="179" y="1937" width="468" height="65" />
+      <ellipse id="45:85" name="Ellipse 105" x="392" y="1949" width="42" height="42" />
+      <ellipse id="45:86" name="Ellipse 106" x="485" y="1949" width="42" height="42" />
+      <ellipse id="45:87" name="Ellipse 107" x="578" y="1949" width="42" height="42" />
+      <ellipse id="45:88" name="Ellipse 108" x="206" y="1949" width="42" height="42" />
+      <ellipse id="45:89" name="Ellipse 109" x="299" y="1949" width="42" height="42" />
+    </frame>
+    <text id="45:143" name="add task name repeat when (daily, weekly, monthly, one-off event) time limit to complete" x="1613" y="422" width="356" height="280" />
+    <text id="45:90" name="pengy game thing" x="259" y="1259" width="321" height="45" />
+    <frame id="45:72" name="Group 6" x="2935" y="144" width="468" height="877">
+      <rounded-rectangle id="45:73" name="Rectangle 161123862" x="2935" y="144" width="468" height="877" />
+      <rounded-rectangle id="45:74" name="Rectangle 161123863" x="2935" y="956" width="468" height="65" />
+      <ellipse id="45:75" name="Ellipse 105" x="3148" y="968" width="42" height="42" />
+      <ellipse id="45:76" name="Ellipse 106" x="3241" y="968" width="42" height="42" />
+      <ellipse id="45:77" name="Ellipse 107" x="3334" y="968" width="42" height="42" />
+      <ellipse id="45:78" name="Ellipse 108" x="2962" y="968" width="42" height="42" />
+      <ellipse id="45:79" name="Ellipse 109" x="3055" y="968" width="42" height="42" />
+    </frame>
+    <text id="45:80" name="profile/settings" x="3041" y="278" width="269" height="45" />
+    <frame id="45:62" name="Group 5" x="2246" y="144" width="468" height="877">
+      <rounded-rectangle id="45:63" name="Rectangle 161123862" x="2246" y="144" width="468" height="877" />
+      <rounded-rectangle id="45:64" name="Rectangle 161123863" x="2246" y="956" width="468" height="65" />
+      <ellipse id="45:65" name="Ellipse 105" x="2459" y="968" width="42" height="42" />
+      <ellipse id="45:66" name="Ellipse 106" x="2552" y="968" width="42" height="42" />
+      <ellipse id="45:67" name="Ellipse 107" x="2645" y="968" width="42" height="42" />
+      <ellipse id="45:68" name="Ellipse 108" x="2273" y="968" width="42" height="42" />
+      <ellipse id="45:69" name="Ellipse 109" x="2366" y="968" width="42" height="42" />
+    </frame>
+    <text id="45:70" name="insights" x="2418" y="278" width="136" height="45" />
+    <vector id="45:103" name="Arrow 3" x="759" y="656" width="0.00003636787823779741" height="832" />
+    <vector id="45:117" name="Arrow 8" x="320" y="1010" width="0.0000033220658224308863" height="76" />
+    <vector id="45:110" name="Arrow 6" x="868" y="656" width="221" height="0" />
+    <vector id="45:119" name="Arrow 9" x="1102" y="1086" width="783" height="0" />
+    <vector id="45:132" name="Arrow 18" x="599" y="968" width="0.000008476995390083175" height="76" />
+    <vector id="45:133" name="Arrow 19" x="2935" y="892" width="2339" height="2.2737367544323206e-13" />
+    <vector id="45:127" name="Arrow 14" x="2520" y="1069" width="0.0000073427318056928925" height="51" />
+    <vector id="45:128" name="Arrow 15" x="508" y="1010" width="0.000006259102519834414" height="57" />
+    <vector id="45:129" name="Arrow 16" x="2520" y="1067" width="2015" height="0" />
+    <text id="45:145" name="leaderboard of how many total tasks uve completed streak here? breakdown of how many times uve completed A task ave time of day u completed it?" x="2308" y="350" width="356" height="480" />
+    <text id="45:147" name="leaderboard of how many total tasks uve completed streak here? breakdown of how many times uve completed A task ave time of day u completed it?" x="2991" y="358" width="356" height="480" />
+    <vector id="45:123" name="Arrow 11" x="1812" y="1108" width="0.0000038028911149012856" height="87" />
+    <vector id="45:124" name="Arrow 12" x="414" y="1010" width="0.000006483019205916207" height="98" />
+    <vector id="45:125" name="Arrow 13" x="1815" y="1108" width="1404" height="2.2737367544323206e-13" />
+    <vector id="45:112" name="Arrow 7" x="179" y="467" width="80" height="0" />
+    <vector id="45:107" name="Arrow 4" x="100" y="1488" width="79" height="0" />
+    <vector id="45:108" name="Arrow 5" x="101" y="467" width="0.000044760465243598446" height="1024" />
+  </frame>
+  <frame id="56:174" name="prototype 1" x="5248" y="-152" width="4392" height="4222">
+    <frame id="51:25" name="home" x="218" y="425" width="393" height="852">
+      <rounded-rectangle id="51:26" name="bubble distribution" x="0" y="0" width="393" height="540" />
+      <rounded-rectangle id="51:27" name="bubble distribution" x="0" y="296" width="393" height="578" />
+      <text id="51:28" name="Hi, User!" x="42" y="80" width="223" height="57" />
+      <text id="51:29" name="Ready for an easy day?" x="42" y="137" width="183" height="39" />
+      <line id="56:69" name="Line 68" x="48" y="555" width="0.0000036717565308208577" height="84" />
+      <line id="56:126" name="Line 69" x="48" y="639" width="0.0000036717565308208577" height="84" />
+      <line id="56:128" name="Line 70" x="48" y="723" width="0.0000036717565308208577" height="84" />
+      <text id="51:134" name="Today’s Tasks" x="38" y="483" width="132" height="22" />
+      <vector id="51:30" name="Line 34" x="47" y="177" width="183" height="0" />
+      <vector id="51:31" name="Line 35" x="47" y="177" width="117" height="0" />
+      <text id="51:32" name="65%" x="125" y="165" width="42" height="25" />
+      <rounded-rectangle id="51:33" name="image 23" x="210" y="165" width="165" height="138" />
+      <frame id="51:34" name="Group 1" x="132" y="211" width="88" height="77" />
+      <ellipse id="51:46" name="Ellipse 90" x="315" y="89" width="48" height="48" />
+      <frame id="54:243" name="Group 10" x="31" y="329" width="190.044921875" height="127.00001525878906" />
+      <rounded-rectangle id="51:136" name="image 23" x="63" y="370" width="82" height="86" />
+      <rounded-rectangle id="51:48" name="review prompt" x="231" y="329" width="132" height="127" />
+      <rounded-rectangle id="51:50" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <ellipse id="51:51" name="Ellipse 101" x="38" y="543" width="23" height="23" />
+      <rounded-rectangle id="51:52" name="Rectangle 161123854" x="84" y="525" width="278" height="60" />
+      <rounded-rectangle id="51:53" name="Rectangle 161123855" x="98" y="536" width="38" height="38" />
+      <ellipse id="51:54" name="Ellipse 102" x="38" y="627" width="23" height="23" />
+      <rounded-rectangle id="51:55" name="Rectangle 161123856" x="84" y="609" width="278" height="60" />
+      <rounded-rectangle id="51:56" name="Rectangle 161123857" x="98" y="620" width="38" height="38" />
+      <ellipse id="51:57" name="Ellipse 103" x="38" y="711" width="23" height="23" />
+      <rounded-rectangle id="51:59" name="Rectangle 161123859" x="98" y="704" width="38" height="38" />
+      <ellipse id="51:60" name="Ellipse 104" x="38" y="711" width="23" height="23" />
+      <rounded-rectangle id="51:61" name="Rectangle 161123860" x="84" y="693" width="278" height="60" />
+      <rounded-rectangle id="51:62" name="Rectangle 161123861" x="98" y="704" width="38" height="38" />
+      <ellipse id="51:63" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <rounded-rectangle id="54:244" name="Rectangle 161123864" x="154" y="415" width="49" height="22" />
+      <text id="55:39" name="Help Pengy decorate!" x="124" y="346" width="92" height="39" />
+      <text id="56:139" name="Fold clothes" x="151" y="537" width="71" height="22" />
+      <text id="56:141" name="Completion Count: 36" x="151" y="553" width="105" height="22" />
+      <text id="56:143" name="Wash Sink" x="151" y="704" width="61" height="22" />
+      <text id="56:144" name="Completion Count: 22" x="151" y="720" width="104" height="22" />
+      <text id="56:146" name="Do the dishes" x="151" y="620" width="79" height="22" />
+      <text id="56:147" name="Complete by: 1PM" x="151" y="636" width="85" height="22" />
+      <text id="56:133" name="Make new habits starting today!" x="241" y="345" width="111" height="39" />
+      <text id="55:43" name="Go" x="166" y="419" width="16" height="15" />
+      <rounded-rectangle id="56:442" name="Rectangle 161123865" x="241" y="415" width="49" height="22" />
+      <text id="56:443" name="Add" x="247" y="419" width="24" height="15" />
+      <text id="55:41" name="Redeem furniture, clothes and more!" x="126" y="383" width="84" height="20" />
+      <frame id="69:416" name="Group 58" x="189" y="423" width="3.6139369010925293" height="6.99993896484375" />
+      <symbol id="56:52" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <symbol id="56:57" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <symbol id="56:65" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="59:387" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <symbol id="56:125" name="qlementine-icons:check-tick-12" x="41" y="546" width="18" height="18" />
+      <ellipse id="56:135" name="Ellipse 105" x="38" y="711" width="23" height="23" />
+      <instance id="56:136" name="qlementine-icons:check-tick-12" x="41" y="714" width="18" height="18" />
+      <rounded-rectangle id="56:131" name="image 32" x="297" y="384" width="58" height="58" />
+      <instance id="59:547" name="bxs:camera-plus" x="314" y="634" width="28" height="28" />
+      <text id="56:152" name="90pts" x="310" y="615" width="35" height="22" />
+      <symbol id="56:160" name="icon-park:clothes-cardigan" x="105" y="543" width="24" height="24" />
+      <symbol id="56:165" name="hugeicons:sink-02" x="105" y="711" width="24" height="24" />
+      <symbol id="56:168" name="vaadin:cutlery" x="105" y="627" width="24" height="24" />
+      <symbol id="56:171" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+      <symbol id="56:447" name="at-icons:plus" x="275" y="421" width="10" height="10" />
+    </frame>
+    <instance id="51:65" name="Status bar - iPhone" x="214" y="425" width="402" height="59" />
+    <instance id="51:66" name="iPhone bezel" x="218" y="425" width="393" height="852" />
+    <frame id="56:273" name="today" x="792" y="425" width="393" height="852">
+      <vector id="58:313" name="Line 72" x="272.80316162109375" y="262.995361328125" width="395.057288242956" height="555.1654098506106" />
+      <rounded-rectangle id="58:311" name="Rectangle 161123870" x="32" y="782" width="85" height="85" />
+      <text id="56:281" name="Today’s Tasks" x="43" y="207" width="132" height="22" />
+      <text id="56:414" name="November" x="43" y="80" width="101" height="22" />
+      <text id="56:428" name="Mon" x="44" y="113" width="24" height="22" />
+      <text id="56:430" name="Tues" x="90" y="113" width="26" height="22" />
+      <text id="56:432" name="Wed" x="138" y="113" width="24" height="22" />
+      <text id="56:434" name="Thurs" x="182" y="113" width="31" height="22" />
+      <rounded-rectangle id="58:309" name="Rectangle 161123869" x="268" y="652" width="85" height="85" />
+      <text id="56:436" name="Fri" x="236" y="113" width="14" height="22" />
+      <text id="56:438" name="Sat" x="282" y="113" width="18" height="22" />
+      <text id="56:440" name="Sun" x="328" y="113" width="21" height="22" />
+      <rounded-rectangle id="56:335" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <ellipse id="56:347" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="56:360" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="56:361" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="56:362" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="56:363" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <instance id="56:372" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+      <instance id="58:291" name="akar-icons:plus" x="333" y="206" width="24" height="24" />
+      <frame id="56:427" name="Group 12" x="36" y="135" width="321" height="39">
+        <ellipse id="56:416" name="Ellipse 114" x="177" y="135" width="39" height="39" />
+        <ellipse id="56:417" name="Ellipse 115" x="224" y="135" width="39" height="39" />
+        <ellipse id="56:419" name="Ellipse 116" x="271" y="135" width="39" height="39" />
+        <ellipse id="56:421" name="Ellipse 117" x="318" y="135" width="39" height="39" />
+        <ellipse id="56:423" name="Ellipse 118" x="36" y="135" width="39" height="39" />
+        <ellipse id="56:424" name="Ellipse 119" x="83" y="135" width="39" height="39" />
+        <ellipse id="56:425" name="Ellipse 120" x="130" y="135" width="39" height="39" />
+      </frame>
+      <text id="57:69" name="9" x="50" y="144" width="11" height="22" />
+      <text id="58:71" name="10" x="95" y="144" width="16" height="22" />
+      <text id="58:73" name="11" x="144" y="144" width="11" height="22" />
+      <text id="58:75" name="12" x="189" y="144" width="15" height="22" />
+      <text id="58:77" name="13" x="236" y="144" width="15" height="22" />
+      <text id="58:79" name="14" x="283" y="144" width="16" height="22" />
+      <text id="58:81" name="15" x="330" y="144" width="15" height="22" />
+      <symbol id="58:299" name="andrsrxn:calendar-days" x="333" y="79" width="24" height="24" />
+      <rounded-rectangle id="58:300" name="Rectangle 161123866" x="31" y="262" width="85" height="85" />
+      <rounded-rectangle id="58:307" name="Rectangle 161123868" x="296" y="392" width="85" height="85" />
+      <rounded-rectangle id="58:305" name="Rectangle 161123867" x="59" y="522" width="85" height="85" />
+      <text id="58:322" name="Fold clothes" x="17" y="370" width="94" height="22" />
+      <text id="58:324" name="10:00AM" x="28" y="351" width="83" height="24" />
+      <text id="58:329" name="Wash Sink" x="160" y="570" width="81" height="22" />
+      <text id="58:330" name="4:00PM" x="160" y="551" width="75" height="24" />
+      <text id="58:326" name="Do the dishes" x="172" y="435" width="105" height="22" />
+      <text id="58:327" name="1:00PM" x="207" y="414" width="70" height="24" />
+      <text id="58:332" name="Tidy desk" x="187" y="703" width="74" height="22" />
+      <text id="58:333" name="10:00PM" x="178" y="683" width="83" height="24" />
+      <rounded-rectangle id="58:338" name="Rectangle 161123866" x="44" y="275" width="60" height="60" />
+      <rounded-rectangle id="58:339" name="Rectangle 161123871" x="72" y="535" width="60" height="60" />
+      <instance id="59:341" name="vaadin:cutlery" x="316" y="412" width="46" height="46" />
+      <symbol id="59:346" name="fa-solid:exclamation" x="301" y="440" width="15" height="40" />
+      <instance id="59:347" name="fa-solid:exclamation" x="290" y="446" width="11" height="29" />
+      <symbol id="59:361" name="boxicons:desk-filled" x="287" y="671" width="47" height="47" />
+      <symbol id="59:376" name="bxs:camera-plus" x="331" y="647" width="28" height="28" />
+      <instance id="59:377" name="bxs:camera-plus" x="357" y="386" width="28" height="28" />
+    </frame>
+    <instance id="56:373" name="Status bar - iPhone" x="788" y="425" width="402" height="59" />
+    <instance id="56:374" name="iPhone bezel" x="792" y="425" width="393" height="852" />
+    <frame id="59:392" name="insight 1" x="1517" y="425" width="393" height="852">
+      <rounded-rectangle id="59:528" name="Rectangle 161123873" x="152" y="150" width="89" height="271" />
+      <rounded-rectangle id="59:529" name="Rectangle 161123874" x="258" y="265" width="89" height="221" />
+      <rounded-rectangle id="59:531" name="Rectangle 161123875" x="46" y="223" width="89" height="216" />
+      <rounded-rectangle id="59:521" name="Rectangle 161123872" x="0" y="386" width="393" height="466" />
+      <rounded-rectangle id="59:405" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="59:407" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="59:408" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="59:409" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="59:410" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <text id="59:395" name="Your Insights" x="134" y="415" width="126" height="22" />
+      <text id="61:561" name="November Statistics" x="246" y="62" width="122" height="44" />
+      <text id="59:434" name="All Time" x="166" y="440" width="61" height="22" />
+      <symbol id="59:524" name="bxs:right-arrow" x="238" y="443" width="15" height="15" />
+      <symbol id="59:527" name="bxs:left-arrow" x="140" y="443" width="15" height="15" />
+      <text id="61:563" name="Global" x="315" y="106" width="37" height="22" />
+      <instance id="61:564" name="bxs:right-arrow" x="356" y="111" width="12" height="12" />
+      <instance id="61:565" name="bxs:left-arrow" x="299" y="111" width="12" height="12" />
+      <ellipse id="59:533" name="Ellipse 90" x="271" y="223" width="63" height="63" />
+      <ellipse id="59:535" name="Ellipse 92" x="165" y="105" width="63" height="63" />
+      <ellipse id="59:537" name="Ellipse 93" x="59" y="180" width="63" height="63" />
+      <text id="59:540" name="You" x="292" y="205" width="22" height="14" />
+      <text id="59:542" name="Different Person" x="147" y="88" width="99" height="14" />
+      <text id="63:569" name="549" x="182" y="180" width="31" height="19" />
+      <text id="63:573" name="267" x="77" y="255" width="28" height="19" />
+      <text id="63:571" name="50" x="292" y="297" width="21" height="19" />
+      <text id="59:544" name="Hamster" x="41" y="161" width="99" height="14" />
+      <rounded-rectangle id="59:546" name="Rectangle 161123876" x="80" y="327" width="233" height="45" />
+      <instance id="59:551" name="bxs:camera-plus" x="95" y="334" width="32" height="32" />
+      <text id="61:555" name="days completion streak!" x="170" y="338" width="128" height="13" />
+      <text id="61:559" name="You beat 23% of users!" x="171" y="351" width="100" height="11" />
+      <text id="61:557" name="x50" x="128" y="338" width="37" height="22" />
+      <instance id="63:792" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <frame id="66:1297" name="Frame 67" x="19" y="468" width="1151" height="315">
+        <symbol id="66:1196" name="Group 64" x="0" y="0" width="357" height="315" />
+        <symbol id="66:1269" name="Group 65" x="397" y="0" width="357" height="315" />
+        <symbol id="66:1296" name="Group 66" x="794" y="0" width="357" height="315" />
+      </frame>
+      <ellipse id="59:406" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="59:411" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+    <instance id="59:448" name="Status bar - iPhone" x="1513" y="425" width="402" height="59" />
+    <instance id="59:449" name="iPhone bezel" x="1517" y="425" width="393" height="852" />
+    <frame id="66:1298" name="insight 2" x="1998" y="425" width="393" height="852">
+      <rounded-rectangle id="66:1299" name="Rectangle 161123873" x="152" y="150" width="89" height="271" />
+      <rounded-rectangle id="66:1300" name="Rectangle 161123874" x="258" y="265" width="89" height="221" />
+      <rounded-rectangle id="66:1301" name="Rectangle 161123875" x="46" y="223" width="89" height="216" />
+      <rounded-rectangle id="66:1302" name="Rectangle 161123872" x="0" y="386" width="393" height="466" />
+      <rounded-rectangle id="66:1303" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="66:1304" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="66:1305" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="66:1306" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="66:1307" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <text id="66:1308" name="Your Insights" x="134" y="415" width="126" height="22" />
+      <text id="66:1309" name="November Statistics" x="246" y="62" width="122" height="44" />
+      <text id="66:1310" name="All Time" x="166" y="440" width="61" height="22" />
+      <instance id="66:1311" name="bxs:right-arrow" x="238" y="443" width="15" height="15" />
+      <instance id="66:1312" name="bxs:left-arrow" x="140" y="443" width="15" height="15" />
+      <text id="66:1313" name="Global" x="315" y="106" width="37" height="22" />
+      <instance id="66:1314" name="bxs:right-arrow" x="356" y="111" width="12" height="12" />
+      <instance id="66:1315" name="bxs:left-arrow" x="299" y="111" width="12" height="12" />
+      <ellipse id="66:1316" name="Ellipse 90" x="271" y="223" width="63" height="63" />
+      <ellipse id="66:1317" name="Ellipse 92" x="165" y="105" width="63" height="63" />
+      <ellipse id="66:1318" name="Ellipse 93" x="59" y="180" width="63" height="63" />
+      <text id="66:1319" name="You" x="292" y="205" width="22" height="14" />
+      <text id="66:1320" name="Different Person" x="147" y="88" width="99" height="14" />
+      <text id="66:1321" name="549" x="182" y="180" width="31" height="19" />
+      <text id="66:1322" name="267" x="77" y="255" width="28" height="19" />
+      <text id="66:1323" name="50" x="292" y="297" width="21" height="19" />
+      <text id="66:1324" name="Hamster" x="41" y="161" width="99" height="14" />
+      <rounded-rectangle id="66:1325" name="Rectangle 161123876" x="80" y="327" width="233" height="45" />
+      <instance id="66:1326" name="bxs:camera-plus" x="95" y="334" width="32" height="32" />
+      <text id="66:1327" name="days completion streak!" x="170" y="338" width="128" height="13" />
+      <text id="66:1328" name="You beat 23% of users!" x="171" y="351" width="100" height="11" />
+      <text id="66:1329" name="x50" x="128" y="338" width="37" height="22" />
+      <instance id="66:1330" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <frame id="66:1331" name="Frame 67" x="-379" y="468" width="1151" height="315">
+        <instance id="66:1332" name="Group 64" x="0" y="0" width="357" height="315" />
+        <instance id="66:1333" name="Group 65" x="397" y="0" width="357" height="315" />
+        <instance id="66:1334" name="Group 66" x="794" y="0" width="357" height="315" />
+      </frame>
+      <ellipse id="66:1335" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="66:1336" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+    <instance id="66:1605" name="Status bar - iPhone" x="1998" y="425" width="402" height="59" />
+    <instance id="66:1634" name="iPhone bezel" x="1998" y="425" width="393" height="852" />
+    <frame id="66:1447" name="insight 3" x="2479" y="425" width="393" height="852">
+      <rounded-rectangle id="66:1448" name="Rectangle 161123873" x="152" y="150" width="89" height="271" />
+      <rounded-rectangle id="66:1449" name="Rectangle 161123874" x="258" y="265" width="89" height="221" />
+      <rounded-rectangle id="66:1450" name="Rectangle 161123875" x="46" y="223" width="89" height="216" />
+      <rounded-rectangle id="66:1451" name="Rectangle 161123872" x="0" y="386" width="393" height="466" />
+      <rounded-rectangle id="66:1452" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="66:1453" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="66:1454" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="66:1455" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="66:1456" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <text id="66:1457" name="Your Insights" x="134" y="415" width="126" height="22" />
+      <text id="66:1458" name="November Statistics" x="246" y="62" width="122" height="44" />
+      <text id="66:1459" name="All Time" x="166" y="440" width="61" height="22" />
+      <instance id="66:1460" name="bxs:right-arrow" x="238" y="443" width="15" height="15" />
+      <instance id="66:1461" name="bxs:left-arrow" x="140" y="443" width="15" height="15" />
+      <text id="66:1462" name="Global" x="315" y="106" width="37" height="22" />
+      <instance id="66:1463" name="bxs:right-arrow" x="356" y="111" width="12" height="12" />
+      <instance id="66:1464" name="bxs:left-arrow" x="299" y="111" width="12" height="12" />
+      <ellipse id="66:1465" name="Ellipse 90" x="271" y="223" width="63" height="63" />
+      <ellipse id="66:1466" name="Ellipse 92" x="165" y="105" width="63" height="63" />
+      <ellipse id="66:1467" name="Ellipse 93" x="59" y="180" width="63" height="63" />
+      <text id="66:1468" name="You" x="292" y="205" width="22" height="14" />
+      <text id="66:1469" name="Different Person" x="147" y="88" width="99" height="14" />
+      <text id="66:1470" name="549" x="182" y="180" width="31" height="19" />
+      <text id="66:1471" name="267" x="77" y="255" width="28" height="19" />
+      <text id="66:1472" name="50" x="292" y="297" width="21" height="19" />
+      <text id="66:1473" name="Hamster" x="41" y="161" width="99" height="14" />
+      <rounded-rectangle id="66:1474" name="Rectangle 161123876" x="80" y="327" width="233" height="45" />
+      <instance id="66:1475" name="bxs:camera-plus" x="95" y="334" width="32" height="32" />
+      <text id="66:1476" name="days completion streak!" x="170" y="338" width="128" height="13" />
+      <text id="66:1477" name="You beat 23% of users!" x="171" y="351" width="100" height="11" />
+      <text id="66:1478" name="x50" x="128" y="338" width="37" height="22" />
+      <instance id="66:1479" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <frame id="66:1480" name="Frame 67" x="-775" y="468" width="1151" height="315">
+        <instance id="66:1481" name="Group 64" x="0" y="0" width="357" height="315" />
+        <instance id="66:1482" name="Group 65" x="397" y="0" width="357" height="315" />
+        <instance id="66:1483" name="Group 66" x="794" y="0" width="357" height="315" />
+      </frame>
+      <ellipse id="66:1484" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="66:1485" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+    <instance id="66:1617" name="Status bar - iPhone" x="2479" y="425" width="402" height="59" />
+    <instance id="66:1637" name="iPhone bezel" x="2479" y="425" width="393" height="852" />
+    <text id="66:1640" name="home page" x="324" y="315" width="198" height="45" />
+    <text id="66:1660" name="VISUAL PROTOTYPE (NOT CLICKABLE)" x="214" y="87" width="1225" height="80" />
+    <text id="66:1642" name="today page" x="887" y="315" width="202" height="45" />
+    <text id="66:1644" name="insights" x="2117" y="315" width="136" height="45" />
+    <text id="66:1646" name="profile/settings" x="3297" y="315" width="269" height="45" />
+    <text id="66:1648" name="add new task" x="298" y="1512" width="234" height="45" />
+    <text id="77:2683" name="pengy’s nest" x="305" y="2911" width="220" height="45" />
+    <text id="66:1650" name="camera" x="1310" y="1512" width="133" height="45" />
+    <text id="76:2615" name="submit?" x="1774" y="1512" width="138" height="45" />
+    <text id="66:1652" name="success/fail screen" x="3025" y="1512" width="333" height="45" />
+    <frame id="66:1663" name="profile" x="3235" y="425" width="393" height="852">
+      <rounded-rectangle id="66:1676" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="66:1678" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="66:1679" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="66:1680" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="66:1681" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <text id="68:379" name="Username" x="116" y="72" width="162" height="38" />
+      <text id="68:381" name="useremail123@gmail.com" x="111" y="110" width="171" height="17" />
+      <rounded-rectangle id="69:383" name="Rectangle 161123877" x="25" y="160" width="344" height="93" />
+      <rounded-rectangle id="69:384" name="Rectangle 161123878" x="25" y="290" width="344" height="51" />
+      <rounded-rectangle id="69:392" name="image 22" x="35" y="175" width="61" height="62" />
+      <text id="69:394" name="4/6 of today’s tasks completed!" x="108" y="183" width="172" height="32" />
+      <text id="69:396" name="Up to 140 points to be earned!" x="108" y="215" width="144" height="22" />
+      <text id="69:406" name="Go" x="318" y="213" width="16" height="22" />
+      <instance id="69:402" name="bxs:camera-plus" x="307" y="178" width="45" height="45" />
+      <frame id="69:442" name="Group 58" x="339" y="221" width="3.6138968467712402" height="6.9998779296875" />
+      <ellipse id="69:447" name="Ellipse 131" x="47" y="299" width="32" height="32" />
+      <text id="69:455" name="Registered Tasks" x="105" y="308" width="99" height="14" />
+      <text id="69:457" name="8" x="339" y="308" width="8" height="14" />
+      <symbol id="69:464" name="akar-icons:clipboard" x="53" y="305" width="20" height="20" />
+      <rounded-rectangle id="69:479" name="Rectangle 161123880" x="25" y="341" width="344" height="51" />
+      <ellipse id="69:480" name="Ellipse 132" x="47" y="350" width="32" height="32" />
+      <text id="69:481" name="Total Points Unused" x="105" y="359" width="115" height="14" />
+      <text id="69:482" name="240" x="324" y="359" width="23" height="14" />
+      <symbol id="69:493" name="iconoven:rock-sharp" x="52" y="355" width="21" height="21" />
+      <line id="69:499" name="Line 76" x="47" y="341" width="300" height="0.000026226835075249255" />
+      <rounded-rectangle id="69:500" name="Rectangle 161123881" x="25" y="392" width="344" height="51" />
+      <ellipse id="69:501" name="Ellipse 133" x="47" y="401" width="32" height="32" />
+      <text id="69:502" name="Member Since" x="105" y="410" width="84" height="14" />
+      <text id="69:503" name="October 2026" x="267" y="410" width="80" height="14" />
+      <line id="69:505" name="Line 77" x="47" y="392" width="300" height="0.000026226835075249255" />
+      <symbol id="69:498" name="akar-icons:calendar" x="54" y="408" width="18" height="18" />
+      <rounded-rectangle id="69:510" name="Rectangle 161123882" x="25" y="467" width="344" height="51" />
+      <frame id="69:552" name="Group 59" x="342" y="487" width="5.162799835205078" height="10.00006103515625" />
+      <ellipse id="69:511" name="Ellipse 134" x="47" y="476" width="32" height="32" />
+      <text id="69:512" name="Account" x="105" y="485" width="49" height="14" />
+      <rounded-rectangle id="69:515" name="Rectangle 161123883" x="25" y="518" width="344" height="51" />
+      <ellipse id="69:516" name="Ellipse 135" x="47" y="527" width="32" height="32" />
+      <text id="69:517" name="Pengy’s Nest" x="105" y="536" width="75" height="14" />
+      <line id="69:520" name="Line 78" x="47" y="518" width="300" height="0.000026226835075249255" />
+      <rounded-rectangle id="69:538" name="Rectangle 161123885" x="25" y="569" width="344" height="51" />
+      <ellipse id="69:539" name="Ellipse 137" x="47" y="578" width="32" height="32" />
+      <text id="69:540" name="Reminders &amp; Notifications" x="105" y="587" width="153" height="14" />
+      <line id="69:542" name="Line 80" x="47" y="569" width="300" height="0.000026226835075249255" />
+      <frame id="69:557" name="Group 60" x="342" y="538" width="5.162799835205078" height="10.00006103515625" />
+      <frame id="69:562" name="Group 61" x="342" y="589" width="5.162799835205078" height="10.00006103515625" />
+      <rounded-rectangle id="69:567" name="Rectangle 161123886" x="25" y="620" width="344" height="51" />
+      <ellipse id="69:568" name="Ellipse 138" x="47" y="629" width="32" height="32" />
+      <text id="69:569" name="Data &amp; Privacy" x="105" y="638" width="85" height="14" />
+      <line id="69:571" name="Line 81" x="47" y="620" width="300" height="0.000026226835075249255" />
+      <frame id="69:572" name="Group 62" x="342" y="640" width="5.162799835205078" height="10.00006103515625" />
+      <rounded-rectangle id="69:580" name="Rectangle 161123887" x="25" y="671" width="344" height="51" />
+      <ellipse id="69:581" name="Ellipse 139" x="47" y="680" width="32" height="32" />
+      <text id="69:582" name="Help &amp; Support" x="105" y="689" width="89" height="14" />
+      <line id="69:584" name="Line 82" x="47" y="671" width="300" height="0.000026226835075249255" />
+      <frame id="69:585" name="Group 63" x="342" y="691" width="5.162799835205078" height="10.00006103515625" />
+      <rounded-rectangle id="69:521" name="Rectangle 161123884" x="25" y="722" width="344" height="51" />
+      <ellipse id="69:522" name="Ellipse 136" x="47" y="731" width="32" height="32" />
+      <text id="69:523" name="About Wont" x="105" y="740" width="69" height="14" />
+      <line id="69:525" name="Line 79" x="47" y="722" width="300" height="0.000026226835075249255" />
+      <frame id="69:598" name="Group 64" x="342" y="742" width="5.162799835205078" height="10.00006103515625" />
+      <symbol id="69:607" name="iconamoon:profile" x="53" y="482" width="20" height="20" />
+      <symbol id="69:615" name="andrsrxn:igloo" x="52" y="532" width="22" height="22" />
+      <symbol id="69:620" name="akar-icons:bell" x="52" y="583" width="22" height="22" />
+      <symbol id="69:623" name="ant-design:lock-outlined" x="52" y="634" width="22" height="22" />
+      <symbol id="69:628" name="doodle-icons:circle-question-mark" x="51" y="684" width="24" height="24" />
+      <symbol id="69:631" name="akar-icons:heart" x="53" y="737" width="20" height="20" />
+      <instance id="69:632" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    </frame>
+    <instance id="70:1095" name="Status bar - iPhone" x="3231" y="425" width="402" height="59" />
+    <instance id="69:766" name="iPhone bezel" x="3235" y="425" width="393" height="852" />
+    <frame id="69:770" name="add new task" x="218" y="1633" width="393" height="852">
+      <rounded-rectangle id="70:1079" name="Rectangle 161123888" x="0" y="339" width="393" height="450" />
+      <rounded-rectangle id="70:1237" name="Rectangle 161123901" x="0" y="264" width="393" height="75" />
+      <rounded-rectangle id="70:952" name="Rectangle 161123889" x="145" y="130" width="207" height="37" />
+      <rounded-rectangle id="70:953" name="Rectangle 161123890" x="145" y="167" width="207" height="61" />
+      <rounded-rectangle id="70:1001" name="Rectangle 161123891" x="106" y="380" width="55" height="32" />
+      <rounded-rectangle id="70:1011" name="Rectangle 161123893" x="106" y="475" width="246" height="32" />
+      <rounded-rectangle id="70:1013" name="Rectangle 161123894" x="106" y="516" width="246" height="32" />
+      <rounded-rectangle id="70:1015" name="Rectangle 161123895" x="106" y="557" width="246" height="32" />
+      <rounded-rectangle id="70:1003" name="Rectangle 161123892" x="247" y="380" width="65" height="32" />
+      <instance id="69:851" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <text id="70:928" name="Add New Task" x="129" y="66" width="136" height="24" />
+      <text id="70:1081" name="Details" x="30" y="289" width="67" height="24" />
+      <text id="70:1041" name="Repeat" x="30" y="442" width="55" height="19" />
+      <text id="70:1043" name="Set Time" x="30" y="347" width="67" height="19" />
+      <rounded-rectangle id="70:935" name="Rectangle 161123888" x="30" y="130" width="98" height="98" />
+      <text id="70:936" name="Enter Name" x="157" y="140" width="91" height="16" />
+      <text id="70:940" name="Enter Description (Mop the areas around the kitchen, pick up dropped items, etc)" x="157" y="176" width="169" height="42" />
+      <symbol id="70:946" name="bi:pencil-square" x="55" y="155" width="53" height="53" />
+      <instance id="70:990" name="bi:pencil-square" x="326" y="141" width="14" height="14" />
+      <instance id="70:1029" name="bi:pencil-square" x="326" y="524" width="16" height="16" />
+      <instance id="70:1036" name="bi:pencil-square" x="326" y="565" width="16" height="16" />
+      <instance id="70:995" name="bi:pencil-square" x="325" y="190" width="14" height="14" />
+      <ellipse id="70:955" name="Ellipse 140" x="30" y="376" width="41" height="41" />
+      <symbol id="70:966" name="akar-icons:clock" x="38" y="383" width="26" height="26" />
+      <ellipse id="70:1005" name="Ellipse 141" x="30" y="471" width="41" height="41" />
+      <text id="70:974" name="8:00" x="116" y="387" width="36" height="19" />
+      <text id="70:1025" name="Daily" x="145" y="484" width="29" height="14" />
+      <text id="70:1027" name="Weekly (Monday)" x="145" y="525" width="100" height="14" />
+      <text id="70:1034" name="Specific Date" x="145" y="566" width="77" height="14" />
+      <text id="70:978" name="20:00" x="257" y="387" width="46" height="19" />
+      <symbol id="70:987" name="akar-icons:arrow-right" x="197" y="389" width="15" height="15" />
+      <symbol id="70:984" name="akar-icons:arrow-repeat" x="41" y="481" width="20" height="20" />
+      <line id="70:988" name="Line 83" x="157" y="167" width="183" height="0.00001599836946297728" />
+      <ellipse id="70:1017" name="Ellipse 131" x="114" y="481" width="20" height="20" />
+      <instance id="70:1018" name="qlementine-icons:check-tick-12" x="117" y="484" width="15" height="15" />
+      <ellipse id="70:1021" name="Ellipse 131" x="114" y="522" width="20" height="20" />
+      <ellipse id="70:1023" name="Ellipse 142" x="114" y="563" width="20" height="20" />
+      <rounded-rectangle id="70:1045" name="Rectangle 161123896" x="106" y="646" width="246" height="32" />
+      <rounded-rectangle id="70:1046" name="Rectangle 161123897" x="106" y="687" width="246" height="32" />
+      <rounded-rectangle id="70:1047" name="Rectangle 161123898" x="106" y="728" width="246" height="32" />
+      <text id="70:1048" name="Difficulty" x="30" y="613" width="72" height="19" />
+      <ellipse id="70:1051" name="Ellipse 143" x="30" y="642" width="41" height="41" />
+      <text id="70:1052" name="Easy" x="145" y="655" width="28" height="14" />
+      <text id="70:1053" name="Medium" x="145" y="696" width="48" height="14" />
+      <text id="70:1085" name="50 pts" x="303" y="696" width="37" height="14" />
+      <text id="70:1087" name="100 pts" x="298" y="737" width="42" height="14" />
+      <text id="70:1054" name="Hard" x="145" y="737" width="29" height="14" />
+      <instance id="70:1055" name="akar-icons:arrow-repeat" x="41" y="652" width="20" height="20" />
+      <ellipse id="70:1056" name="Ellipse 144" x="114" y="652" width="20" height="20" />
+      <instance id="70:1057" name="qlementine-icons:check-tick-12" x="117" y="655" width="15" height="15" />
+      <ellipse id="70:1058" name="Ellipse 145" x="114" y="693" width="20" height="20" />
+      <ellipse id="70:1059" name="Ellipse 146" x="114" y="734" width="20" height="20" />
+      <rounded-rectangle id="70:1071" name="Rectangle 161123899" x="106" y="769" width="246" height="32" />
+      <instance id="70:1072" name="bi:pencil-square" x="326" y="777" width="16" height="16" />
+      <text id="70:1073" name="Set Custom" x="145" y="778" width="68" height="14" />
+      <ellipse id="70:1074" name="Ellipse 147" x="114" y="775" width="20" height="20" />
+      <rounded-rectangle id="69:771" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="69:772" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="69:773" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="69:774" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="69:775" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <text id="70:1083" name="25 pts" x="304" y="655" width="36" height="14" />
+      <rounded-rectangle id="70:1093" name="image 23" x="18" y="208" width="58" height="60" />
+      <rounded-rectangle id="70:1224" name="Rectangle 161123900" x="284" y="285" width="85" height="32" />
+      <text id="70:1225" name="Done" x="296" y="292" width="40" height="19" />
+      <instance id="70:1232" name="charm:circle-tick" x="341" y="293" width="17" height="17" />
+    </frame>
+    <instance id="66:1719" name="Status bar - iPhone" x="218" y="1633" width="393" height="59" />
+    <instance id="66:1654" name="iPhone bezel" x="218" y="1633" width="393" height="852" />
+    <text id="70:1239" name="might update clickable options to circle buttons instead to maximise space" x="215" y="2551" width="463" height="180" />
+    <text id="70:1241" name="click done = drop down notif indicating success → return to home screen" x="669" y="1879" width="389" height="180" />
+    <frame id="72:2359" name="camera" x="1180" y="1633" width="393" height="852">
+      <rounded-rectangle id="72:2357" name="image 33" x="0" y="0" width="394" height="852" />
+      <rounded-rectangle id="72:2471" name="image 34" x="-78" y="118" width="529" height="529" />
+      <ellipse id="74:2502" name="Ellipse 148" x="166" y="703" width="61" height="61" />
+    </frame>
+    <instance id="70:1243" name="iPhone bezel" x="1180" y="1633" width="393" height="852" />
+    <frame id="72:2473" name="submit" x="1655" y="1633" width="393" height="852">
+      <rounded-rectangle id="72:2474" name="image 33" x="0" y="0" width="394" height="852" />
+      <rounded-rectangle id="72:2475" name="image 34" x="-78" y="118" width="529" height="529" />
+      <rounded-rectangle id="72:2477" name="Rectangle 161123902" x="34" y="186" width="326" height="372" />
+      <rounded-rectangle id="73:2478" name="image 35" x="117" y="222" width="160" height="160" />
+      <text id="73:2480" name="Snap! Photo Taken!" x="105" y="412" width="184" height="24" />
+      <text id="73:2482" name="Submit this photo for review?" x="83" y="440" width="227" height="19" />
+      <rounded-rectangle id="74:2484" name="image 23" x="69" y="327" width="71" height="76" />
+      <rounded-rectangle id="74:2487" name="Rectangle 161123902" x="213" y="479" width="103.59375" height="39" />
+      <text id="74:2488" name="Done" x="227" y="487" width="49" height="23" />
+      <instance id="74:2489" name="charm:circle-tick" x="281.84375" y="488.21875" width="20.71875" height="20.71875" />
+      <rounded-rectangle id="74:2494" name="Rectangle 161123903" x="77" y="479" width="111" height="39" />
+      <text id="74:2495" name="Retake" x="87" y="487" width="66" height="23" />
+      <instance id="74:2503" name="akar-icons:arrow-repeat" x="159" y="488" width="20" height="20" />
+    </frame>
+    <instance id="76:2612" name="iPhone bezel" x="1655" y="1633" width="393" height="852" />
+    <frame id="75:2508" name="submitted" x="2294" y="1633" width="393" height="852">
+      <rounded-rectangle id="75:2529" name="image 23" x="138" y="278" width="118" height="127" />
+      <text id="75:2531" name="Pengy is analysing your photo!" x="90" y="425" width="213" height="48" />
+      <text id="75:2533" name="Please wait..." x="147" y="484" width="100" height="19" />
+    </frame>
+    <instance id="76:2588" name="Status bar - iPhone" x="2294" y="1632" width="393" height="59" />
+    <instance id="76:2617" name="iPhone bezel" x="2294" y="1633" width="393" height="852" />
+    <frame id="75:2535" name="success" x="2769" y="1633" width="393" height="852">
+      <rounded-rectangle id="75:2536" name="image 23" x="138" y="278" width="118" height="127" />
+      <text id="75:2537" name="Success!" x="90" y="437" width="213" height="24" />
+      <text id="75:2538" name="You’ve earned 50pts!" x="116" y="466" width="162" height="19" />
+      <rounded-rectangle id="75:2554" name="Rectangle 161123904" x="215" y="517" width="103.59375" height="39" />
+      <text id="75:2555" name="Done" x="229" y="525" width="49" height="23" />
+      <instance id="75:2556" name="charm:circle-tick" x="283.84375" y="526.21875" width="20.71875" height="20.71875" />
+      <rounded-rectangle id="75:2557" name="Rectangle 161123905" x="56" y="517" width="130" height="39" />
+      <text id="75:2558" name="Use Now" x="64" y="525" width="84" height="23" />
+      <instance id="76:2570" name="andrsrxn:igloo" x="154" y="525" width="23" height="23" />
+    </frame>
+    <instance id="76:2600" name="Status bar - iPhone" x="2769" y="1632" width="393" height="59" />
+    <instance id="76:2620" name="iPhone bezel" x="2769" y="1633" width="393" height="852" />
+    <frame id="76:2623" name="fail" x="3244" y="1633" width="393" height="852">
+      <rounded-rectangle id="76:2624" name="image 23" x="138" y="278" width="118" height="127" />
+      <text id="76:2625" name="Whoops!" x="90" y="437" width="213" height="24" />
+      <text id="76:2626" name="Pengy’s analysis didn’t match the task!" x="85" y="466" width="223" height="38" />
+      <rounded-rectangle id="76:2627" name="Rectangle 161123904" x="215" y="536" width="118" height="39" />
+      <text id="76:2628" name="Cancel" x="229" y="544" width="64" height="23" />
+      <rounded-rectangle id="76:2630" name="Rectangle 161123905" x="61" y="536" width="118" height="39" />
+      <rounded-rectangle id="76:2657" name="Rectangle 161123906" x="122" y="302" width="30" height="27" />
+      <text id="76:2658" name="Retake" x="74" y="544" width="66" height="23" />
+      <instance id="76:2659" name="akar-icons:arrow-repeat" x="146" y="545" width="20" height="20" />
+      <symbol id="76:2668" name="charm:circle-cross" x="299" y="545" width="20" height="20" />
+    </frame>
+    <instance id="76:2633" name="Status bar - iPhone" x="3244" y="1632" width="393" height="59" />
+    <instance id="76:2654" name="iPhone bezel" x="3244" y="1633" width="393" height="852" />
+    <frame id="77:2687" name="pengy" x="218" y="3016" width="393" height="852">
+      <rounded-rectangle id="77:3064" name="Rectangle 161123914" x="30" y="759" width="160" height="160" />
+      <rounded-rectangle id="77:3068" name="Rectangle 161123915" x="209" y="759" width="160" height="160" />
+      <rounded-rectangle id="77:2689" name="bubble distribution" x="0" y="117" width="393" height="281" />
+      <rounded-rectangle id="77:2749" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="77:2778" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="77:2779" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="77:2780" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="77:2781" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <instance id="77:2827" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <ellipse id="77:2878" name="Ellipse 150" x="104" y="333" width="168" height="50" />
+      <text id="77:2831" name="Pengy’s Nest" x="134" y="67" width="125" height="24" />
+      <text id="77:3054" name="Your Collections" x="30" y="545" width="157" height="24" />
+      <instance id="77:2833" name="bi:pencil-square" x="270" y="65" width="27" height="27" />
+      <rounded-rectangle id="77:2838" name="image 23" x="26" y="250" width="145" height="137" />
+      <rounded-rectangle id="77:2840" name="Rectangle 161123907" x="302" y="174" width="78" height="76" />
+      <rounded-rectangle id="77:2876" name="Rectangle 161123911" x="280" y="296" width="100" height="57" />
+      <rounded-rectangle id="77:2869" name="Rectangle 161123908" x="12" y="174" width="43" height="74" />
+      <rounded-rectangle id="77:2871" name="Rectangle 161123909" x="65" y="163" width="37" height="36" />
+      <rounded-rectangle id="77:2873" name="Rectangle 161123910" x="65" y="211" width="37" height="36" />
+      <ellipse id="77:2875" name="Ellipse 149" x="144" y="117" width="106" height="44" />
+      <symbol id="77:2885" name="boxicons:plus-circle-filled" x="318" y="313" width="24" height="24" />
+      <instance id="77:2892" name="boxicons:plus-circle-filled" x="22" y="200" width="24" height="24" />
+      <instance id="77:2901" name="boxicons:plus-circle-filled" x="185" y="127" width="24" height="24" />
+      <instance id="77:2889" name="boxicons:plus-circle-filled" x="176" y="346" width="24" height="24" />
+      <instance id="77:2886" name="boxicons:plus-circle-filled" x="329" y="199" width="24" height="24" />
+      <instance id="77:2895" name="boxicons:plus-circle-filled" x="75" y="220" width="17" height="17" />
+      <instance id="77:2898" name="boxicons:plus-circle-filled" x="75" y="172" width="17" height="17" />
+      <rounded-rectangle id="77:3033" name="Rectangle 161123888" x="25" y="421" width="344" height="93" />
+      <rounded-rectangle id="77:3056" name="Rectangle 161123912" x="30" y="586" width="160" height="160" />
+      <rounded-rectangle id="77:3058" name="Rectangle 161123913" x="209" y="586" width="160" height="160" />
+      <rounded-rectangle id="77:3034" name="image 23" x="35" y="436" width="61" height="62" />
+      <text id="77:3035" name="You have 240 unused points!" x="108" y="444" width="155" height="32" />
+      <text id="77:3060" name="Pengy’s Outfits" x="51" y="709" width="117" height="16" />
+      <text id="77:3062" name="Pengy’s Furniture" x="221" y="709" width="136" height="16" />
+      <text id="77:3036" name="Redeem now at the Arctic Shop!" x="108" y="476" width="155" height="22" />
+      <text id="77:3037" name="Go" x="317" y="476" width="16" height="22" />
+      <frame id="77:3039" name="Group 65" x="338" y="484" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="77:3046" name="andrsrxn:igloo" x="307" y="438" width="45" height="45" />
+      <rounded-rectangle id="79:3087" name="image 36" x="58" y="600" width="104" height="104" />
+      <rounded-rectangle id="79:3086" name="image 37" x="245" y="602" width="88" height="99" />
+    </frame>
+    <instance id="77:2669" name="Status bar - iPhone" x="218" y="3016" width="393" height="59" />
+    <instance id="77:2670" name="iPhone bezel" x="218" y="3017" width="393" height="852" />
+    <frame id="79:3097" name="pengy clothes" x="706" y="3017" width="393" height="852">
+      <rounded-rectangle id="79:3244" name="Rectangle 161123933" x="28" y="766" width="72" height="72" />
+      <rounded-rectangle id="79:3245" name="Rectangle 161123934" x="117" y="766" width="72" height="72" />
+      <rounded-rectangle id="79:3246" name="Rectangle 161123935" x="207" y="766" width="72" height="72" />
+      <rounded-rectangle id="79:3247" name="Rectangle 161123936" x="296" y="766" width="72" height="72" />
+      <rounded-rectangle id="79:3222" name="Rectangle 161123916" x="25" y="410" width="72" height="72" />
+      <rounded-rectangle id="79:3224" name="Rectangle 161123918" x="114" y="410" width="72" height="72" />
+      <rounded-rectangle id="79:3226" name="Rectangle 161123919" x="204" y="410" width="72" height="72" />
+      <rounded-rectangle id="79:3228" name="Rectangle 161123920" x="293" y="410" width="72" height="72" />
+      <rounded-rectangle id="79:3230" name="Rectangle 161123921" x="25" y="499" width="72" height="72" />
+      <rounded-rectangle id="79:3231" name="Rectangle 161123922" x="114" y="499" width="72" height="72" />
+      <rounded-rectangle id="79:3232" name="Rectangle 161123923" x="204" y="499" width="72" height="72" />
+      <rounded-rectangle id="79:3233" name="Rectangle 161123924" x="293" y="499" width="72" height="72" />
+      <rounded-rectangle id="79:3235" name="Rectangle 161123925" x="28" y="588" width="72" height="72" />
+      <rounded-rectangle id="79:3236" name="Rectangle 161123926" x="117" y="588" width="72" height="72" />
+      <rounded-rectangle id="79:3237" name="Rectangle 161123927" x="207" y="588" width="72" height="72" />
+      <rounded-rectangle id="79:3238" name="Rectangle 161123928" x="296" y="588" width="72" height="72" />
+      <text id="79:3345" name="Go" x="230" y="809" width="16" height="22" />
+      <frame id="79:3346" name="Group 73" x="251" y="817" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3349" name="andrsrxn:igloo" x="220" y="771" width="45" height="45" />
+      <rounded-rectangle id="79:3239" name="Rectangle 161123929" x="28" y="677" width="72" height="72" />
+      <rounded-rectangle id="79:3240" name="Rectangle 161123930" x="117" y="677" width="72" height="72" />
+      <rounded-rectangle id="79:3241" name="Rectangle 161123931" x="207" y="677" width="72" height="72" />
+      <rounded-rectangle id="79:3242" name="Rectangle 161123932" x="296" y="677" width="72" height="72" />
+      <rounded-rectangle id="79:3170" name="Rectangle 161123916" x="0" y="0" width="393" height="328" />
+      <rounded-rectangle id="79:3172" name="Rectangle 161123917" x="0" y="328" width="393" height="69" />
+      <rounded-rectangle id="79:3101" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <ellipse id="79:3202" name="Ellipse 151" x="17" y="340" width="45" height="45" />
+      <ellipse id="79:3203" name="Ellipse 152" x="80" y="340" width="45" height="45" />
+      <ellipse id="79:3205" name="Ellipse 153" x="143" y="340" width="45" height="45" />
+      <ellipse id="79:3207" name="Ellipse 154" x="206" y="340" width="45" height="45" />
+      <ellipse id="79:3209" name="Ellipse 155" x="269" y="340" width="45" height="45" />
+      <ellipse id="79:3213" name="Ellipse 157" x="118" y="276" width="155" height="31" />
+      <ellipse id="79:3211" name="Ellipse 156" x="332" y="340" width="45" height="45" />
+      <instance id="79:3102" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="79:3103" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="79:3104" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="79:3105" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <instance id="79:3106" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <text id="79:3108" name="Pengy’s Clothes" x="120" y="67" width="153" height="24" />
+      <rounded-rectangle id="79:3168" name="image 38" x="102" y="120" width="187" height="187" />
+      <instance id="79:3175" name="akar-icons:heart" x="26" y="350" width="28" height="28" />
+      <instance id="79:3214" name="akar-icons:heart" x="25" y="291" width="20" height="20" />
+      <symbol id="79:3180" name="coolicons:shirt" x="86" y="346" width="33" height="33" />
+      <symbol id="79:3185" name="ph:pants-duotone" x="149" y="346" width="33" height="33" />
+      <symbol id="79:3192" name="lucide-lab:hat-top" x="214" y="347" width="30" height="30" />
+      <symbol id="79:3198" name="akar-icons:glasses" x="277" y="347" width="30" height="30" />
+      <symbol id="79:3201" name="mingcute:scarf-line" x="339" y="347" width="31" height="31" />
+      <symbol id="79:3221" name="akar-icons:circle-minus" x="25" y="262" width="20" height="20" />
+      <text id="79:3255" name="Go" x="319" y="454" width="16" height="22" />
+      <frame id="79:3256" name="Group 66" x="340" y="462" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3259" name="andrsrxn:igloo" x="309" y="416" width="45" height="45" />
+      <text id="79:3268" name="Go" x="137" y="543" width="16" height="22" />
+      <frame id="79:3269" name="Group 67" x="158" y="551" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3272" name="andrsrxn:igloo" x="127" y="505" width="45" height="45" />
+      <text id="79:3281" name="Go" x="48" y="544" width="16" height="22" />
+      <frame id="79:3282" name="Group 68" x="69" y="552" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3285" name="andrsrxn:igloo" x="38" y="506" width="45" height="45" />
+      <text id="79:3294" name="Go" x="230" y="721" width="16" height="22" />
+      <frame id="79:3295" name="Group 69" x="251" y="729" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3298" name="andrsrxn:igloo" x="220" y="683" width="45" height="45" />
+      <text id="79:3299" name="Go" x="140" y="721" width="16" height="22" />
+      <frame id="79:3300" name="Group 70" x="161" y="729" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3303" name="andrsrxn:igloo" x="130" y="683" width="45" height="45" />
+      <text id="79:3332" name="Go" x="319" y="632" width="16" height="22" />
+      <frame id="79:3333" name="Group 72" x="340" y="640" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3336" name="andrsrxn:igloo" x="309" y="594" width="45" height="45" />
+      <text id="79:3319" name="Go" x="319" y="721" width="16" height="22" />
+      <frame id="79:3320" name="Group 71" x="340" y="729" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3323" name="andrsrxn:igloo" x="309" y="683" width="45" height="45" />
+    </frame>
+    <instance id="79:3530" name="Status bar - iPhone" x="706" y="3016" width="393" height="59" />
+    <instance id="79:3531" name="iPhone bezel" x="706" y="3017" width="393" height="852" />
+    <frame id="79:3358" name="pengy house" x="1194" y="3017" width="393" height="852">
+      <rounded-rectangle id="79:3363" name="Rectangle 161123916" x="25" y="480" width="72" height="72" />
+      <rounded-rectangle id="79:3364" name="Rectangle 161123918" x="114" y="480" width="72" height="72" />
+      <rounded-rectangle id="79:3365" name="Rectangle 161123919" x="204" y="480" width="72" height="72" />
+      <rounded-rectangle id="79:3366" name="Rectangle 161123920" x="293" y="480" width="72" height="72" />
+      <rounded-rectangle id="79:3367" name="Rectangle 161123921" x="25" y="569" width="72" height="72" />
+      <rounded-rectangle id="79:3368" name="Rectangle 161123922" x="114" y="569" width="72" height="72" />
+      <rounded-rectangle id="79:3369" name="Rectangle 161123923" x="204" y="569" width="72" height="72" />
+      <rounded-rectangle id="79:3370" name="Rectangle 161123924" x="293" y="569" width="72" height="72" />
+      <rounded-rectangle id="79:3371" name="Rectangle 161123925" x="26" y="658" width="72" height="72" />
+      <rounded-rectangle id="79:3373" name="Rectangle 161123927" x="204" y="658" width="72" height="72" />
+      <rounded-rectangle id="79:3374" name="Rectangle 161123928" x="293" y="658" width="72" height="72" />
+      <rounded-rectangle id="79:3384" name="Rectangle 161123916" x="0" y="0" width="393" height="398" />
+      <rounded-rectangle id="79:3631" name="Rectangle 161123929" x="26" y="747" width="72" height="72" />
+      <rounded-rectangle id="79:3632" name="Rectangle 161123930" x="115" y="747" width="72" height="72" />
+      <rounded-rectangle id="79:3633" name="Rectangle 161123931" x="204" y="747" width="72" height="72" />
+      <rounded-rectangle id="79:3634" name="Rectangle 161123932" x="293" y="747" width="72" height="72" />
+      <text id="79:3635" name="Go" x="316" y="791" width="16" height="22" />
+      <frame id="79:3636" name="Group 73" x="337" y="799" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3639" name="andrsrxn:igloo" x="306" y="753" width="45" height="45" />
+      <rounded-rectangle id="79:3385" name="Rectangle 161123917" x="0" y="398" width="393" height="69" />
+      <rounded-rectangle id="79:3386" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <ellipse id="79:3387" name="Ellipse 151" x="17" y="410" width="45" height="45" />
+      <ellipse id="79:3388" name="Ellipse 152" x="80" y="410" width="45" height="45" />
+      <ellipse id="79:3389" name="Ellipse 153" x="143" y="410" width="45" height="45" />
+      <ellipse id="79:3390" name="Ellipse 154" x="206" y="410" width="45" height="45" />
+      <ellipse id="79:3391" name="Ellipse 155" x="269" y="410" width="45" height="45" />
+      <ellipse id="79:3393" name="Ellipse 156" x="332" y="410" width="45" height="45" />
+      <instance id="79:3394" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="79:3395" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="79:3396" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="79:3397" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <instance id="79:3398" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <text id="79:3399" name="Pengy’s Furniture" x="112" y="67" width="169" height="24" />
+      <instance id="79:3401" name="akar-icons:heart" x="26" y="420" width="28" height="28" />
+      <text id="79:3409" name="Go" x="319" y="524" width="16" height="22" />
+      <frame id="79:3410" name="Group 66" x="340" y="532" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3413" name="andrsrxn:igloo" x="309" y="486" width="45" height="45" />
+      <text id="79:3414" name="Go" x="137" y="613" width="16" height="22" />
+      <frame id="79:3415" name="Group 67" x="158" y="621" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3418" name="andrsrxn:igloo" x="127" y="575" width="45" height="45" />
+      <text id="79:3419" name="Go" x="48" y="614" width="16" height="22" />
+      <frame id="79:3420" name="Group 68" x="69" y="622" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3423" name="andrsrxn:igloo" x="38" y="576" width="45" height="45" />
+      <text id="79:3434" name="Go" x="316" y="702" width="16" height="22" />
+      <frame id="79:3435" name="Group 72" x="337" y="710" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3438" name="andrsrxn:igloo" x="306" y="664" width="45" height="45" />
+      <rounded-rectangle id="79:3629" name="bubble distribution" x="0" y="117" width="393" height="281" />
+      <instance id="79:3402" name="akar-icons:heart" x="16" y="363" width="20" height="20" />
+      <instance id="79:3408" name="akar-icons:circle-minus" x="16" y="333" width="20" height="20" />
+      <ellipse id="79:3648" name="Ellipse 150" x="104" y="333" width="168" height="50" />
+      <rounded-rectangle id="79:3649" name="Rectangle 161123907" x="302" y="174" width="78" height="76" />
+      <rounded-rectangle id="79:3650" name="Rectangle 161123911" x="280" y="296" width="100" height="57" />
+      <rounded-rectangle id="79:3651" name="Rectangle 161123908" x="12" y="174" width="43" height="74" />
+      <rounded-rectangle id="79:3652" name="Rectangle 161123909" x="65" y="163" width="37" height="36" />
+      <rounded-rectangle id="79:3653" name="Rectangle 161123910" x="65" y="211" width="37" height="36" />
+      <ellipse id="79:3654" name="Ellipse 149" x="144" y="117" width="106" height="44" />
+      <instance id="79:3655" name="boxicons:plus-circle-filled" x="318" y="313" width="24" height="24" />
+      <instance id="79:3656" name="boxicons:plus-circle-filled" x="22" y="200" width="24" height="24" />
+      <instance id="79:3657" name="boxicons:plus-circle-filled" x="185" y="127" width="24" height="24" />
+      <instance id="79:3658" name="boxicons:plus-circle-filled" x="176" y="346" width="24" height="24" />
+      <instance id="79:3659" name="boxicons:plus-circle-filled" x="329" y="199" width="24" height="24" />
+      <instance id="79:3660" name="boxicons:plus-circle-filled" x="75" y="220" width="17" height="17" />
+      <instance id="79:3661" name="boxicons:plus-circle-filled" x="75" y="172" width="17" height="17" />
+      <symbol id="79:3704" name="hugeicons:chair-02" x="89" y="418" width="28" height="28" />
+      <symbol id="79:3707" name="uix-sharp:coffee-table-low" x="153" y="420" width="25" height="25" />
+      <symbol id="79:3718" name="iconoven:picture-frame" x="280" y="420" width="24" height="24" />
+      <symbol id="79:3712" name="bi:lamp" x="218" y="421" width="22" height="22" />
+      <symbol id="79:3723" name="iconmind:rug-outline-thin" x="339" y="417" width="31" height="31" />
+      <rounded-rectangle id="79:3724" name="Rectangle 161123933" x="115" y="658" width="72" height="72" />
+      <text id="79:3725" name="Go" x="138" y="702" width="16" height="22" />
+      <frame id="79:3726" name="Group 74" x="159" y="710" width="3.6138968467712402" height="6.9998779296875" />
+      <instance id="79:3729" name="andrsrxn:igloo" x="128" y="664" width="45" height="45" />
+    </frame>
+    <instance id="79:3544" name="Status bar - iPhone" x="1194" y="3016" width="393" height="59" />
+    <instance id="79:3545" name="iPhone bezel" x="1194" y="3017" width="393" height="852" />
+  </frame>
+  <text id="79:4029" name="clickable prototype (done)" x="10161" y="-18" width="816" height="80" />
+  <frame id="79:3739" name="home" x="10109" y="347" width="393" height="852">
+    <rounded-rectangle id="79:3740" name="bubble distribution" x="0" y="0" width="393" height="540" />
+    <rounded-rectangle id="79:3741" name="bubble distribution" x="0" y="296" width="393" height="578" />
+    <text id="79:3742" name="Hi, User!" x="42" y="80" width="223" height="57" />
+    <text id="79:3743" name="Ready for an easy day?" x="42" y="137" width="183" height="39" />
+    <line id="79:3744" name="Line 68" x="48" y="555" width="0.0000036717574403155595" height="84" />
+    <line id="79:3745" name="Line 69" x="48" y="639" width="0.0000036717574403155595" height="84" />
+    <line id="79:3746" name="Line 70" x="48" y="723" width="0.0000036717574403155595" height="84" />
+    <text id="79:3747" name="Today’s Tasks" x="38" y="483" width="132" height="22" />
+    <vector id="79:3748" name="Line 34" x="47" y="177" width="183" height="0" />
+    <vector id="79:3749" name="Line 35" x="47" y="177" width="117" height="0" />
+    <text id="79:3750" name="65%" x="125" y="165" width="42" height="25" />
+    <rounded-rectangle id="79:3751" name="image 23" x="210" y="165" width="165" height="138" />
+    <frame id="79:3752" name="Group 1" x="132" y="211" width="88" height="77" />
+    <ellipse id="79:3764" name="Ellipse 90" x="315" y="89" width="48" height="48" />
+    <frame id="79:3765" name="Group 10" x="31" y="329" width="190.044921875" height="127.00001525878906" />
+    <rounded-rectangle id="79:3799" name="image 23" x="63" y="370" width="82" height="86" />
+    <rounded-rectangle id="79:3800" name="review prompt" x="231" y="329" width="132" height="127" />
+    <rounded-rectangle id="79:3801" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <ellipse id="79:3802" name="Ellipse 101" x="38" y="543" width="23" height="23" />
+    <rounded-rectangle id="79:3803" name="Rectangle 161123854" x="84" y="525" width="278" height="60" />
+    <rounded-rectangle id="79:3804" name="Rectangle 161123855" x="98" y="536" width="38" height="38" />
+    <ellipse id="79:3805" name="Ellipse 102" x="38" y="627" width="23" height="23" />
+    <rounded-rectangle id="79:3806" name="Rectangle 161123856" x="84" y="609" width="278" height="60" />
+    <rounded-rectangle id="79:3807" name="Rectangle 161123857" x="98" y="620" width="38" height="38" />
+    <ellipse id="79:3808" name="Ellipse 103" x="38" y="711" width="23" height="23" />
+    <rounded-rectangle id="79:3809" name="Rectangle 161123859" x="98" y="704" width="38" height="38" />
+    <ellipse id="79:3810" name="Ellipse 104" x="38" y="711" width="23" height="23" />
+    <rounded-rectangle id="79:3811" name="Rectangle 161123860" x="84" y="693" width="278" height="60" />
+    <rounded-rectangle id="79:3812" name="Rectangle 161123861" x="98" y="704" width="38" height="38" />
+    <text id="79:3815" name="Help Pengy decorate!" x="124" y="346" width="92" height="39" />
+    <text id="79:3816" name="Fold clothes" x="151" y="537" width="71" height="22" />
+    <text id="79:3817" name="Completion Count: 36" x="151" y="553" width="105" height="22" />
+    <text id="79:3818" name="Wash Sink" x="151" y="704" width="61" height="22" />
+    <text id="79:3819" name="Completion Count: 22" x="151" y="720" width="104" height="22" />
+    <text id="79:3820" name="Do the dishes" x="151" y="620" width="79" height="22" />
+    <text id="79:3821" name="Complete by: 1PM" x="151" y="636" width="85" height="22" />
+    <text id="79:3822" name="Make new habits starting today!" x="241" y="345" width="111" height="39" />
+    <text id="79:3826" name="Redeem furniture, clothes and more!" x="126" y="383" width="84" height="20" />
+    <frame id="79:5286" name="Group 75" x="154" y="415" width="49" height="22">
+      <rounded-rectangle id="79:3814" name="Rectangle 161123864" x="154" y="415" width="49" height="22" />
+      <text id="79:3823" name="Go" x="166" y="419" width="16" height="15" />
+      <frame id="79:3827" name="Group 58" x="189" y="423" width="3.6139369010925293" height="6.99993896484375" />
+    </frame>
+    <instance id="79:3830" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:3831" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:3832" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:3833" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <instance id="79:3834" name="qlementine-icons:check-tick-12" x="41" y="546" width="18" height="18" />
+    <ellipse id="79:3835" name="Ellipse 105" x="38" y="711" width="23" height="23" />
+    <instance id="79:3836" name="qlementine-icons:check-tick-12" x="41" y="714" width="18" height="18" />
+    <rounded-rectangle id="79:3837" name="image 32" x="297" y="384" width="58" height="58" />
+    <instance id="79:3838" name="bxs:camera-plus" x="314" y="634" width="28" height="28" />
+    <text id="79:3839" name="90pts" x="310" y="615" width="35" height="22" />
+    <instance id="79:3840" name="icon-park:clothes-cardigan" x="105" y="543" width="24" height="24" />
+    <instance id="79:3841" name="hugeicons:sink-02" x="105" y="711" width="24" height="24" />
+    <instance id="79:3842" name="vaadin:cutlery" x="105" y="627" width="24" height="24" />
+    <frame id="79:5291" name="Group 77" x="327" y="725" width="49" height="49">
+      <ellipse id="79:3813" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="79:3843" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+    <frame id="79:5287" name="Group 76" x="241" y="415" width="49" height="22">
+      <rounded-rectangle id="79:3824" name="Rectangle 161123865" x="241" y="415" width="49" height="22" />
+      <text id="79:3825" name="Add" x="247" y="419" width="24" height="15" />
+      <instance id="79:3844" name="at-icons:plus" x="275" y="421" width="10" height="10" />
+    </frame>
+    <frame id="89:1467" name="Group 90" x="117" y="-100" width="159" height="58">
+      <rounded-rectangle id="89:1468" name="Rectangle 161123937" x="117" y="-100" width="159" height="58" />
+      <rounded-rectangle id="89:1469" name="Rectangle 161123938" x="133" y="-90" width="38" height="38" />
+      <text id="89:1470" name="New Task Added!" x="181" y="-86" width="79" height="30" />
+      <instance id="89:1471" name="andrsrxn:broom" x="138" y="-85" width="27" height="27" />
+    </frame>
+  </frame>
+  <frame id="79:5335" name="home (after adding task) delay" x="10577" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:5336" name="bubble distribution" x="0" y="0" width="393" height="540" />
+    <rounded-rectangle id="79:5337" name="bubble distribution" x="0" y="296" width="393" height="578" />
+    <text id="79:5338" name="Hi, User!" x="42" y="80" width="223" height="57" />
+    <text id="79:5339" name="Ready for an easy day?" x="42" y="137" width="183" height="39" />
+    <line id="79:5340" name="Line 68" x="48" y="555" width="0.0000036717574403155595" height="84" />
+    <line id="79:5341" name="Line 69" x="48" y="639" width="0.0000036717574403155595" height="84" />
+    <line id="79:5342" name="Line 70" x="48" y="723" width="0.0000036717574403155595" height="84" />
+    <text id="79:5343" name="Today’s Tasks" x="38" y="483" width="132" height="22" />
+    <vector id="79:5344" name="Line 34" x="47" y="177" width="183" height="0" />
+    <vector id="79:5345" name="Line 35" x="47" y="177" width="117" height="0" />
+    <text id="79:5346" name="65%" x="125" y="165" width="42" height="25" />
+    <rounded-rectangle id="79:5347" name="image 23" x="210" y="165" width="165" height="138" />
+    <frame id="79:5348" name="Group 1" x="132" y="211" width="88" height="77" />
+    <ellipse id="79:5360" name="Ellipse 90" x="315" y="89" width="48" height="48" />
+    <frame id="79:5361" name="Group 10" x="31" y="329" width="190.044921875" height="127.00001525878906" />
+    <rounded-rectangle id="79:5395" name="image 23" x="63" y="370" width="82" height="86" />
+    <rounded-rectangle id="79:5396" name="review prompt" x="231" y="329" width="132" height="127" />
+    <rounded-rectangle id="79:5397" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <ellipse id="79:5398" name="Ellipse 101" x="38" y="543" width="23" height="23" />
+    <rounded-rectangle id="79:5399" name="Rectangle 161123854" x="84" y="525" width="278" height="60" />
+    <rounded-rectangle id="79:5400" name="Rectangle 161123855" x="98" y="536" width="38" height="38" />
+    <ellipse id="79:5401" name="Ellipse 102" x="38" y="627" width="23" height="23" />
+    <rounded-rectangle id="79:5402" name="Rectangle 161123856" x="84" y="609" width="278" height="60" />
+    <rounded-rectangle id="79:5403" name="Rectangle 161123857" x="98" y="620" width="38" height="38" />
+    <ellipse id="79:5404" name="Ellipse 103" x="38" y="711" width="23" height="23" />
+    <rounded-rectangle id="79:5405" name="Rectangle 161123859" x="98" y="704" width="38" height="38" />
+    <ellipse id="79:5406" name="Ellipse 104" x="38" y="711" width="23" height="23" />
+    <rounded-rectangle id="79:5407" name="Rectangle 161123860" x="84" y="693" width="278" height="60" />
+    <rounded-rectangle id="79:5408" name="Rectangle 161123861" x="98" y="704" width="38" height="38" />
+    <text id="79:5409" name="Help Pengy decorate!" x="124" y="346" width="92" height="39" />
+    <text id="79:5410" name="Fold clothes" x="151" y="537" width="71" height="22" />
+    <text id="79:5411" name="Completion Count: 36" x="151" y="553" width="105" height="22" />
+    <text id="79:5412" name="Wash Sink" x="151" y="704" width="61" height="22" />
+    <text id="79:5413" name="Completion Count: 22" x="151" y="720" width="104" height="22" />
+    <text id="79:5414" name="Do the dishes" x="151" y="620" width="79" height="22" />
+    <text id="79:5415" name="Complete by: 1PM" x="151" y="636" width="85" height="22" />
+    <text id="79:5416" name="Make new habits starting today!" x="241" y="345" width="111" height="39" />
+    <text id="79:5417" name="Redeem furniture, clothes and more!" x="126" y="383" width="84" height="20" />
+    <frame id="79:5418" name="Group 75" x="154" y="415" width="49" height="22">
+      <rounded-rectangle id="79:5419" name="Rectangle 161123864" x="154" y="415" width="49" height="22" />
+      <text id="79:5420" name="Go" x="166" y="419" width="16" height="15" />
+      <frame id="79:5421" name="Group 58" x="189" y="423" width="3.6139369010925293" height="6.99993896484375" />
+    </frame>
+    <instance id="79:5424" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:5425" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:5426" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:5427" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <instance id="79:5428" name="qlementine-icons:check-tick-12" x="41" y="546" width="18" height="18" />
+    <ellipse id="79:5429" name="Ellipse 105" x="38" y="711" width="23" height="23" />
+    <instance id="79:5430" name="qlementine-icons:check-tick-12" x="41" y="714" width="18" height="18" />
+    <rounded-rectangle id="79:5431" name="image 32" x="297" y="384" width="58" height="58" />
+    <instance id="79:5432" name="bxs:camera-plus" x="314" y="634" width="28" height="28" />
+    <text id="79:5433" name="90pts" x="310" y="615" width="35" height="22" />
+    <instance id="79:5434" name="icon-park:clothes-cardigan" x="105" y="543" width="24" height="24" />
+    <instance id="79:5435" name="hugeicons:sink-02" x="105" y="711" width="24" height="24" />
+    <instance id="79:5436" name="vaadin:cutlery" x="105" y="627" width="24" height="24" />
+    <frame id="79:5437" name="Group 77" x="327" y="725" width="49" height="49">
+      <ellipse id="79:5438" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="79:5439" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+    <frame id="79:5440" name="Group 76" x="241" y="415" width="49" height="22">
+      <rounded-rectangle id="79:5441" name="Rectangle 161123865" x="241" y="415" width="49" height="22" />
+      <text id="79:5442" name="Add" x="247" y="419" width="24" height="15" />
+      <instance id="79:5443" name="at-icons:plus" x="275" y="421" width="10" height="10" />
+    </frame>
+    <frame id="89:1466" name="Group 90" x="117" y="-100" width="159" height="58">
+      <rounded-rectangle id="79:5526" name="Rectangle 161123937" x="117" y="-100" width="159" height="58" />
+      <rounded-rectangle id="89:1444" name="Rectangle 161123938" x="133" y="-90" width="38" height="38" />
+      <text id="89:1452" name="New Task Added!" x="181" y="-86" width="79" height="30" />
+      <symbol id="89:1459" name="andrsrxn:broom" x="138" y="-85" width="27" height="27" />
+    </frame>
+  </frame>
+  <frame id="89:1477" name="home (after adding task) dropdown" x="11010" y="1555" width="393" height="852">
+    <rounded-rectangle id="89:1478" name="bubble distribution" x="0" y="0" width="393" height="540" />
+    <rounded-rectangle id="89:1479" name="bubble distribution" x="0" y="296" width="393" height="578" />
+    <text id="89:1480" name="Hi, User!" x="42" y="80" width="223" height="57" />
+    <text id="89:1481" name="Ready for an easy day?" x="42" y="137" width="183" height="39" />
+    <line id="89:1482" name="Line 68" x="48" y="555" width="0.0000036717574403155595" height="84" />
+    <line id="89:1483" name="Line 69" x="48" y="639" width="0.0000036717574403155595" height="84" />
+    <line id="89:1484" name="Line 70" x="48" y="723" width="0.0000036717574403155595" height="84" />
+    <text id="89:1485" name="Today’s Tasks" x="38" y="483" width="132" height="22" />
+    <vector id="89:1486" name="Line 34" x="47" y="177" width="183" height="0" />
+    <vector id="89:1487" name="Line 35" x="47" y="177" width="117" height="0" />
+    <text id="89:1488" name="65%" x="125" y="165" width="42" height="25" />
+    <rounded-rectangle id="89:1489" name="image 23" x="210" y="165" width="165" height="138" />
+    <frame id="89:1490" name="Group 1" x="132" y="211" width="88" height="77" />
+    <ellipse id="89:1502" name="Ellipse 90" x="315" y="89" width="48" height="48" />
+    <frame id="89:1503" name="Group 10" x="31" y="329" width="190.044921875" height="127.00001525878906" />
+    <rounded-rectangle id="89:1537" name="image 23" x="63" y="370" width="82" height="86" />
+    <rounded-rectangle id="89:1538" name="review prompt" x="231" y="329" width="132" height="127" />
+    <rounded-rectangle id="89:1539" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <ellipse id="89:1540" name="Ellipse 101" x="38" y="543" width="23" height="23" />
+    <rounded-rectangle id="89:1541" name="Rectangle 161123854" x="84" y="525" width="278" height="60" />
+    <rounded-rectangle id="89:1542" name="Rectangle 161123855" x="98" y="536" width="38" height="38" />
+    <ellipse id="89:1543" name="Ellipse 102" x="38" y="627" width="23" height="23" />
+    <rounded-rectangle id="89:1544" name="Rectangle 161123856" x="84" y="609" width="278" height="60" />
+    <rounded-rectangle id="89:1545" name="Rectangle 161123857" x="98" y="620" width="38" height="38" />
+    <ellipse id="89:1546" name="Ellipse 103" x="38" y="711" width="23" height="23" />
+    <rounded-rectangle id="89:1547" name="Rectangle 161123859" x="98" y="704" width="38" height="38" />
+    <ellipse id="89:1548" name="Ellipse 104" x="38" y="711" width="23" height="23" />
+    <rounded-rectangle id="89:1549" name="Rectangle 161123860" x="84" y="693" width="278" height="60" />
+    <rounded-rectangle id="89:1550" name="Rectangle 161123861" x="98" y="704" width="38" height="38" />
+    <text id="89:1551" name="Help Pengy decorate!" x="124" y="346" width="92" height="39" />
+    <text id="89:1552" name="Fold clothes" x="151" y="537" width="71" height="22" />
+    <text id="89:1553" name="Completion Count: 36" x="151" y="553" width="105" height="22" />
+    <text id="89:1554" name="Wash Sink" x="151" y="704" width="61" height="22" />
+    <text id="89:1555" name="Completion Count: 22" x="151" y="720" width="104" height="22" />
+    <text id="89:1556" name="Do the dishes" x="151" y="620" width="79" height="22" />
+    <text id="89:1557" name="Complete by: 1PM" x="151" y="636" width="85" height="22" />
+    <text id="89:1558" name="Make new habits starting today!" x="241" y="345" width="111" height="39" />
+    <text id="89:1559" name="Redeem furniture, clothes and more!" x="126" y="383" width="84" height="20" />
+    <frame id="89:1560" name="Group 75" x="154" y="415" width="49" height="22">
+      <rounded-rectangle id="89:1561" name="Rectangle 161123864" x="154" y="415" width="49" height="22" />
+      <text id="89:1562" name="Go" x="166" y="419" width="16" height="15" />
+      <frame id="89:1563" name="Group 58" x="189" y="423" width="3.6139369010925293" height="6.99993896484375" />
+    </frame>
+    <instance id="89:1566" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="89:1567" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="89:1568" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="89:1569" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <instance id="89:1570" name="qlementine-icons:check-tick-12" x="41" y="546" width="18" height="18" />
+    <ellipse id="89:1571" name="Ellipse 105" x="38" y="711" width="23" height="23" />
+    <instance id="89:1572" name="qlementine-icons:check-tick-12" x="41" y="714" width="18" height="18" />
+    <rounded-rectangle id="89:1573" name="image 32" x="297" y="384" width="58" height="58" />
+    <instance id="89:1574" name="bxs:camera-plus" x="314" y="634" width="28" height="28" />
+    <text id="89:1575" name="90pts" x="310" y="615" width="35" height="22" />
+    <instance id="89:1576" name="icon-park:clothes-cardigan" x="105" y="543" width="24" height="24" />
+    <instance id="89:1577" name="hugeicons:sink-02" x="105" y="711" width="24" height="24" />
+    <instance id="89:1578" name="vaadin:cutlery" x="105" y="627" width="24" height="24" />
+    <frame id="89:1579" name="Group 77" x="327" y="725" width="49" height="49">
+      <ellipse id="89:1580" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="89:1581" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+    <frame id="89:1582" name="Group 76" x="241" y="415" width="49" height="22">
+      <rounded-rectangle id="89:1583" name="Rectangle 161123865" x="241" y="415" width="49" height="22" />
+      <text id="89:1584" name="Add" x="247" y="419" width="24" height="15" />
+      <instance id="89:1585" name="at-icons:plus" x="275" y="421" width="10" height="10" />
+    </frame>
+    <frame id="89:1586" name="Group 90" x="117" y="83" width="159" height="58">
+      <rounded-rectangle id="89:1587" name="Rectangle 161123937" x="117" y="83" width="159" height="58" />
+      <rounded-rectangle id="89:1588" name="Rectangle 161123938" x="133" y="93" width="38" height="38" />
+      <text id="89:1589" name="New Task Added!" x="181" y="97" width="79" height="30" />
+      <instance id="89:1590" name="andrsrxn:broom" x="138" y="98" width="27" height="27" />
+    </frame>
+  </frame>
+  <frame id="79:3847" name="today" x="10683" y="347" width="393" height="852">
+    <vector id="79:3848" name="Line 72" x="272.80316162109375" y="262.995361328125" width="395.05728824295693" height="555.1654098506106" />
+    <rounded-rectangle id="79:3849" name="Rectangle 161123870" x="32" y="782" width="85" height="85" />
+    <text id="79:3850" name="Today’s Tasks" x="43" y="207" width="132" height="22" />
+    <text id="79:3851" name="November" x="43" y="80" width="101" height="22" />
+    <text id="79:3852" name="Mon" x="44" y="113" width="24" height="22" />
+    <text id="79:3853" name="Tues" x="90" y="113" width="26" height="22" />
+    <text id="79:3854" name="Wed" x="138" y="113" width="24" height="22" />
+    <text id="79:3855" name="Thurs" x="182" y="113" width="31" height="22" />
+    <rounded-rectangle id="79:3856" name="Rectangle 161123869" x="268" y="652" width="85" height="85" />
+    <text id="79:3857" name="Fri" x="236" y="113" width="14" height="22" />
+    <text id="79:3858" name="Sat" x="282" y="113" width="18" height="22" />
+    <text id="79:3859" name="Sun" x="328" y="113" width="21" height="22" />
+    <rounded-rectangle id="79:3860" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <instance id="79:3862" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:3863" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:3864" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:3865" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <frame id="79:5299" name="Group 78" x="327" y="725" width="49" height="49">
+      <ellipse id="79:3861" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="79:3866" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+    <instance id="79:3867" name="akar-icons:plus" x="333" y="206" width="24" height="24" />
+    <frame id="79:3868" name="Group 12" x="36" y="135" width="321" height="39">
+      <ellipse id="79:3869" name="Ellipse 114" x="177" y="135" width="39" height="39" />
+      <ellipse id="79:3870" name="Ellipse 115" x="224" y="135" width="39" height="39" />
+      <ellipse id="79:3871" name="Ellipse 116" x="271" y="135" width="39" height="39" />
+      <ellipse id="79:3872" name="Ellipse 117" x="318" y="135" width="39" height="39" />
+      <ellipse id="79:3873" name="Ellipse 118" x="36" y="135" width="39" height="39" />
+      <ellipse id="79:3874" name="Ellipse 119" x="83" y="135" width="39" height="39" />
+      <ellipse id="79:3875" name="Ellipse 120" x="130" y="135" width="39" height="39" />
+    </frame>
+    <text id="79:3876" name="9" x="50" y="144" width="11" height="22" />
+    <text id="79:3877" name="10" x="95" y="144" width="16" height="22" />
+    <text id="79:3878" name="11" x="144" y="144" width="11" height="22" />
+    <text id="79:3879" name="12" x="189" y="144" width="15" height="22" />
+    <text id="79:3880" name="13" x="236" y="144" width="15" height="22" />
+    <text id="79:3881" name="14" x="283" y="144" width="16" height="22" />
+    <text id="79:3882" name="15" x="330" y="144" width="15" height="22" />
+    <instance id="79:3883" name="andrsrxn:calendar-days" x="333" y="79" width="24" height="24" />
+    <rounded-rectangle id="79:3884" name="Rectangle 161123866" x="31" y="262" width="85" height="85" />
+    <rounded-rectangle id="79:3885" name="Rectangle 161123868" x="296" y="392" width="85" height="85" />
+    <rounded-rectangle id="79:3886" name="Rectangle 161123867" x="59" y="522" width="85" height="85" />
+    <text id="79:3887" name="Fold clothes" x="17" y="370" width="94" height="22" />
+    <text id="79:3888" name="10:00AM" x="28" y="351" width="83" height="24" />
+    <text id="79:3889" name="Wash Sink" x="160" y="570" width="81" height="22" />
+    <text id="79:3890" name="4:00PM" x="160" y="551" width="75" height="24" />
+    <text id="79:3891" name="Do the dishes" x="172" y="435" width="105" height="22" />
+    <text id="79:3892" name="1:00PM" x="207" y="414" width="70" height="24" />
+    <text id="79:3893" name="Tidy desk" x="187" y="703" width="74" height="22" />
+    <text id="79:3894" name="10:00PM" x="178" y="683" width="83" height="24" />
+    <rounded-rectangle id="79:3895" name="Rectangle 161123866" x="44" y="275" width="60" height="60" />
+    <rounded-rectangle id="79:3896" name="Rectangle 161123871" x="72" y="535" width="60" height="60" />
+    <instance id="79:3897" name="vaadin:cutlery" x="316" y="412" width="46" height="46" />
+    <instance id="79:3898" name="fa-solid:exclamation" x="301" y="440" width="15" height="40" />
+    <instance id="79:3899" name="fa-solid:exclamation" x="290" y="446" width="11" height="29" />
+    <instance id="79:3900" name="boxicons:desk-filled" x="287" y="671" width="47" height="47" />
+    <instance id="79:3901" name="bxs:camera-plus" x="331" y="647" width="28" height="28" />
+    <instance id="79:3902" name="bxs:camera-plus" x="357" y="386" width="28" height="28" />
+  </frame>
+  <frame id="79:3905" name="insight 1" x="11408" y="347" width="393" height="852">
+    <rounded-rectangle id="79:3906" name="Rectangle 161123873" x="152" y="150" width="89" height="271" />
+    <rounded-rectangle id="79:3907" name="Rectangle 161123874" x="258" y="265" width="89" height="221" />
+    <rounded-rectangle id="79:3908" name="Rectangle 161123875" x="46" y="223" width="89" height="216" />
+    <rounded-rectangle id="79:3909" name="Rectangle 161123872" x="0" y="386" width="393" height="466" />
+    <rounded-rectangle id="79:3910" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <instance id="79:3911" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:3912" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:3913" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:3914" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <text id="79:3915" name="Your Insights" x="134" y="415" width="126" height="22" />
+    <text id="79:3916" name="November Statistics" x="246" y="62" width="122" height="44" />
+    <text id="79:3917" name="All Time" x="166" y="440" width="61" height="22" />
+    <instance id="79:3918" name="bxs:right-arrow" x="238" y="443" width="15" height="15" />
+    <instance id="79:3919" name="bxs:left-arrow" x="140" y="443" width="15" height="15" />
+    <text id="79:3920" name="Global" x="315" y="106" width="37" height="22" />
+    <instance id="79:3921" name="bxs:right-arrow" x="356" y="111" width="12" height="12" />
+    <instance id="79:3922" name="bxs:left-arrow" x="299" y="111" width="12" height="12" />
+    <ellipse id="79:3923" name="Ellipse 90" x="271" y="223" width="63" height="63" />
+    <ellipse id="79:3924" name="Ellipse 92" x="165" y="105" width="63" height="63" />
+    <ellipse id="79:3925" name="Ellipse 93" x="59" y="180" width="63" height="63" />
+    <text id="79:3926" name="You" x="292" y="205" width="22" height="14" />
+    <text id="79:3927" name="Different Person" x="147" y="88" width="99" height="14" />
+    <text id="79:3928" name="549" x="182" y="180" width="31" height="19" />
+    <text id="79:3929" name="267" x="77" y="255" width="28" height="19" />
+    <text id="79:3930" name="50" x="292" y="297" width="21" height="19" />
+    <text id="79:3931" name="Hamster" x="41" y="161" width="99" height="14" />
+    <rounded-rectangle id="79:3932" name="Rectangle 161123876" x="80" y="327" width="233" height="45" />
+    <instance id="79:3933" name="bxs:camera-plus" x="95" y="334" width="32" height="32" />
+    <text id="79:3934" name="days completion streak!" x="170" y="338" width="128" height="13" />
+    <text id="79:3935" name="You beat 23% of users!" x="171" y="351" width="100" height="11" />
+    <text id="79:3936" name="x50" x="128" y="338" width="37" height="22" />
+    <instance id="79:3937" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    <frame id="79:3938" name="Frame 67" x="19" y="468" width="1151" height="315">
+      <instance id="79:3939" name="Group 64" x="0" y="0" width="357" height="315" />
+      <instance id="79:3940" name="Group 65" x="397" y="0" width="357" height="315" />
+      <instance id="79:3941" name="Group 66" x="794" y="0" width="357" height="315" />
+    </frame>
+    <frame id="79:5326" name="Group 79" x="327" y="725" width="49" height="49">
+      <ellipse id="79:3942" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="79:3943" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+  </frame>
+  <frame id="79:3946" name="insight 2" x="11889" y="347" width="393" height="852">
+    <rounded-rectangle id="79:3947" name="Rectangle 161123873" x="152" y="150" width="89" height="271" />
+    <rounded-rectangle id="79:3948" name="Rectangle 161123874" x="258" y="265" width="89" height="221" />
+    <rounded-rectangle id="79:3949" name="Rectangle 161123875" x="46" y="223" width="89" height="216" />
+    <rounded-rectangle id="79:3950" name="Rectangle 161123872" x="0" y="386" width="393" height="466" />
+    <rounded-rectangle id="79:3951" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <instance id="79:3952" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:3953" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:3954" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:3955" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <text id="79:3956" name="Your Insights" x="134" y="415" width="126" height="22" />
+    <text id="79:3957" name="November Statistics" x="246" y="62" width="122" height="44" />
+    <text id="79:3958" name="All Time" x="166" y="440" width="61" height="22" />
+    <instance id="79:3959" name="bxs:right-arrow" x="238" y="443" width="15" height="15" />
+    <instance id="79:3960" name="bxs:left-arrow" x="140" y="443" width="15" height="15" />
+    <text id="79:3961" name="Global" x="315" y="106" width="37" height="22" />
+    <instance id="79:3962" name="bxs:right-arrow" x="356" y="111" width="12" height="12" />
+    <instance id="79:3963" name="bxs:left-arrow" x="299" y="111" width="12" height="12" />
+    <ellipse id="79:3964" name="Ellipse 90" x="271" y="223" width="63" height="63" />
+    <ellipse id="79:3965" name="Ellipse 92" x="165" y="105" width="63" height="63" />
+    <ellipse id="79:3966" name="Ellipse 93" x="59" y="180" width="63" height="63" />
+    <text id="79:3967" name="You" x="292" y="205" width="22" height="14" />
+    <text id="79:3968" name="Different Person" x="147" y="88" width="99" height="14" />
+    <text id="79:3969" name="549" x="182" y="180" width="31" height="19" />
+    <text id="79:3970" name="267" x="77" y="255" width="28" height="19" />
+    <text id="79:3971" name="50" x="292" y="297" width="21" height="19" />
+    <text id="79:3972" name="Hamster" x="41" y="161" width="99" height="14" />
+    <rounded-rectangle id="79:3973" name="Rectangle 161123876" x="80" y="327" width="233" height="45" />
+    <instance id="79:3974" name="bxs:camera-plus" x="95" y="334" width="32" height="32" />
+    <text id="79:3975" name="days completion streak!" x="170" y="338" width="128" height="13" />
+    <text id="79:3976" name="You beat 23% of users!" x="171" y="351" width="100" height="11" />
+    <text id="79:3977" name="x50" x="128" y="338" width="37" height="22" />
+    <instance id="79:3978" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    <frame id="79:3979" name="Frame 67" x="-379" y="468" width="1151" height="315">
+      <instance id="79:3980" name="Group 64" x="0" y="0" width="357" height="315" />
+      <instance id="79:3981" name="Group 65" x="397" y="0" width="357" height="315" />
+      <instance id="79:3982" name="Group 66" x="794" y="0" width="357" height="315" />
+    </frame>
+    <frame id="79:5327" name="Group 80" x="327" y="725" width="49" height="49">
+      <ellipse id="79:3983" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="79:3984" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+  </frame>
+  <frame id="79:3987" name="insight 3" x="12370" y="347" width="393" height="852">
+    <rounded-rectangle id="79:3988" name="Rectangle 161123873" x="152" y="150" width="89" height="271" />
+    <rounded-rectangle id="79:3989" name="Rectangle 161123874" x="258" y="265" width="89" height="221" />
+    <rounded-rectangle id="79:3990" name="Rectangle 161123875" x="46" y="223" width="89" height="216" />
+    <rounded-rectangle id="79:3991" name="Rectangle 161123872" x="0" y="386" width="393" height="466" />
+    <rounded-rectangle id="79:3992" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <instance id="79:3993" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:3994" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:3995" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:3996" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <text id="79:3997" name="Your Insights" x="134" y="415" width="126" height="22" />
+    <text id="79:3998" name="November Statistics" x="246" y="62" width="122" height="44" />
+    <text id="79:3999" name="All Time" x="166" y="440" width="61" height="22" />
+    <instance id="79:4000" name="bxs:right-arrow" x="238" y="443" width="15" height="15" />
+    <instance id="79:4001" name="bxs:left-arrow" x="140" y="443" width="15" height="15" />
+    <text id="79:4002" name="Global" x="315" y="106" width="37" height="22" />
+    <instance id="79:4003" name="bxs:right-arrow" x="356" y="111" width="12" height="12" />
+    <instance id="79:4004" name="bxs:left-arrow" x="299" y="111" width="12" height="12" />
+    <ellipse id="79:4005" name="Ellipse 90" x="271" y="223" width="63" height="63" />
+    <ellipse id="79:4006" name="Ellipse 92" x="165" y="105" width="63" height="63" />
+    <ellipse id="79:4007" name="Ellipse 93" x="59" y="180" width="63" height="63" />
+    <text id="79:4008" name="You" x="292" y="205" width="22" height="14" />
+    <text id="79:4009" name="Different Person" x="147" y="88" width="99" height="14" />
+    <text id="79:4010" name="549" x="182" y="180" width="31" height="19" />
+    <text id="79:4011" name="267" x="77" y="255" width="28" height="19" />
+    <text id="79:4012" name="50" x="292" y="297" width="21" height="19" />
+    <text id="79:4013" name="Hamster" x="41" y="161" width="99" height="14" />
+    <rounded-rectangle id="79:4014" name="Rectangle 161123876" x="80" y="327" width="233" height="45" />
+    <instance id="79:4015" name="bxs:camera-plus" x="95" y="334" width="32" height="32" />
+    <text id="79:4016" name="days completion streak!" x="170" y="338" width="128" height="13" />
+    <text id="79:4017" name="You beat 23% of users!" x="171" y="351" width="100" height="11" />
+    <text id="79:4018" name="x50" x="128" y="338" width="37" height="22" />
+    <instance id="79:4019" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    <frame id="79:4020" name="Frame 67" x="-775" y="468" width="1151" height="315">
+      <instance id="79:4021" name="Group 64" x="0" y="0" width="357" height="315" />
+      <instance id="79:4022" name="Group 65" x="397" y="0" width="357" height="315" />
+      <instance id="79:4023" name="Group 66" x="794" y="0" width="357" height="315" />
+    </frame>
+    <frame id="79:5328" name="Group 81" x="327" y="725" width="49" height="49">
+      <ellipse id="79:4024" name="Ellipse 91" x="327" y="725" width="49" height="49" />
+      <instance id="79:4025" name="akar-icons:plus" x="340" y="738" width="24" height="24" />
+    </frame>
+  </frame>
+  <frame id="79:4038" name="profile" x="13126" y="347" width="393" height="852">
+    <rounded-rectangle id="79:4039" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <instance id="79:4040" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:4041" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:4042" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:4043" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <text id="79:4044" name="Username" x="116" y="72" width="162" height="38" />
+    <text id="79:4045" name="useremail123@gmail.com" x="111" y="110" width="171" height="17" />
+    <rounded-rectangle id="79:4046" name="Rectangle 161123877" x="25" y="160" width="344" height="93" />
+    <rounded-rectangle id="79:4047" name="Rectangle 161123878" x="25" y="290" width="344" height="51" />
+    <rounded-rectangle id="79:4048" name="image 22" x="35" y="175" width="61" height="62" />
+    <text id="79:4049" name="4/6 of today’s tasks completed!" x="108" y="183" width="172" height="32" />
+    <text id="79:4050" name="Up to 140 points to be earned!" x="108" y="215" width="144" height="22" />
+    <text id="79:4051" name="Go" x="318" y="213" width="16" height="22" />
+    <instance id="79:4052" name="bxs:camera-plus" x="307" y="178" width="45" height="45" />
+    <frame id="79:4053" name="Group 58" x="339" y="221" width="3.6138968467712402" height="6.9998779296875" />
+    <ellipse id="79:4056" name="Ellipse 131" x="47" y="299" width="32" height="32" />
+    <text id="79:4057" name="Registered Tasks" x="105" y="308" width="99" height="14" />
+    <text id="79:4058" name="8" x="339" y="308" width="8" height="14" />
+    <instance id="79:4059" name="akar-icons:clipboard" x="53" y="305" width="20" height="20" />
+    <rounded-rectangle id="79:4060" name="Rectangle 161123880" x="25" y="341" width="344" height="51" />
+    <ellipse id="79:4061" name="Ellipse 132" x="47" y="350" width="32" height="32" />
+    <text id="79:4062" name="Total Points Unused" x="105" y="359" width="115" height="14" />
+    <text id="79:4063" name="240" x="324" y="359" width="23" height="14" />
+    <instance id="79:4064" name="iconoven:rock-sharp" x="52" y="355" width="21" height="21" />
+    <line id="79:4065" name="Line 76" x="47" y="341" width="300" height="0.000026226835075249255" />
+    <rounded-rectangle id="79:4066" name="Rectangle 161123881" x="25" y="392" width="344" height="51" />
+    <ellipse id="79:4067" name="Ellipse 133" x="47" y="401" width="32" height="32" />
+    <text id="79:4068" name="Member Since" x="105" y="410" width="84" height="14" />
+    <text id="79:4069" name="October 2026" x="267" y="410" width="80" height="14" />
+    <line id="79:4070" name="Line 77" x="47" y="392" width="300" height="0.000026226835075249255" />
+    <instance id="79:4071" name="akar-icons:calendar" x="54" y="408" width="18" height="18" />
+    <rounded-rectangle id="79:4072" name="Rectangle 161123882" x="25" y="467" width="344" height="51" />
+    <frame id="79:4073" name="Group 59" x="342" y="487" width="5.162799835205078" height="10.00006103515625" />
+    <ellipse id="79:4076" name="Ellipse 134" x="47" y="476" width="32" height="32" />
+    <text id="79:4077" name="Account" x="105" y="485" width="49" height="14" />
+    <rounded-rectangle id="79:4078" name="Rectangle 161123883" x="25" y="518" width="344" height="51" />
+    <ellipse id="79:4079" name="Ellipse 135" x="47" y="527" width="32" height="32" />
+    <text id="79:4080" name="Pengy’s Nest" x="105" y="536" width="75" height="14" />
+    <line id="79:4081" name="Line 78" x="47" y="518" width="300" height="0.000026226835075249255" />
+    <rounded-rectangle id="79:4082" name="Rectangle 161123885" x="25" y="569" width="344" height="51" />
+    <ellipse id="79:4083" name="Ellipse 137" x="47" y="578" width="32" height="32" />
+    <text id="79:4084" name="Reminders &amp; Notifications" x="105" y="587" width="153" height="14" />
+    <line id="79:4085" name="Line 80" x="47" y="569" width="300" height="0.000026226835075249255" />
+    <frame id="79:4086" name="Group 60" x="342" y="538" width="5.162799835205078" height="10.00006103515625" />
+    <frame id="79:4089" name="Group 61" x="342" y="589" width="5.162799835205078" height="10.00006103515625" />
+    <rounded-rectangle id="79:4092" name="Rectangle 161123886" x="25" y="620" width="344" height="51" />
+    <ellipse id="79:4093" name="Ellipse 138" x="47" y="629" width="32" height="32" />
+    <text id="79:4094" name="Data &amp; Privacy" x="105" y="638" width="85" height="14" />
+    <line id="79:4095" name="Line 81" x="47" y="620" width="300" height="0.000026226835075249255" />
+    <frame id="79:4096" name="Group 62" x="342" y="640" width="5.162799835205078" height="10.00006103515625" />
+    <rounded-rectangle id="79:4099" name="Rectangle 161123887" x="25" y="671" width="344" height="51" />
+    <ellipse id="79:4100" name="Ellipse 139" x="47" y="680" width="32" height="32" />
+    <text id="79:4101" name="Help &amp; Support" x="105" y="689" width="89" height="14" />
+    <line id="79:4102" name="Line 82" x="47" y="671" width="300" height="0.000026226835075249255" />
+    <frame id="79:4103" name="Group 63" x="342" y="691" width="5.162799835205078" height="10.00006103515625" />
+    <rounded-rectangle id="79:4106" name="Rectangle 161123884" x="25" y="722" width="344" height="51" />
+    <ellipse id="79:4107" name="Ellipse 136" x="47" y="731" width="32" height="32" />
+    <text id="79:4108" name="About Wont" x="105" y="740" width="69" height="14" />
+    <line id="79:4109" name="Line 79" x="47" y="722" width="300" height="0.000026226835188936093" />
+    <frame id="79:4110" name="Group 64" x="342" y="742" width="5.162799835205078" height="10.00006103515625" />
+    <instance id="79:4113" name="iconamoon:profile" x="53" y="482" width="20" height="20" />
+    <instance id="79:4114" name="andrsrxn:igloo" x="52" y="532" width="22" height="22" />
+    <instance id="79:4115" name="akar-icons:bell" x="52" y="583" width="22" height="22" />
+    <instance id="79:4116" name="ant-design:lock-outlined" x="52" y="634" width="22" height="22" />
+    <instance id="79:4117" name="doodle-icons:circle-question-mark" x="51" y="684" width="24" height="24" />
+    <instance id="79:4118" name="akar-icons:heart" x="53" y="737" width="20" height="20" />
+    <instance id="79:4119" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+  </frame>
+  <frame id="79:4122" name="add new task" x="10109" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:4123" name="Rectangle 161123888" x="0" y="339" width="393" height="450" />
+    <rounded-rectangle id="79:4124" name="Rectangle 161123901" x="0" y="264" width="393" height="75" />
+    <rounded-rectangle id="79:4125" name="Rectangle 161123889" x="145" y="130" width="207" height="37" />
+    <rounded-rectangle id="79:4126" name="Rectangle 161123890" x="145" y="167" width="207" height="61" />
+    <rounded-rectangle id="79:4127" name="Rectangle 161123891" x="106" y="380" width="55" height="32" />
+    <rounded-rectangle id="79:4128" name="Rectangle 161123893" x="106" y="475" width="246" height="32" />
+    <rounded-rectangle id="79:4129" name="Rectangle 161123894" x="106" y="516" width="246" height="32" />
+    <rounded-rectangle id="79:4130" name="Rectangle 161123895" x="106" y="557" width="246" height="32" />
+    <rounded-rectangle id="79:4131" name="Rectangle 161123892" x="247" y="380" width="65" height="32" />
+    <instance id="79:4132" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    <text id="79:4133" name="Add New Task" x="129" y="66" width="136" height="24" />
+    <text id="79:4134" name="Details" x="30" y="289" width="67" height="24" />
+    <text id="79:4135" name="Repeat" x="30" y="442" width="55" height="19" />
+    <text id="79:4136" name="Set Time" x="30" y="347" width="67" height="19" />
+    <rounded-rectangle id="79:4137" name="Rectangle 161123888" x="30" y="130" width="98" height="98" />
+    <text id="79:4138" name="Enter Name" x="157" y="140" width="91" height="16" />
+    <text id="79:4139" name="Enter Description (Mop the areas around the kitchen, pick up dropped items, etc)" x="157" y="176" width="169" height="42" />
+    <instance id="79:4140" name="bi:pencil-square" x="55" y="155" width="53" height="53" />
+    <instance id="79:4141" name="bi:pencil-square" x="326" y="141" width="14" height="14" />
+    <instance id="79:4142" name="bi:pencil-square" x="326" y="524" width="16" height="16" />
+    <instance id="79:4143" name="bi:pencil-square" x="326" y="565" width="16" height="16" />
+    <instance id="79:4144" name="bi:pencil-square" x="325" y="190" width="14" height="14" />
+    <ellipse id="79:4145" name="Ellipse 140" x="30" y="376" width="41" height="41" />
+    <instance id="79:4146" name="akar-icons:clock" x="38" y="383" width="26" height="26" />
+    <ellipse id="79:4147" name="Ellipse 141" x="30" y="471" width="41" height="41" />
+    <text id="79:4148" name="8:00" x="116" y="387" width="36" height="19" />
+    <text id="79:4149" name="Daily" x="145" y="484" width="29" height="14" />
+    <text id="79:4150" name="Weekly (Monday)" x="145" y="525" width="100" height="14" />
+    <text id="79:4151" name="Specific Date" x="145" y="566" width="77" height="14" />
+    <text id="79:4152" name="20:00" x="257" y="387" width="46" height="19" />
+    <instance id="79:4153" name="akar-icons:arrow-right" x="197" y="389" width="15" height="15" />
+    <instance id="79:4154" name="akar-icons:arrow-repeat" x="41" y="481" width="20" height="20" />
+    <line id="79:4155" name="Line 83" x="157" y="167" width="183" height="0.00001599836946297728" />
+    <ellipse id="79:4156" name="Ellipse 131" x="114" y="481" width="20" height="20" />
+    <instance id="79:4157" name="qlementine-icons:check-tick-12" x="117" y="484" width="15" height="15" />
+    <ellipse id="79:4158" name="Ellipse 131" x="114" y="522" width="20" height="20" />
+    <ellipse id="79:4159" name="Ellipse 142" x="114" y="563" width="20" height="20" />
+    <rounded-rectangle id="79:4160" name="Rectangle 161123896" x="106" y="646" width="246" height="32" />
+    <rounded-rectangle id="79:4161" name="Rectangle 161123897" x="106" y="687" width="246" height="32" />
+    <rounded-rectangle id="79:4162" name="Rectangle 161123898" x="106" y="728" width="246" height="32" />
+    <text id="79:4163" name="Difficulty" x="30" y="613" width="72" height="19" />
+    <ellipse id="79:4164" name="Ellipse 143" x="30" y="642" width="41" height="41" />
+    <text id="79:4165" name="Easy" x="145" y="655" width="28" height="14" />
+    <text id="79:4166" name="Medium" x="145" y="696" width="48" height="14" />
+    <text id="79:4167" name="50 pts" x="303" y="696" width="37" height="14" />
+    <text id="79:4168" name="100 pts" x="298" y="737" width="42" height="14" />
+    <text id="79:4169" name="Hard" x="145" y="737" width="29" height="14" />
+    <instance id="79:4170" name="akar-icons:arrow-repeat" x="41" y="652" width="20" height="20" />
+    <ellipse id="79:4171" name="Ellipse 144" x="114" y="652" width="20" height="20" />
+    <instance id="79:4172" name="qlementine-icons:check-tick-12" x="117" y="655" width="15" height="15" />
+    <ellipse id="79:4173" name="Ellipse 145" x="114" y="693" width="20" height="20" />
+    <ellipse id="79:4174" name="Ellipse 146" x="114" y="734" width="20" height="20" />
+    <rounded-rectangle id="79:4175" name="Rectangle 161123899" x="106" y="769" width="246" height="32" />
+    <instance id="79:4176" name="bi:pencil-square" x="326" y="777" width="16" height="16" />
+    <text id="79:4177" name="Set Custom" x="145" y="778" width="68" height="14" />
+    <ellipse id="79:4178" name="Ellipse 147" x="114" y="775" width="20" height="20" />
+    <rounded-rectangle id="79:4179" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <instance id="79:4180" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:4181" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:4182" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:4183" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <text id="79:4184" name="25 pts" x="304" y="655" width="36" height="14" />
+    <rounded-rectangle id="79:4185" name="image 23" x="18" y="208" width="58" height="60" />
+    <frame id="89:1443" name="Group 89" x="284" y="285" width="85" height="32">
+      <rounded-rectangle id="79:4186" name="Rectangle 161123900" x="284" y="285" width="85" height="32" />
+      <text id="79:4187" name="Done" x="296" y="292" width="40" height="19" />
+      <instance id="79:4188" name="charm:circle-tick" x="341" y="293" width="17" height="17" />
+    </frame>
+  </frame>
+  <frame id="79:4193" name="camera" x="11552" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:4194" name="image 33" x="0" y="0" width="394" height="852" />
+    <rounded-rectangle id="79:4195" name="image 34" x="-78" y="118" width="529" height="529" />
+    <ellipse id="79:4196" name="Ellipse 148" x="166" y="703" width="61" height="61" />
+  </frame>
+  <frame id="79:4198" name="submit" x="12027" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:4199" name="image 33" x="0" y="0" width="394" height="852" />
+    <rounded-rectangle id="79:4200" name="image 34" x="-78" y="118" width="529" height="529" />
+    <rounded-rectangle id="79:4201" name="Rectangle 161123902" x="34" y="186" width="326" height="372" />
+    <rounded-rectangle id="79:4202" name="image 35" x="117" y="222" width="160" height="160" />
+    <text id="79:4203" name="Snap! Photo Taken!" x="105" y="412" width="184" height="24" />
+    <text id="79:4204" name="Submit this photo for review?" x="83" y="440" width="227" height="19" />
+    <rounded-rectangle id="79:4205" name="image 23" x="69" y="327" width="71" height="76" />
+    <frame id="79:5479" name="Group 83" x="213" y="479" width="103.59375" height="39">
+      <rounded-rectangle id="79:4206" name="Rectangle 161123902" x="213" y="479" width="103.59375" height="39" />
+      <text id="79:4207" name="Done" x="227" y="487" width="49" height="23" />
+      <instance id="79:4208" name="charm:circle-tick" x="281.84375" y="488.21875" width="20.71875" height="20.71875" />
+    </frame>
+    <frame id="79:5478" name="Group 82" x="77" y="479" width="111" height="39">
+      <rounded-rectangle id="79:4209" name="Rectangle 161123903" x="77" y="479" width="111" height="39" />
+      <text id="79:4210" name="Retake" x="87" y="487" width="66" height="23" />
+      <instance id="79:4211" name="akar-icons:arrow-repeat" x="159" y="488" width="20" height="20" />
+    </frame>
+  </frame>
+  <frame id="79:5481" name="submit confirm" x="12460" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:5482" name="image 33" x="0" y="0" width="394" height="852" />
+    <rounded-rectangle id="79:5483" name="image 34" x="-78" y="118" width="529" height="529" />
+    <rounded-rectangle id="79:5484" name="Rectangle 161123902" x="34" y="186" width="326" height="372" />
+    <rounded-rectangle id="79:5485" name="image 35" x="117" y="222" width="160" height="160" />
+    <text id="79:5486" name="Snap! Photo Taken!" x="105" y="412" width="184" height="24" />
+    <text id="79:5487" name="Submit this photo for review?" x="83" y="440" width="227" height="19" />
+    <rounded-rectangle id="79:5488" name="image 23" x="69" y="327" width="71" height="76" />
+    <frame id="79:5489" name="Group 83" x="206" y="478" width="109" height="41.03529357910156">
+      <rounded-rectangle id="79:5490" name="Rectangle 161123902" x="206" y="478" width="109" height="41.03529357910156" />
+      <text id="79:5491" name="Done" x="220.73061847686768" y="486.41748046875" width="52" height="25" />
+      <instance id="79:5492" name="charm:circle-tick" x="278.4365005493164" y="487.69983291625977" width="21.799999237060547" height="21.799999237060547" />
+    </frame>
+    <frame id="79:5493" name="Group 82" x="77" y="479" width="111" height="39">
+      <rounded-rectangle id="79:5494" name="Rectangle 161123903" x="77" y="479" width="111" height="39" />
+      <text id="79:5495" name="Retake" x="87" y="487" width="66" height="23" />
+      <instance id="79:5496" name="akar-icons:arrow-repeat" x="159" y="488" width="20" height="20" />
+    </frame>
+  </frame>
+  <frame id="79:4213" name="submitted 1" x="13016" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:4214" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="79:4215" name="Pengy is analysing your photo!" x="90" y="425" width="213" height="48" />
+    <text id="79:4216" name="Please wait." x="151" y="484" width="92" height="19" />
+  </frame>
+  <frame id="92:1627" name="submitted 4" x="13016" y="3333" width="393" height="852">
+    <rounded-rectangle id="92:1628" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="92:1629" name="Pengy is analysing your photo!" x="90" y="425" width="213" height="48" />
+    <text id="92:1630" name="Please wait." x="151" y="484" width="92" height="19" />
+  </frame>
+  <frame id="79:5507" name="submitted 2" x="13016" y="2444" width="393" height="852">
+    <rounded-rectangle id="79:5508" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="79:5509" name="Pengy is analysing your photo!" x="90" y="425" width="213" height="48" />
+    <text id="79:5510" name="Please wait.." x="149" y="484" width="96" height="19" />
+  </frame>
+  <frame id="79:5512" name="submitted 3" x="13449" y="2444" width="393" height="852">
+    <rounded-rectangle id="79:5513" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="79:5514" name="Pengy is analysing your photo!" x="90" y="425" width="213" height="48" />
+    <text id="79:5515" name="Please wait..." x="147" y="484" width="100" height="19" />
+  </frame>
+  <frame id="92:1645" name="submitted 6" x="13886" y="3333" width="393" height="852">
+    <rounded-rectangle id="92:1646" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="92:1647" name="Pengy is analysing your photo!" x="90" y="425" width="213" height="48" />
+    <text id="92:1648" name="Please wait..." x="147" y="484" width="100" height="19" />
+  </frame>
+  <frame id="92:1639" name="submitted 5" x="13449" y="3333" width="393" height="852">
+    <rounded-rectangle id="92:1640" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="92:1641" name="Pengy is analysing your photo!" x="90" y="425" width="213" height="48" />
+    <text id="92:1642" name="Please wait.." x="149" y="484" width="96" height="19" />
+  </frame>
+  <frame id="79:4219" name="success" x="13689" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:4220" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="79:4221" name="Success!" x="90" y="437" width="213" height="24" />
+    <text id="79:4222" name="You’ve earned 50pts!" x="116" y="466" width="162" height="19" />
+    <frame id="79:5520" name="Group 84" x="215" y="517" width="103.59375" height="39">
+      <rounded-rectangle id="79:4223" name="Rectangle 161123904" x="215" y="517" width="103.59375" height="39" />
+      <text id="79:4224" name="Done" x="229" y="525" width="49" height="23" />
+      <instance id="79:4225" name="charm:circle-tick" x="283.84375" y="526.21875" width="20.71875" height="20.71875" />
+    </frame>
+    <rounded-rectangle id="79:4226" name="Rectangle 161123905" x="56" y="517" width="130" height="39" />
+    <text id="79:4227" name="Use Now" x="64" y="525" width="84" height="23" />
+    <instance id="79:4228" name="andrsrxn:igloo" x="154" y="525" width="23" height="23" />
+  </frame>
+  <frame id="79:4231" name="fail" x="14164" y="1555" width="393" height="852">
+    <rounded-rectangle id="79:4232" name="image 23" x="138" y="278" width="118" height="127" />
+    <text id="79:4233" name="Whoops!" x="90" y="437" width="213" height="24" />
+    <text id="79:4234" name="Pengy’s analysis didn’t match the task!" x="85" y="466" width="223" height="38" />
+    <rounded-rectangle id="79:4238" name="Rectangle 161123906" x="122" y="302" width="30" height="27" />
+    <frame id="79:5522" name="Group 86" x="61" y="536" width="118" height="39">
+      <rounded-rectangle id="79:4237" name="Rectangle 161123905" x="61" y="536" width="118" height="39" />
+      <text id="79:4239" name="Retake" x="74" y="544" width="66" height="23" />
+      <instance id="79:4240" name="akar-icons:arrow-repeat" x="146" y="545" width="20" height="20" />
+    </frame>
+    <frame id="79:5521" name="Group 85" x="215" y="536" width="118" height="39">
+      <rounded-rectangle id="79:4235" name="Rectangle 161123904" x="215" y="536" width="118" height="39" />
+      <text id="79:4236" name="Cancel" x="229" y="544" width="64" height="23" />
+      <instance id="79:4241" name="charm:circle-cross" x="299" y="545" width="20" height="20" />
+    </frame>
+  </frame>
+  <frame id="79:4244" name="pengy" x="10109" y="2938" width="393" height="852">
+    <rounded-rectangle id="79:4245" name="Rectangle 161123914" x="30" y="759" width="160" height="160" />
+    <rounded-rectangle id="79:4246" name="Rectangle 161123915" x="209" y="759" width="160" height="160" />
+    <rounded-rectangle id="79:4247" name="bubble distribution" x="0" y="117" width="393" height="281" />
+    <rounded-rectangle id="79:4248" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <instance id="79:4249" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:4250" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:4251" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:4252" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <instance id="79:4253" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    <ellipse id="79:4254" name="Ellipse 150" x="104" y="333" width="168" height="50" />
+    <text id="79:4255" name="Pengy’s Nest" x="134" y="67" width="125" height="24" />
+    <text id="79:4256" name="Your Collections" x="30" y="545" width="157" height="24" />
+    <instance id="79:4257" name="bi:pencil-square" x="270" y="65" width="27" height="27" />
+    <rounded-rectangle id="79:4258" name="image 23" x="26" y="250" width="145" height="137" />
+    <rounded-rectangle id="79:4259" name="Rectangle 161123907" x="302" y="174" width="78" height="76" />
+    <rounded-rectangle id="79:4260" name="Rectangle 161123911" x="280" y="296" width="100" height="57" />
+    <rounded-rectangle id="79:4261" name="Rectangle 161123908" x="12" y="174" width="43" height="74" />
+    <rounded-rectangle id="79:4262" name="Rectangle 161123909" x="65" y="163" width="37" height="36" />
+    <rounded-rectangle id="79:4263" name="Rectangle 161123910" x="65" y="211" width="37" height="36" />
+    <ellipse id="79:4264" name="Ellipse 149" x="144" y="117" width="106" height="44" />
+    <instance id="79:4265" name="boxicons:plus-circle-filled" x="318" y="313" width="24" height="24" />
+    <instance id="79:4266" name="boxicons:plus-circle-filled" x="22" y="200" width="24" height="24" />
+    <instance id="79:4267" name="boxicons:plus-circle-filled" x="185" y="127" width="24" height="24" />
+    <instance id="79:4268" name="boxicons:plus-circle-filled" x="176" y="346" width="24" height="24" />
+    <instance id="79:4269" name="boxicons:plus-circle-filled" x="329" y="199" width="24" height="24" />
+    <instance id="79:4270" name="boxicons:plus-circle-filled" x="75" y="220" width="17" height="17" />
+    <instance id="79:4271" name="boxicons:plus-circle-filled" x="75" y="172" width="17" height="17" />
+    <rounded-rectangle id="79:4272" name="Rectangle 161123888" x="25" y="421" width="344" height="93" />
+    <rounded-rectangle id="79:4275" name="image 23" x="35" y="436" width="61" height="62" />
+    <text id="79:4276" name="You have 240 unused points!" x="108" y="444" width="155" height="32" />
+    <text id="79:4279" name="Redeem now at the Arctic Shop!" x="108" y="476" width="155" height="22" />
+    <text id="79:4280" name="Go" x="317" y="476" width="16" height="22" />
+    <frame id="79:4281" name="Group 65" x="338" y="484.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4284" name="andrsrxn:igloo" x="307" y="438" width="45" height="45" />
+    <frame id="79:5546" name="Group 87" x="30" y="586" width="160" height="160">
+      <rounded-rectangle id="79:4273" name="Rectangle 161123912" x="30" y="586" width="160" height="160" />
+      <text id="79:4277" name="Pengy’s Outfits" x="51" y="709" width="117" height="16" />
+      <rounded-rectangle id="79:4285" name="image 36" x="58" y="600" width="104" height="104" />
+    </frame>
+    <frame id="79:5548" name="Group 88" x="209" y="586" width="160" height="160">
+      <rounded-rectangle id="79:4274" name="Rectangle 161123913" x="209" y="586" width="160" height="160" />
+      <text id="79:4278" name="Pengy’s Furniture" x="221" y="709" width="136" height="16" />
+      <rounded-rectangle id="79:4286" name="image 37" x="245" y="602" width="88" height="99" />
+    </frame>
+  </frame>
+  <frame id="79:4289" name="pengy clothes" x="10597" y="2939" width="393" height="852">
+    <rounded-rectangle id="79:4290" name="Rectangle 161123933" x="28" y="766" width="72" height="72" />
+    <rounded-rectangle id="79:4291" name="Rectangle 161123934" x="117" y="766" width="72" height="72" />
+    <rounded-rectangle id="79:4292" name="Rectangle 161123935" x="207" y="766" width="72" height="72" />
+    <rounded-rectangle id="79:4293" name="Rectangle 161123936" x="296" y="766" width="72" height="72" />
+    <rounded-rectangle id="79:4294" name="Rectangle 161123916" x="25" y="410" width="72" height="72" />
+    <rounded-rectangle id="79:4295" name="Rectangle 161123918" x="114" y="410" width="72" height="72" />
+    <rounded-rectangle id="79:4296" name="Rectangle 161123919" x="204" y="410" width="72" height="72" />
+    <rounded-rectangle id="79:4297" name="Rectangle 161123920" x="293" y="410" width="72" height="72" />
+    <rounded-rectangle id="79:4298" name="Rectangle 161123921" x="25" y="499" width="72" height="72" />
+    <rounded-rectangle id="79:4299" name="Rectangle 161123922" x="114" y="499" width="72" height="72" />
+    <rounded-rectangle id="79:4300" name="Rectangle 161123923" x="204" y="499" width="72" height="72" />
+    <rounded-rectangle id="79:4301" name="Rectangle 161123924" x="293" y="499" width="72" height="72" />
+    <rounded-rectangle id="79:4302" name="Rectangle 161123925" x="28" y="588" width="72" height="72" />
+    <rounded-rectangle id="79:4303" name="Rectangle 161123926" x="117" y="588" width="72" height="72" />
+    <rounded-rectangle id="79:4304" name="Rectangle 161123927" x="207" y="588" width="72" height="72" />
+    <rounded-rectangle id="79:4305" name="Rectangle 161123928" x="296" y="588" width="72" height="72" />
+    <text id="79:4306" name="Go" x="230" y="809" width="16" height="22" />
+    <frame id="79:4307" name="Group 73" x="251" y="817.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4310" name="andrsrxn:igloo" x="220" y="771" width="45" height="45" />
+    <rounded-rectangle id="79:4311" name="Rectangle 161123929" x="28" y="677" width="72" height="72" />
+    <rounded-rectangle id="79:4312" name="Rectangle 161123930" x="117" y="677" width="72" height="72" />
+    <rounded-rectangle id="79:4313" name="Rectangle 161123931" x="207" y="677" width="72" height="72" />
+    <rounded-rectangle id="79:4314" name="Rectangle 161123932" x="296" y="677" width="72" height="72" />
+    <rounded-rectangle id="79:4315" name="Rectangle 161123916" x="0" y="0" width="393" height="328" />
+    <rounded-rectangle id="79:4316" name="Rectangle 161123917" x="0" y="328" width="393" height="69" />
+    <rounded-rectangle id="79:4317" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <ellipse id="79:4318" name="Ellipse 151" x="17" y="340" width="45" height="45" />
+    <ellipse id="79:4319" name="Ellipse 152" x="80" y="340" width="45" height="45" />
+    <ellipse id="79:4320" name="Ellipse 153" x="143" y="340" width="45" height="45" />
+    <ellipse id="79:4321" name="Ellipse 154" x="206" y="340" width="45" height="45" />
+    <ellipse id="79:4322" name="Ellipse 155" x="269" y="340" width="45" height="45" />
+    <ellipse id="79:4323" name="Ellipse 157" x="118" y="276" width="155" height="31" />
+    <ellipse id="79:4324" name="Ellipse 156" x="332" y="340" width="45" height="45" />
+    <instance id="79:4325" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:4326" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:4327" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:4328" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <instance id="79:4329" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    <text id="79:4330" name="Pengy’s Clothes" x="120" y="67" width="153" height="24" />
+    <rounded-rectangle id="79:4331" name="image 38" x="102" y="120" width="187" height="187" />
+    <instance id="79:4332" name="akar-icons:heart" x="26" y="350" width="28" height="28" />
+    <instance id="79:4333" name="akar-icons:heart" x="25" y="291" width="20" height="20" />
+    <instance id="79:4334" name="coolicons:shirt" x="86" y="346" width="33" height="33" />
+    <instance id="79:4335" name="ph:pants-duotone" x="149" y="346" width="33" height="33" />
+    <instance id="79:4336" name="lucide-lab:hat-top" x="214" y="347" width="30" height="30" />
+    <instance id="79:4337" name="akar-icons:glasses" x="277" y="347" width="30" height="30" />
+    <instance id="79:4338" name="mingcute:scarf-line" x="339" y="347" width="31" height="31" />
+    <instance id="79:4339" name="akar-icons:circle-minus" x="25" y="262" width="20" height="20" />
+    <text id="79:4340" name="Go" x="319" y="454" width="16" height="22" />
+    <frame id="79:4341" name="Group 66" x="340" y="462.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4344" name="andrsrxn:igloo" x="309" y="416" width="45" height="45" />
+    <text id="79:4345" name="Go" x="137" y="543" width="16" height="22" />
+    <frame id="79:4346" name="Group 67" x="158" y="551.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4349" name="andrsrxn:igloo" x="127" y="505" width="45" height="45" />
+    <text id="79:4350" name="Go" x="48" y="544" width="16" height="22" />
+    <frame id="79:4351" name="Group 68" x="69" y="552.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4354" name="andrsrxn:igloo" x="38" y="506" width="45" height="45" />
+    <text id="79:4355" name="Go" x="230" y="721" width="16" height="22" />
+    <frame id="79:4356" name="Group 69" x="251" y="729.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4359" name="andrsrxn:igloo" x="220" y="683" width="45" height="45" />
+    <text id="79:4360" name="Go" x="140" y="721" width="16" height="22" />
+    <frame id="79:4361" name="Group 70" x="161" y="729.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4364" name="andrsrxn:igloo" x="130" y="683" width="45" height="45" />
+    <text id="79:4365" name="Go" x="319" y="632" width="16" height="22" />
+    <frame id="79:4366" name="Group 72" x="340" y="640.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4369" name="andrsrxn:igloo" x="309" y="594" width="45" height="45" />
+    <text id="79:4370" name="Go" x="319" y="721" width="16" height="22" />
+    <frame id="79:4371" name="Group 71" x="340" y="729.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4374" name="andrsrxn:igloo" x="309" y="683" width="45" height="45" />
+  </frame>
+  <frame id="79:4377" name="pengy house" x="11085" y="2939" width="393" height="852">
+    <rounded-rectangle id="79:4378" name="Rectangle 161123916" x="25" y="480" width="72" height="72" />
+    <rounded-rectangle id="79:4379" name="Rectangle 161123918" x="114" y="480" width="72" height="72" />
+    <rounded-rectangle id="79:4380" name="Rectangle 161123919" x="204" y="480" width="72" height="72" />
+    <rounded-rectangle id="79:4381" name="Rectangle 161123920" x="293" y="480" width="72" height="72" />
+    <rounded-rectangle id="79:4382" name="Rectangle 161123921" x="25" y="569" width="72" height="72" />
+    <rounded-rectangle id="79:4383" name="Rectangle 161123922" x="114" y="569" width="72" height="72" />
+    <rounded-rectangle id="79:4384" name="Rectangle 161123923" x="204" y="569" width="72" height="72" />
+    <rounded-rectangle id="79:4385" name="Rectangle 161123924" x="293" y="569" width="72" height="72" />
+    <rounded-rectangle id="79:4386" name="Rectangle 161123925" x="26" y="658" width="72" height="72" />
+    <rounded-rectangle id="79:4387" name="Rectangle 161123927" x="204" y="658" width="72" height="72" />
+    <rounded-rectangle id="79:4388" name="Rectangle 161123928" x="293" y="658" width="72" height="72" />
+    <rounded-rectangle id="79:4389" name="Rectangle 161123916" x="0" y="0" width="393" height="398" />
+    <rounded-rectangle id="79:4390" name="Rectangle 161123929" x="26" y="747" width="72" height="72" />
+    <rounded-rectangle id="79:4391" name="Rectangle 161123930" x="115" y="747" width="72" height="72" />
+    <rounded-rectangle id="79:4392" name="Rectangle 161123931" x="204" y="747" width="72" height="72" />
+    <rounded-rectangle id="79:4393" name="Rectangle 161123932" x="293" y="747" width="72" height="72" />
+    <text id="79:4394" name="Go" x="316" y="791" width="16" height="22" />
+    <frame id="79:4395" name="Group 73" x="337" y="799.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4398" name="andrsrxn:igloo" x="306" y="753" width="45" height="45" />
+    <rounded-rectangle id="79:4399" name="Rectangle 161123917" x="0" y="398" width="393" height="69" />
+    <rounded-rectangle id="79:4400" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+    <ellipse id="79:4401" name="Ellipse 151" x="17" y="410" width="45" height="45" />
+    <ellipse id="79:4402" name="Ellipse 152" x="80" y="410" width="45" height="45" />
+    <ellipse id="79:4403" name="Ellipse 153" x="143" y="410" width="45" height="45" />
+    <ellipse id="79:4404" name="Ellipse 154" x="206" y="410" width="45" height="45" />
+    <ellipse id="79:4405" name="Ellipse 155" x="269" y="410" width="45" height="45" />
+    <ellipse id="79:4406" name="Ellipse 156" x="332" y="410" width="45" height="45" />
+    <instance id="79:4407" name="gg:profile" x="315" y="801" width="40" height="40" />
+    <instance id="79:4408" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+    <instance id="79:4409" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+    <instance id="79:4410" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+    <instance id="79:4411" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+    <text id="79:4412" name="Pengy’s Furniture" x="112" y="67" width="169" height="24" />
+    <instance id="79:4413" name="akar-icons:heart" x="26" y="420" width="28" height="28" />
+    <text id="79:4414" name="Go" x="319" y="524" width="16" height="22" />
+    <frame id="79:4415" name="Group 66" x="340" y="532.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4418" name="andrsrxn:igloo" x="309" y="486" width="45" height="45" />
+    <text id="79:4419" name="Go" x="137" y="613" width="16" height="22" />
+    <frame id="79:4420" name="Group 67" x="158" y="621.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4423" name="andrsrxn:igloo" x="127" y="575" width="45" height="45" />
+    <text id="79:4424" name="Go" x="48" y="614" width="16" height="22" />
+    <frame id="79:4425" name="Group 68" x="69" y="622.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4428" name="andrsrxn:igloo" x="38" y="576" width="45" height="45" />
+    <text id="79:4429" name="Go" x="316" y="702" width="16" height="22" />
+    <frame id="79:4430" name="Group 72" x="337" y="710.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4433" name="andrsrxn:igloo" x="306" y="664" width="45" height="45" />
+    <rounded-rectangle id="79:4434" name="bubble distribution" x="0" y="117" width="393" height="281" />
+    <instance id="79:4435" name="akar-icons:heart" x="16" y="363" width="20" height="20" />
+    <instance id="79:4436" name="akar-icons:circle-minus" x="16" y="333" width="20" height="20" />
+    <ellipse id="79:4437" name="Ellipse 150" x="104" y="333" width="168" height="50" />
+    <rounded-rectangle id="79:4438" name="Rectangle 161123907" x="302" y="174" width="78" height="76" />
+    <rounded-rectangle id="79:4439" name="Rectangle 161123911" x="280" y="296" width="100" height="57" />
+    <rounded-rectangle id="79:4440" name="Rectangle 161123908" x="12" y="174" width="43" height="74" />
+    <rounded-rectangle id="79:4441" name="Rectangle 161123909" x="65" y="163" width="37" height="36" />
+    <rounded-rectangle id="79:4442" name="Rectangle 161123910" x="65" y="211" width="37" height="36" />
+    <ellipse id="79:4443" name="Ellipse 149" x="144" y="117" width="106" height="44" />
+    <instance id="79:4444" name="boxicons:plus-circle-filled" x="318" y="313" width="24" height="24" />
+    <instance id="79:4445" name="boxicons:plus-circle-filled" x="22" y="200" width="24" height="24" />
+    <instance id="79:4446" name="boxicons:plus-circle-filled" x="185" y="127" width="24" height="24" />
+    <instance id="79:4447" name="boxicons:plus-circle-filled" x="176" y="346" width="24" height="24" />
+    <instance id="79:4448" name="boxicons:plus-circle-filled" x="329" y="199" width="24" height="24" />
+    <instance id="79:4449" name="boxicons:plus-circle-filled" x="75" y="220" width="17" height="17" />
+    <instance id="79:4450" name="boxicons:plus-circle-filled" x="75" y="172" width="17" height="17" />
+    <instance id="79:4451" name="hugeicons:chair-02" x="89" y="418" width="28" height="28" />
+    <instance id="79:4452" name="uix-sharp:coffee-table-low" x="153" y="420" width="25" height="25" />
+    <instance id="79:4453" name="iconoven:picture-frame" x="280" y="420" width="24" height="24" />
+    <instance id="79:4454" name="bi:lamp" x="218" y="421" width="22" height="22" />
+    <instance id="79:4455" name="iconmind:rug-outline-thin" x="339" y="417" width="31" height="31" />
+    <rounded-rectangle id="79:4456" name="Rectangle 161123933" x="115" y="658" width="72" height="72" />
+    <text id="79:4457" name="Go" x="138" y="702" width="16" height="22" />
+    <frame id="79:4458" name="Group 74" x="159" y="710.000244140625" width="3.6138968467712402" height="6.9998779296875" />
+    <instance id="79:4461" name="andrsrxn:igloo" x="128" y="664" width="45" height="45" />
+  </frame>
+  <frame id="56:451" name="design system" x="9011" y="-1493" width="629" height="1204">
+    <text id="58:230" name="Button Headers" x="72" y="243" width="91" height="14" />
+    <text id="58:231" name="Button Subtext" x="72" y="288" width="74" height="12" />
+    <text id="58:228" name="Widget Headers" x="72" y="215" width="124" height="19" />
+    <text id="58:88" name="Greeting Header" x="72" y="115" width="385" height="58" />
+    <text id="58:226" name="Sub Headers" x="72" y="182" width="124" height="24" />
+    <ellipse id="58:233" name="Ellipse 121" x="72" y="408" width="55" height="55" />
+    <ellipse id="58:234" name="Ellipse 122" x="282" y="408" width="55" height="55" />
+    <ellipse id="58:236" name="Ellipse 123" x="142" y="408" width="55" height="55" />
+    <ellipse id="58:252" name="Ellipse 130" x="212" y="408" width="55" height="55" />
+    <ellipse id="58:238" name="Ellipse 124" x="352" y="408" width="55" height="55" />
+    <ellipse id="58:245" name="Ellipse 129" x="422" y="408" width="55" height="55" />
+    <ellipse id="58:240" name="Ellipse 125" x="72" y="477" width="55" height="55" />
+    <ellipse id="58:241" name="Ellipse 126" x="212" y="477" width="55" height="55" />
+    <ellipse id="58:242" name="Ellipse 127" x="142" y="477" width="55" height="55" />
+    <ellipse id="58:243" name="Ellipse 128" x="282" y="477" width="55" height="55" />
+    <text id="58:247" name="Button Header (Alternate)" x="72" y="266" width="136" height="13" />
+    <line id="58:254" name="Line 71" x="73" y="682" width="0.0000036717574403155595" height="84" />
+    <ellipse id="58:257" name="Ellipse 106" x="63" y="670" width="23" height="23" />
+    <rounded-rectangle id="58:258" name="Rectangle 161123862" x="109" y="652" width="278" height="60" />
+    <ellipse id="58:259" name="Ellipse 107" x="63" y="754" width="23" height="23" />
+    <rounded-rectangle id="58:260" name="Rectangle 161123863" x="109" y="736" width="278" height="60" />
+    <instance id="58:264" name="qlementine-icons:check-tick-12" x="66" y="673" width="18" height="18" />
+    <text id="58:270" name="Fonts &amp; Font Sizes" x="73" y="70" width="209" height="31" />
+    <text id="58:271" name="Main Colours" x="73" y="354" width="152" height="31" />
+    <text id="58:273" name="Buttons" x="66" y="597" width="90" height="31" />
+    <text id="58:275" name="Activated" x="413" y="671" width="74" height="21" />
+    <text id="58:277" name="Deactivated" x="413" y="755" width="92" height="21" />
+    <text id="58:288" name="Activated" x="137" y="880" width="74" height="21" />
+    <text id="58:289" name="Deactivated" x="137" y="932" width="92" height="21" />
+    <frame id="58:279" name="Frame 13" x="105" y="962" width="39" height="91">
+      <ellipse id="58:280" name="Ellipse 114" x="0" y="0" width="39" height="39" />
+      <ellipse id="58:281" name="Ellipse 115" x="0" y="52" width="39" height="39" />
+    </frame>
+    <instance id="59:485" name="gg:profile" x="537" y="923" width="40" height="40" />
+    <instance id="59:486" name="at-icons:bar-graph" x="445" y="923" width="40" height="40" />
+    <instance id="59:487" name="mdi:check-circle-outline" x="353" y="923" width="40" height="40" />
+    <instance id="59:488" name="fluent:home-32-filled" x="261" y="923" width="40" height="40" />
+    <instance id="59:498" name="gg:profile" x="537" y="870" width="40" height="40" />
+    <instance id="59:499" name="at-icons:bar-graph" x="445" y="870" width="40" height="40" />
+    <instance id="59:500" name="mdi:check-circle-outline" x="353" y="870" width="40" height="40" />
+    <instance id="59:501" name="fluent:home-32-filled" x="261" y="870" width="40" height="40" />
+    <instance id="63:928" name="Arrow / Caret_Circle_Left" x="67" y="1016" width="33" height="33" />
+    <instance id="69:398" name="bxs:camera-plus" x="129" y="1013" width="39" height="39" />
+    <frame id="69:547" name="Group 59" x="202" y="1022" width="9" height="17.432403564453125" />
+    <instance id="69:791" name="akar-icons:clipboard" x="69" y="1073" width="20" height="20" />
+    <instance id="69:796" name="iconoven:rock-sharp" x="100" y="1073" width="21" height="21" />
+    <instance id="69:803" name="akar-icons:calendar" x="132" y="1074" width="18" height="18" />
+    <instance id="69:845" name="iconamoon:profile" x="161" y="1073" width="20" height="20" />
+    <instance id="69:846" name="andrsrxn:igloo" x="192" y="1072" width="22" height="22" />
+    <instance id="69:847" name="akar-icons:bell" x="225" y="1071" width="22" height="22" />
+    <instance id="69:848" name="ant-design:lock-outlined" x="258" y="1071" width="22" height="22" />
+    <instance id="69:849" name="doodle-icons:circle-question-mark" x="291" y="1071" width="24" height="24" />
+    <instance id="69:850" name="akar-icons:heart" x="326" y="1073" width="20" height="20" />
+    <instance id="70:947" name="bi:pencil-square" x="243" y="1012" width="36" height="36" />
+    <instance id="70:967" name="akar-icons:clock" x="357" y="1070" width="26" height="26" />
+    <symbol id="70:1231" name="charm:circle-tick" x="300" y="1017" width="28" height="28" />
+    <instance id="79:3678" name="coolicons:shirt" x="66" y="1108" width="33" height="33" />
+    <instance id="79:3679" name="ph:pants-duotone" x="129" y="1108" width="33" height="33" />
+    <instance id="79:3680" name="lucide-lab:hat-top" x="194" y="1109" width="30" height="30" />
+    <instance id="79:3681" name="akar-icons:glasses" x="257" y="1109" width="30" height="30" />
+    <instance id="79:3682" name="mingcute:scarf-line" x="319" y="1109" width="31" height="31" />
+    <instance id="89:1460" name="andrsrxn:broom" x="394" y="1071" width="27" height="27" />
+  </frame>
+  <frame id="69:769" name="planning" x="-246" y="-2362" width="5074" height="4460">
+    <text id="18:623" name="insights monthly completion rate streak average time of day that activity was completed global/local leaderboard? your completion people within 2 weeks of ur join date global" x="2564" y="103" width="825" height="450" />
+    <text id="19:629" name="profile data of how many habits logged privacy settings settings, help, account reminder settings" x="3869" y="170" width="553" height="270" />
+    <text id="18:627" name="today (calendar) in-depth overview of habits for selected day preset habits for other days view completion on other days (re: Flo App) colour coded based on progression" x="1210" y="170" width="680" height="315" />
+    <text id="18:625" name="landing overview of completion progress of the day quick add new habit quick access to habit logging access to gamification section?" x="309" y="251" width="618" height="270" />
+    <rounded-rectangle id="15:14" name="image 23" x="271" y="595" width="399" height="874" />
+    <rounded-rectangle id="15:17" name="image 24" x="709" y="595" width="275" height="1056" />
+    <rounded-rectangle id="15:20" name="image 25" x="3899" y="473" width="397" height="870" />
+    <frame id="16:253" name="landing" x="271" y="1746" width="402" height="852">
+      <frame id="16:254" name="iPhone 16 - 2" x="275" y="1746" width="393" height="852">
+        <rounded-rectangle id="16:425" name="bubble distribution" x="0" y="0" width="393" height="540" />
+        <rounded-rectangle id="16:426" name="bubble distribution" x="0" y="296" width="393" height="578" />
+        <text id="16:428" name="Hi, User!" x="42" y="80" width="223" height="57" />
+        <text id="16:430" name="Ready for an easy day?" x="42" y="137" width="183" height="39" />
+        <vector id="16:436" name="Line 34" x="47" y="177" width="183" height="0" />
+        <rounded-rectangle id="17:522" name="review prompt" x="38" y="752" width="97" height="97" />
+        <ellipse id="17:523" name="Ellipse 98" x="106" y="822" width="19" height="19" />
+        <rounded-rectangle id="17:524" name="review prompt" x="148" y="752" width="97" height="97" />
+        <ellipse id="17:525" name="Ellipse 99" x="216" y="822" width="19" height="19" />
+        <rounded-rectangle id="17:526" name="review prompt" x="262" y="752" width="97" height="97" />
+        <ellipse id="17:527" name="Ellipse 100" x="330" y="822" width="19" height="19" />
+        <vector id="16:437" name="Line 35" x="47" y="177" width="117" height="0" />
+        <text id="16:438" name="65%" x="125" y="165" width="42" height="25" />
+        <rounded-rectangle id="16:440" name="image 23" x="208" y="172" width="165" height="138" />
+        <frame id="17:467" name="Group 1" x="125" y="216" width="88" height="77" />
+        <ellipse id="17:468" name="Ellipse 90" x="315" y="100" width="48" height="48" />
+        <rounded-rectangle id="17:472" name="review prompt" x="31" y="344" width="331" height="107" />
+        <rounded-rectangle id="17:474" name="review prompt" x="38" y="530" width="97" height="97" />
+        <rounded-rectangle id="16:257" name="wishlist title" x="38" y="479" width="143" height="22" />
+        <rounded-rectangle id="16:259" name="filter" x="306" y="479" width="22" height="22" />
+        <rounded-rectangle id="16:260" name="view type" x="337" y="479" width="22" height="22" />
+        <rounded-rectangle id="17:484" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+        <ellipse id="17:470" name="Ellipse 91" x="177" y="801" width="39" height="39" />
+        <rounded-rectangle id="17:502" name="review prompt" x="148" y="530" width="97" height="97" />
+        <ellipse id="17:503" name="Ellipse 93" x="216" y="600" width="19" height="19" />
+        <rounded-rectangle id="17:505" name="review prompt" x="262" y="530" width="97" height="97" />
+        <ellipse id="17:506" name="Ellipse 94" x="330" y="600" width="19" height="19" />
+        <rounded-rectangle id="17:508" name="review prompt" x="38" y="641" width="97" height="97" />
+        <ellipse id="17:509" name="Ellipse 95" x="106" y="711" width="19" height="19" />
+        <rounded-rectangle id="17:510" name="review prompt" x="148" y="641" width="97" height="97" />
+        <text id="17:529" name="DONE" x="64" y="568" width="45" height="22" />
+        <text id="17:531" name="DONE" x="174" y="679" width="45" height="22" />
+        <rounded-rectangle id="17:512" name="review prompt" x="262" y="641" width="97" height="97" />
+        <text id="17:533" name="DONE" x="288" y="679" width="45" height="22" />
+        <text id="18:535" name="+" x="186" y="810" width="21" height="22" />
+      </frame>
+      <instance id="16:290" name="Status bar - iPhone" x="271" y="1746" width="402" height="59" />
+      <instance id="16:291" name="iPhone bezel" x="275" y="1746" width="393" height="852" />
+    </frame>
+    <frame id="18:536" name="landing" x="783" y="1746" width="402" height="852">
+      <frame id="18:537" name="iPhone 16 - 2" x="787" y="1746" width="393" height="852">
+        <rounded-rectangle id="18:538" name="bubble distribution" x="0" y="0" width="393" height="540" />
+        <rounded-rectangle id="18:539" name="bubble distribution" x="0" y="296" width="393" height="578" />
+        <text id="18:540" name="Hi, User!" x="42" y="80" width="223" height="57" />
+        <text id="18:541" name="Ready for an easy day?" x="42" y="137" width="183" height="39" />
+        <vector id="18:542" name="Line 34" x="47" y="177" width="183" height="0" />
+        <vector id="18:549" name="Line 35" x="47" y="177" width="117" height="0" />
+        <text id="18:550" name="65%" x="125" y="165" width="42" height="25" />
+        <rounded-rectangle id="18:551" name="image 23" x="208" y="172" width="165" height="138" />
+        <frame id="18:552" name="Group 1" x="125" y="216" width="88" height="77" />
+        <ellipse id="18:564" name="Ellipse 90" x="315" y="100" width="48" height="48" />
+        <rounded-rectangle id="18:565" name="review prompt" x="31" y="344" width="189" height="107" />
+        <rounded-rectangle id="19:635" name="review prompt" x="230" y="344" width="132" height="107" />
+        <rounded-rectangle id="18:567" name="wishlist title" x="38" y="479" width="143" height="22" />
+        <rounded-rectangle id="18:570" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+        <ellipse id="18:602" name="Ellipse 101" x="38" y="543" width="23" height="23" />
+        <rounded-rectangle id="18:605" name="Rectangle 161123854" x="84" y="525" width="278" height="60" />
+        <rounded-rectangle id="18:609" name="Rectangle 161123855" x="98" y="536" width="38" height="38" />
+        <ellipse id="18:610" name="Ellipse 102" x="38" y="627" width="23" height="23" />
+        <rounded-rectangle id="18:611" name="Rectangle 161123856" x="84" y="609" width="278" height="60" />
+        <rounded-rectangle id="18:612" name="Rectangle 161123857" x="98" y="620" width="38" height="38" />
+        <ellipse id="18:614" name="Ellipse 103" x="38" y="711" width="23" height="23" />
+        <rounded-rectangle id="18:615" name="Rectangle 161123858" x="84" y="693" width="278" height="60" />
+        <rounded-rectangle id="18:616" name="Rectangle 161123859" x="98" y="704" width="38" height="38" />
+        <ellipse id="18:618" name="Ellipse 104" x="38" y="711" width="23" height="23" />
+        <rounded-rectangle id="18:619" name="Rectangle 161123860" x="84" y="693" width="278" height="60" />
+        <rounded-rectangle id="18:620" name="Rectangle 161123861" x="98" y="704" width="38" height="38" />
+        <ellipse id="18:571" name="Ellipse 91" x="325" y="723" width="54" height="54" />
+        <text id="18:583" name="+" x="337" y="734" width="29" height="31" />
+      </frame>
+      <instance id="18:584" name="Status bar - iPhone" x="783" y="1746" width="402" height="59" />
+      <instance id="18:585" name="iPhone bezel" x="787" y="1746" width="393" height="852" />
+    </frame>
+    <text id="19:631" name="“basket” indicating how many “habits” completed, less items in basket = you haven’t done most of the daily tasks" x="1286" y="1820" width="472" height="225" />
+    <text id="19:632" name="(im making an educated guess that the game section is building a nest for pengy the more habits u complete)" x="1286" y="2116" width="566" height="180" />
+    <text id="70:1357" name="scroll down to complete or leave at the top?" x="371" y="3989" width="832" height="45" />
+    <vector id="19:637" name="Arrow 1" x="1255" y="1965" width="271.00000021096275" height="40.99999777130688" />
+    <rounded-rectangle id="26:33" name="image 28" x="1148" y="458" width="1330" height="1291" />
+    <rounded-rectangle id="45:136" name="image 31" x="2502" y="562" width="1353" height="940" />
+    <text id="19:634" name="pengy = mining for resources habit → a rock or smth, completed = show graphic of pengy collecting it into his sled etc" x="4019" y="2085" width="804" height="135" />
+    <text id="21:24" name="club penguin igloo style more completions = more customisations room decor, pengy outfits/accessories points system complete habit = points" x="3785" y="2326" width="804" height="225" />
+    <rounded-rectangle id="26:36" name="image 29" x="1890" y="1504" width="1866" height="1297" />
+    <frame id="70:1109" name="add new task" x="294" y="3076" width="393" height="852">
+      <rounded-rectangle id="70:1110" name="Rectangle 161123888" x="0" y="264" width="393" height="525" />
+      <rounded-rectangle id="70:1111" name="Rectangle 161123889" x="145" y="130" width="207" height="37" />
+      <rounded-rectangle id="70:1112" name="Rectangle 161123890" x="145" y="167" width="207" height="61" />
+      <rounded-rectangle id="70:1113" name="Rectangle 161123891" x="106" y="355" width="55" height="32" />
+      <rounded-rectangle id="70:1114" name="Rectangle 161123893" x="106" y="450" width="246" height="32" />
+      <rounded-rectangle id="70:1115" name="Rectangle 161123894" x="106" y="491" width="246" height="32" />
+      <rounded-rectangle id="70:1116" name="Rectangle 161123895" x="106" y="532" width="246" height="32" />
+      <rounded-rectangle id="70:1117" name="Rectangle 161123892" x="247" y="355" width="65" height="32" />
+      <instance id="70:1118" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <text id="70:1119" name="Add New Task" x="129" y="66" width="136" height="24" />
+      <text id="70:1120" name="Details" x="163" y="284" width="67" height="24" />
+      <text id="70:1121" name="Repeat" x="30" y="417" width="55" height="19" />
+      <text id="70:1122" name="Set Time" x="30" y="322" width="67" height="19" />
+      <rounded-rectangle id="70:1123" name="Rectangle 161123888" x="30" y="130" width="98" height="98" />
+      <text id="70:1124" name="Enter Name" x="157" y="140" width="91" height="16" />
+      <text id="70:1125" name="Enter Description (Mop the areas around the kitchen, pick up dropped items, etc)" x="157" y="176" width="169" height="42" />
+      <instance id="70:1126" name="bi:pencil-square" x="55" y="155" width="53" height="53" />
+      <instance id="70:1127" name="bi:pencil-square" x="326" y="141" width="14" height="14" />
+      <instance id="70:1128" name="bi:pencil-square" x="326" y="499" width="16" height="16" />
+      <instance id="70:1129" name="bi:pencil-square" x="326" y="540" width="16" height="16" />
+      <instance id="70:1130" name="bi:pencil-square" x="325" y="190" width="14" height="14" />
+      <ellipse id="70:1131" name="Ellipse 140" x="30" y="351" width="41" height="41" />
+      <instance id="70:1132" name="akar-icons:clock" x="38" y="358" width="26" height="26" />
+      <ellipse id="70:1133" name="Ellipse 141" x="30" y="446" width="41" height="41" />
+      <text id="70:1134" name="8:00" x="116" y="362" width="36" height="19" />
+      <text id="70:1135" name="Daily" x="145" y="459" width="29" height="14" />
+      <text id="70:1136" name="Weekly (Monday)" x="145" y="500" width="100" height="14" />
+      <text id="70:1137" name="Specific Date" x="145" y="541" width="77" height="14" />
+      <text id="70:1138" name="20:00" x="257" y="362" width="46" height="19" />
+      <instance id="70:1139" name="akar-icons:arrow-right" x="197" y="364" width="15" height="15" />
+      <instance id="70:1140" name="akar-icons:arrow-repeat" x="41" y="456" width="20" height="20" />
+      <line id="70:1141" name="Line 83" x="157" y="167" width="183" height="0.00001599836946297728" />
+      <ellipse id="70:1142" name="Ellipse 131" x="114" y="456" width="20" height="20" />
+      <instance id="70:1143" name="qlementine-icons:check-tick-12" x="117" y="459" width="15" height="15" />
+      <ellipse id="70:1144" name="Ellipse 131" x="114" y="497" width="20" height="20" />
+      <ellipse id="70:1145" name="Ellipse 142" x="114" y="538" width="20" height="20" />
+      <rounded-rectangle id="70:1146" name="Rectangle 161123896" x="106" y="621" width="246" height="32" />
+      <rounded-rectangle id="70:1147" name="Rectangle 161123897" x="106" y="662" width="246" height="32" />
+      <rounded-rectangle id="70:1148" name="Rectangle 161123898" x="106" y="703" width="246" height="32" />
+      <text id="70:1149" name="Difficulty" x="30" y="588" width="72" height="19" />
+      <ellipse id="70:1150" name="Ellipse 143" x="30" y="617" width="41" height="41" />
+      <text id="70:1151" name="Easy" x="145" y="630" width="28" height="14" />
+      <text id="70:1152" name="Medium" x="145" y="671" width="48" height="14" />
+      <text id="70:1153" name="50 pts" x="303" y="671" width="37" height="14" />
+      <text id="70:1154" name="100 pts" x="298" y="712" width="42" height="14" />
+      <text id="70:1155" name="Hard" x="145" y="712" width="29" height="14" />
+      <instance id="70:1156" name="akar-icons:arrow-repeat" x="41" y="627" width="20" height="20" />
+      <ellipse id="70:1157" name="Ellipse 144" x="114" y="627" width="20" height="20" />
+      <instance id="70:1158" name="qlementine-icons:check-tick-12" x="117" y="630" width="15" height="15" />
+      <ellipse id="70:1159" name="Ellipse 145" x="114" y="668" width="20" height="20" />
+      <ellipse id="70:1160" name="Ellipse 146" x="114" y="709" width="20" height="20" />
+      <rounded-rectangle id="70:1161" name="Rectangle 161123899" x="106" y="744" width="246" height="32" />
+      <instance id="70:1162" name="bi:pencil-square" x="326" y="752" width="16" height="16" />
+      <text id="70:1163" name="Set Custom" x="145" y="753" width="68" height="14" />
+      <ellipse id="70:1164" name="Ellipse 147" x="114" y="750" width="20" height="20" />
+      <rounded-rectangle id="70:1165" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="70:1166" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="70:1167" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="70:1168" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="70:1169" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <text id="70:1170" name="25 pts" x="304" y="630" width="36" height="14" />
+      <rounded-rectangle id="70:1171" name="image 23" x="18" y="208" width="58" height="60" />
+      <instance id="70:1172" name="Status bar - iPhone" x="0" y="-1" width="393" height="59" />
+    </frame>
+    <frame id="70:1246" name="add new task" x="810" y="3075" width="393" height="852">
+      <rounded-rectangle id="70:1247" name="Rectangle 161123888" x="0" y="339" width="393" height="450" />
+      <rounded-rectangle id="70:1248" name="Rectangle 161123901" x="0" y="264" width="393" height="75" />
+      <rounded-rectangle id="70:1249" name="Rectangle 161123889" x="145" y="130" width="207" height="37" />
+      <rounded-rectangle id="70:1250" name="Rectangle 161123890" x="145" y="167" width="207" height="61" />
+      <rounded-rectangle id="70:1251" name="Rectangle 161123891" x="106" y="380" width="55" height="32" />
+      <rounded-rectangle id="70:1252" name="Rectangle 161123893" x="106" y="475" width="246" height="32" />
+      <rounded-rectangle id="70:1253" name="Rectangle 161123894" x="106" y="516" width="246" height="32" />
+      <rounded-rectangle id="70:1254" name="Rectangle 161123895" x="106" y="557" width="246" height="32" />
+      <rounded-rectangle id="70:1255" name="Rectangle 161123892" x="247" y="380" width="65" height="32" />
+      <instance id="70:1256" name="Arrow / Caret_Circle_Left" x="26" y="62" width="33" height="33" />
+      <text id="70:1257" name="Add New Task" x="129" y="66" width="136" height="24" />
+      <text id="70:1258" name="Details" x="30" y="289" width="67" height="24" />
+      <text id="70:1259" name="Repeat" x="30" y="442" width="55" height="19" />
+      <text id="70:1260" name="Set Time" x="30" y="347" width="67" height="19" />
+      <rounded-rectangle id="70:1261" name="Rectangle 161123888" x="30" y="130" width="98" height="98" />
+      <text id="70:1262" name="Enter Name" x="157" y="140" width="91" height="16" />
+      <text id="70:1263" name="Enter Description (Mop the areas around the kitchen, pick up dropped items, etc)" x="157" y="176" width="169" height="42" />
+      <instance id="70:1264" name="bi:pencil-square" x="55" y="155" width="53" height="53" />
+      <instance id="70:1265" name="bi:pencil-square" x="326" y="141" width="14" height="14" />
+      <instance id="70:1266" name="bi:pencil-square" x="326" y="524" width="16" height="16" />
+      <instance id="70:1267" name="bi:pencil-square" x="326" y="565" width="16" height="16" />
+      <instance id="70:1268" name="bi:pencil-square" x="325" y="190" width="14" height="14" />
+      <ellipse id="70:1269" name="Ellipse 140" x="30" y="376" width="41" height="41" />
+      <instance id="70:1270" name="akar-icons:clock" x="38" y="383" width="26" height="26" />
+      <ellipse id="70:1271" name="Ellipse 141" x="30" y="471" width="41" height="41" />
+      <text id="70:1272" name="8:00" x="116" y="387" width="36" height="19" />
+      <text id="70:1273" name="Daily" x="145" y="484" width="29" height="14" />
+      <text id="70:1274" name="Weekly (Monday)" x="145" y="525" width="100" height="14" />
+      <text id="70:1275" name="Specific Date" x="145" y="566" width="77" height="14" />
+      <text id="70:1276" name="20:00" x="257" y="387" width="46" height="19" />
+      <instance id="70:1277" name="akar-icons:arrow-right" x="197" y="389" width="15" height="15" />
+      <instance id="70:1278" name="akar-icons:arrow-repeat" x="41" y="481" width="20" height="20" />
+      <line id="70:1279" name="Line 83" x="157" y="167" width="183" height="0.00001599836946297728" />
+      <ellipse id="70:1280" name="Ellipse 131" x="114" y="481" width="20" height="20" />
+      <instance id="70:1281" name="qlementine-icons:check-tick-12" x="117" y="484" width="15" height="15" />
+      <ellipse id="70:1282" name="Ellipse 131" x="114" y="522" width="20" height="20" />
+      <ellipse id="70:1283" name="Ellipse 142" x="114" y="563" width="20" height="20" />
+      <rounded-rectangle id="70:1284" name="Rectangle 161123896" x="106" y="646" width="246" height="32" />
+      <rounded-rectangle id="70:1285" name="Rectangle 161123897" x="106" y="687" width="246" height="32" />
+      <rounded-rectangle id="70:1286" name="Rectangle 161123898" x="106" y="728" width="246" height="32" />
+      <text id="70:1287" name="Difficulty" x="30" y="613" width="72" height="19" />
+      <ellipse id="70:1288" name="Ellipse 143" x="30" y="642" width="41" height="41" />
+      <text id="70:1289" name="Easy" x="145" y="655" width="28" height="14" />
+      <text id="70:1290" name="Medium" x="145" y="696" width="48" height="14" />
+      <text id="70:1291" name="50 pts" x="303" y="696" width="37" height="14" />
+      <text id="70:1292" name="100 pts" x="298" y="737" width="42" height="14" />
+      <text id="70:1293" name="Hard" x="145" y="737" width="29" height="14" />
+      <instance id="70:1294" name="akar-icons:arrow-repeat" x="41" y="652" width="20" height="20" />
+      <ellipse id="70:1295" name="Ellipse 144" x="114" y="652" width="20" height="20" />
+      <instance id="70:1296" name="qlementine-icons:check-tick-12" x="117" y="655" width="15" height="15" />
+      <ellipse id="70:1297" name="Ellipse 145" x="114" y="693" width="20" height="20" />
+      <ellipse id="70:1298" name="Ellipse 146" x="114" y="734" width="20" height="20" />
+      <rounded-rectangle id="70:1299" name="Rectangle 161123899" x="106" y="769" width="246" height="32" />
+      <instance id="70:1300" name="bi:pencil-square" x="326" y="777" width="16" height="16" />
+      <text id="70:1301" name="Set Custom" x="145" y="778" width="68" height="14" />
+      <ellipse id="70:1302" name="Ellipse 147" x="114" y="775" width="20" height="20" />
+      <rounded-rectangle id="70:1303" name="Rectangle 161123853" x="0" y="789" width="393" height="63" />
+      <instance id="70:1304" name="gg:profile" x="315" y="801" width="40" height="40" />
+      <instance id="70:1305" name="at-icons:bar-graph" x="223" y="801" width="40" height="40" />
+      <instance id="70:1306" name="mdi:check-circle-outline" x="131" y="801" width="40" height="40" />
+      <instance id="70:1307" name="fluent:home-32-filled" x="39" y="801" width="40" height="40" />
+      <text id="70:1308" name="25 pts" x="304" y="655" width="36" height="14" />
+      <rounded-rectangle id="70:1309" name="image 23" x="18" y="208" width="58" height="60" />
+      <rounded-rectangle id="70:1310" name="Rectangle 161123900" x="284" y="285" width="85" height="32" />
+      <text id="70:1311" name="Done" x="296" y="292" width="40" height="19" />
+      <instance id="70:1312" name="charm:circle-tick" x="341" y="293" width="17" height="17" />
+    </frame>
+  </frame>
+</canvas>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.

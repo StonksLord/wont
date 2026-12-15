@@ -20,6 +20,11 @@ export const comingSoon = {
     message: 'For now, you can log in with your email and password.',
     pose: 'face',
   },
+  nest: {
+    title: "Pengy's igloo is coming",
+    message: 'Soon you can decorate it with what your habits earn.',
+    pose: 'cheer',
+  },
   reminders: {
     title: 'Reminders are on the way',
     message: 'Soon you can pick a time, and Pengy will send a kind nudge.',

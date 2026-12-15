@@ -72,7 +72,11 @@ export function AddScreen() {
         notes: notes.trim() || undefined,
         photoCheck,
       });
-      navigation.goBack();
+      // Back to Home, which drops in a "Habit added" note.
+      navigation.popTo('Tabs', {
+        screen: 'Home',
+        params: { added: { name: name.trim(), icon: selectedIcon, color: selectedColor } },
+      });
     } catch {
       setSaving(false);
       setSaveError("That didn't save. Check your connection and try again.");

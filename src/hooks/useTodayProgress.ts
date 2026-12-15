@@ -2,24 +2,23 @@ import { useMemo } from 'react';
 import { useCurrentUser } from '../context/AuthContext';
 import { useHabits } from '../context/HabitsContext';
 
-export type PathStone = {
-  id: string;
-  color: string;
-  done: boolean;
-};
-
 type TodayProgress = {
   greeting: string;
+  // The same greeting in two parts, for layouts that set the name on its own
+  // line: "Good morning" and "Sarah" (name is empty when we don't know it).
+  salutation: string;
+  name: string;
   dateLabel: string;
   doneCount: number;
   total: number;
   allDone: boolean;
+  // Share of today's habits done, 0 to 1, and the same as a whole percent.
+  ratio: number;
+  percent: number;
   // Short line under the count on Home's progress card.
   hint: string;
   // The line on Today's pale card.
   note: string;
-  // One pebble per habit, in list order, for the progress path.
-  path: PathStone[];
 };
 
 function greetingFor(hour: number) {
@@ -38,6 +37,7 @@ export function useTodayProgress(): TodayProgress {
     const doneCount = habits.filter((habit) => habit.done).length;
     const remaining = total - doneCount;
     const allDone = total > 0 && remaining === 0;
+    const ratio = total > 0 ? doneCount / total : 0;
 
     let hint = 'Keep it going';
     if (total === 0) hint = 'Start with one small habit.';
@@ -49,6 +49,8 @@ export function useTodayProgress(): TodayProgress {
     const weekday = now.toLocaleDateString('en-US', { weekday: 'long' });
 
     return {
+      salutation: greetingFor(now.getHours()),
+      name: user.name,
       greeting: user.name
         ? `${greetingFor(now.getHours())}, ${user.name}`
         : greetingFor(now.getHours()),
@@ -56,13 +58,10 @@ export function useTodayProgress(): TodayProgress {
       doneCount,
       total,
       allDone,
+      ratio,
+      percent: Math.round(ratio * 100),
       hint,
       note: allDone ? "That's everything. Pengy is proud of you." : 'Small steps, big difference.',
-      path: habits.map((habit) => ({
-        id: habit.id,
-        color: habit.color,
-        done: habit.done,
-      })),
     };
   }, [habits, user.name]);
 }
